@@ -14,7 +14,7 @@ import re  # noqa: E402
 from content_dest import DESTINATIONS, DEST_HEADINGS  # noqa: E402
 from content_offers import OFFERS, POINTS_TITLE, SEE_TITLE  # noqa: E402
 from content_main import (  # noqa: E402
-    ABOUT, CONTACT, ENQUIRY, HOME, PACKAGES, PRIVACY, SERVICES, TERMS, UI,
+    ABOUT, CONTACT, ENQUIRY, HOME, PACKAGES, PRIVACY, SERVICES, UI,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -188,7 +188,7 @@ def footer(pg):
       <li><a href="{pg.link("about.html")}">{esc(t(UI["about"]))}</a></li></ul></div>
   </div>
   <div class="f-bottom"><span>&copy; 2026 Komodo and Ko {esc(t(UI["rights"]))}</span>
-    <nav aria-label="Legal"><a href="{pg.link("privacy.html")}">{esc(t(UI["privacy"]))}</a><a href="{pg.link("terms.html")}">{esc(t(UI["terms"]))}</a></nav></div>
+    <nav aria-label="Legal"><a href="{pg.link("privacy.html")}">{esc(t(UI["privacy"]))}</a></nav></div>
 </div></footer>"""
 
 
@@ -842,7 +842,6 @@ def build():
             "enquiry.html": enquiry_page,
             "about.html": about_page,
             "privacy.html": lambda pg: legal_page(pg, PRIVACY, "privacy.txt"),
-            "terms.html": lambda pg: legal_page(pg, TERMS, "terms.txt"),
         }
         for s in SERVICES:
             pages[service_own_page(s)] = (lambda s: lambda pg: service_page(pg, s))(s)

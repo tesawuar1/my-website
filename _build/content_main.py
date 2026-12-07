@@ -80,7 +80,6 @@ UI = {
     "footer_follow": L("Follow us", "Ikuti kami"),
     "footer_explore": L("Explore", "Jelajahi"),
     "privacy": L("Privacy Policy", "Kebijakan Privasi"),
-    "terms": L("Terms & Conditions", "Syarat & Ketentuan"),
     "about": L("About Us", "Tentang Kami"),
     "rights": L("All rights reserved.", "Hak cipta dilindungi."),
     "lang_label": L("Language", "Bahasa"),
@@ -697,24 +696,3 @@ PRIVACY = {
     ],
 }
 
-TERMS = {
-    "title": L("Terms & Conditions", "Syarat & Ketentuan"),
-    "sections": [
-        (L("Bookings", "Pemesanan"), L(
-            "A booking is confirmed once you accept our quote in writing and the requested deposit is received. Details of each booking are set out in your confirmation.",
-            "Pemesanan dinyatakan terkonfirmasi setelah Anda menyetujui penawaran kami secara tertulis dan uang muka yang diminta telah diterima. Rincian setiap pemesanan tercantum dalam konfirmasi Anda.",
-        )),
-        (L("Payments and cancellations", "Pembayaran dan pembatalan"), L(
-            "Payment schedules and cancellation terms depend on the services booked and are stated in your quote before you confirm.",
-            "Jadwal pembayaran dan ketentuan pembatalan bergantung pada layanan yang dipesan dan dicantumkan dalam penawaran sebelum Anda mengonfirmasi.",
-        )),
-        (L("Weather and safety", "Cuaca dan keselamatan"), L(
-            "Routes and activities at sea depend on weather, tides and national park rules. The captain and guides may change the plan for safety, and we will always look for the best alternative.",
-            "Rute dan aktivitas di laut bergantung pada cuaca, pasang surut, dan peraturan taman nasional. Kapten dan pemandu dapat mengubah rencana demi keselamatan, dan kami akan selalu mencarikan alternatif terbaik.",
-        )),
-        (L("National park rules", "Peraturan taman nasional"), L(
-            "Guests agree to follow the rules of Komodo National Park and the instructions of rangers and crew, including keeping a safe distance from wildlife.",
-            "Tamu setuju untuk mematuhi peraturan Taman Nasional Komodo serta arahan ranger dan kru, termasuk menjaga jarak aman dari satwa liar.",
-        )),
-    ],
-}
