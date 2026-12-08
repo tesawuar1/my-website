@@ -29,19 +29,22 @@ All photos are from Unsplash and used under the Unsplash License
 | assets/img/services/experiences.jpg | Subtle Cinematics | https://images.unsplash.com/photo-1583364493238-248032147fbd |
 | assets/img/services/stays.jpg | big.tiny.belly | https://images.unsplash.com/photo-1543489822-c49534f3271f |
 | assets/img/services/ground-transportation.jpg | Nicolai Berntsen | https://images.unsplash.com/photo-1432462770865-65b70566d673 |
-| assets/img/services/itinerary-design.jpg | Glenn Carstens-Peters | https://images.unsplash.com/photo-1499591934245-40b55745b905 |
 | assets/img/packages/index.jpg | Rohim Ari | https://images.unsplash.com/photo-1665234811705-02e42eda85d2 |
-| assets/img/packages/private-trip.jpg | Johnny Africa | https://images.unsplash.com/photo-1653404786584-2166b81a5b3c |
-| assets/img/packages/sharing-trip.jpg | Ichsan Chairul | https://images.unsplash.com/photo-1785038481455-d0b713d69a73 |
-| assets/img/packages/one-day-trip.jpg | Zidhan Ibrahim | https://images.unsplash.com/photo-1619382997249-4b126250d03e |
-| assets/img/packages/3d2n.jpg | Frans Daniels | https://images.unsplash.com/photo-1578929470446-c4a1b0da590a |
-| assets/img/packages/4d3n.jpg | Dhiemas Afif Febriyan | https://images.unsplash.com/photo-1719369689684-542536915032 |
 | assets/img/packages/honeymoon.jpg | M. Rosyadi Aulawi | https://images.unsplash.com/photo-1793170206387-1d79d5efaa92 |
 | assets/img/packages/anniversary.jpg | Holger Woizick | https://images.unsplash.com/photo-1639244132045-94c307ff4bfc |
 | assets/img/packages/corporate-event.jpg | Matthew Hamilton | https://images.unsplash.com/photo-1722032259251-91cc9365b349 |
-| assets/img/services/ground-transportation/luxury-vehicles.jpg | Saim Munib | https://images.unsplash.com/photo-1776924550855-ebe29ac3a13c |
-| assets/img/services/ground-transportation/group-transportation.jpg | Mostafa tarek | https://images.unsplash.com/photo-1602721186896-1b21c7405c0b |
-| assets/img/services/ground-transportation/private-transfers.jpg | Holiday Extras | https://images.unsplash.com/photo-1772468237159-674f05233185 |
 | assets/img/services/yacht-boat-phinisi/vvip.jpg | Oliver Hayes | https://images.unsplash.com/photo-1697124510322-27ef594f67fd |
 | assets/img/services/experiences/water-activities.jpg | Ishan @seefromthesky | https://images.unsplash.com/photo-1484896104369-90eb48a7596b |
 | assets/img/assets/img/padar-island-phone.jpg | Mitch Hodiono | https://images.unsplash.com/photo-1660279582815-8d9a2b0d7e27 |
+| assets/img/destinations/wayag-island.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605314-18648cfc3428 |
+| assets/img/destinations/piaynemo.jpg | SnapSaga | https://images.unsplash.com/photo-1724258455199-b735e0754adb |
+| assets/img/destinations/sauwandarek.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605307-395ace742240 |
+| assets/img/destinations/timbul-sand.jpg | Sole Sensei | https://images.unsplash.com/photo-1632126313450-1e74e4cfab3a |
+| assets/img/destinations/harfat.jpg | Ernests Vaga | https://images.unsplash.com/photo-1650509009946-32b00cb21a0a |
+| assets/img/destinations/dafalen.jpg | Bart ter Haar | https://images.unsplash.com/photo-1675377668920-86545643d25c |
+| assets/img/destinations/region-raja-ampat.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605293-2280634db93b |
+| assets/img/packages/komodo-tour.jpg | Wayan Aditya | https://images.unsplash.com/photo-1696488997773-3982fd023c20 |
+| assets/img/packages/raja-ampat-tour.jpg | Satria | https://images.unsplash.com/photo-1789660860147-a23165e11529 |
+| assets/img/packages/yacht-party.jpg | Eugene Chystiakov | https://images.unsplash.com/photo-1562281302-809108fd533c |
+| assets/img/packages/helicopter-tour.jpg | Stepan Konev | https://images.unsplash.com/photo-1709673028708-a3cce0396bf5 |
+| assets/img/services/ground-transportation/helicopter.jpg | James Coleman | https://images.unsplash.com/photo-1568518988484-a4cd9667bd80 |

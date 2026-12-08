@@ -571,8 +571,8 @@ def package_category_page(pg, p):
                 pic_style(pg, "packages", p["slug"] + "-" + v["slug"], v["pic"]),
                 meta=t(v["duration"]), link_label=t(UI["view_package"]))
         for v in p["variants"])
-    body = (hero + f'<div class="wrap"><div class="block"><p class="lead">{esc(t(p["intro"]))}</p></div>'
-            f'<div class="grid g3">{cards}</div></div>' + cta_band(pg))
+    body = (hero + f'<div class="wrap"><div class="svc-intro"><h2>{esc(name)}</h2>'
+            f'<p>{esc(t(p["intro"]))}</p></div><div class="grid g3 variants">{cards}</div></div>' + cta_band(pg))
     return layout(pg, f"{name} | Komodo and Ko", t(p["intro"])[:155], body)
 
 

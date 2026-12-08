@@ -456,7 +456,7 @@ body.menu-open{overflow:hidden}
 .offer-text .lead{font-family:var(--serif);font-size:clamp(25px,2.2vw,32px);line-height:1.35;color:var(--forest)}
 .facts-name{font-size:14.5px;letter-spacing:.04em;color:var(--brass);margin-bottom:8px}
 .facts-text{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--forest);margin-bottom:28px}
-.grid.offers{padding:40px 0 140px}
+.grid.offers,.grid.variants{padding:40px 0 140px}
 .item.has-pic{border-top:0;padding-top:0}
 .item-pic{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--forest);margin-bottom:26px}
 .item-pic .bg{position:absolute;inset:0;transition:transform 1.3s var(--ease)}
