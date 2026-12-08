@@ -99,6 +99,27 @@
     if (e.key === "Escape") { setOpen(null, false); document.body.classList.remove("menu-open"); }
   });
 
+  /* Package pickers: a <select> that jumps straight to the chosen duration's page */
+  document.querySelectorAll("select[data-nav]").forEach(function (sel) {
+    sel.addEventListener("change", function () { if (sel.value) window.location.href = sel.value; });
+  });
+
+  /* Destination regions: open the one named in the URL hash, and keep the hash
+     in sync as guests open and close them so the link stays shareable */
+  var regions = Array.prototype.slice.call(document.querySelectorAll("details.region"));
+  if (regions.length) {
+    var fromHash = document.getElementById(location.hash.slice(1));
+    if (fromHash && fromHash.matches("details.region")) {
+      fromHash.setAttribute("open", "");
+      requestAnimationFrame(function () { fromHash.scrollIntoView({ block: "start" }); });
+    }
+    regions.forEach(function (r) {
+      r.addEventListener("toggle", function () {
+        if (r.open) history.replaceState(null, "", "#" + r.id);
+      });
+    });
+  }
+
   /* Mobile drawer */
   var burger = document.querySelector(".burger");
   var drawer = document.querySelector(".drawer");

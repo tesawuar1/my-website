@@ -312,6 +312,31 @@ body.menu-open{overflow:hidden}
 .rail::-webkit-scrollbar{display:none}
 .rail .ed{scroll-snap-align:start}
 
+/* Package picker card: a category (Komodo Tour, Raja Ampat Tour) with a
+   dropdown of durations instead of a single link */
+.ed.cat .pic{display:block}
+.ed.cat select{width:100%;margin-top:16px;font:inherit;font-size:15.5px;color:var(--forest);border:1px solid var(--line);
+  padding:12px 14px;background:var(--paper);cursor:pointer;transition:border-color .25s}
+.ed.cat select:focus{outline:none;border-color:var(--forest)}
+
+/* Other durations of the same package, shown as a simple link list */
+.other-durations{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:4px}
+.other-durations a{font-family:var(--serif);font-size:19px;color:var(--forest);padding:4px 0;border-bottom:1px solid var(--line)}
+.other-durations a:hover{color:var(--moss)}
+
+/* Destination regions: two accordion cards; opening one reveals its places */
+.regions{display:grid;gap:20px}
+.region{border:1px solid var(--line);background:var(--paper)}
+.region summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:140px 1fr auto;align-items:center;gap:24px;padding:20px 28px}
+.region summary::-webkit-details-marker{display:none}
+.region summary .bg{width:140px;height:100px;border-radius:2px;background-repeat:no-repeat}
+.region-txt h3{font-size:clamp(26px,2.6vw,36px);margin:2px 0 4px}
+.region-txt p{color:var(--ink2);font-size:15.5px;max-width:52ch}
+.region summary .chev{width:16px;height:16px;border-right:1.3px solid var(--forest);border-bottom:1.3px solid var(--forest);
+  transform:rotate(45deg);transition:transform .3s var(--ease);justify-self:end}
+.region[open] summary .chev{transform:rotate(-135deg)}
+.region-grid{padding:8px 28px 36px}
+
 /* Why choose us */
 .why{background:var(--forest);color:var(--ivory);padding:140px 0}
 .why h2{color:var(--ivory);max-width:620px}
@@ -552,6 +577,11 @@ body.menu-open{overflow:hidden}
   .enq-side{padding:34px 26px}
   .spot .lbl{font-size:14px}
   .rail{grid-auto-columns:78vw;gap:18px;padding:0 20px 8px;scroll-padding:0 20px}
+  .region summary{grid-template-columns:1fr auto;grid-template-areas:"pic chev" "txt txt";gap:14px 16px;padding:18px 20px}
+  .region summary .bg{grid-area:pic;width:100%;height:120px}
+  .region-txt{grid-area:txt}
+  .region summary .chev{grid-area:chev;align-self:start}
+  .region-grid{padding:4px 20px 28px}
 }
 @media (max-aspect-ratio:4/5){
   .cam .plate{top:34%;height:66%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%);mask-image:linear-gradient(180deg,transparent 0,#000 6%)}

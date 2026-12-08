@@ -11,7 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import re  # noqa: E402
-from content_dest import DESTINATIONS, DEST_HEADINGS  # noqa: E402
+from content_dest import DESTINATIONS, DEST_HEADINGS, REGIONS  # noqa: E402
 from content_offers import OFFERS, POINTS_TITLE, SEE_TITLE  # noqa: E402
 from content_main import (  # noqa: E402
     ABOUT, CONTACT, ENQUIRY, HOME, PACKAGES, PRIVACY, SERVICES, UI,
@@ -112,6 +112,19 @@ def sub_href(pg, s, a):
     return pg.link(service_own_page(s)) + "#" + a
 
 
+def package_own_page(p):
+    """packages/<slug>.html normally, but packages/<slug>/index.html when it has
+    several durations — otherwise that file would collide with the
+    packages/<slug>/ folder those duration pages live in, once URLs drop the .html."""
+    if p.get("variants"):
+        return f"packages/{p['slug']}/index.html"
+    return f"packages/{p['slug']}.html"
+
+
+def variant_href(pg, p, v):
+    return pg.link(f"packages/{p['slug']}/{v['slug']}.html")
+
+
 def nav(pg):
     t = pg.t
     svc_cols = []
@@ -119,8 +132,8 @@ def nav(pg):
         subs = "" if s.get("steps") else "".join(
             f'<a class="sub" href="{sub_href(pg, s, a)}">{esc(t(n))}</a>' for a, n, _ in s["items"])
         svc_cols.append(f'<div><h4><a href="{pg.link(service_own_page(s))}">{esc(t(s["name"]))}</a></h4>{subs}</div>')
-    pkg_links = "".join(f'<a class="sub" href="{pg.link("packages/" + p["slug"] + ".html")}">{esc(t(p["name"]))}</a>' for p in PACKAGES)
-    dest_links = "".join(f'<a class="sub" href="{pg.link("destinations/" + d["slug"] + ".html")}">{esc(t(d["name"]))}</a>' for d in DESTINATIONS)
+    pkg_links = "".join(f'<a class="sub" href="{pg.link(package_own_page(p))}">{esc(t(p["name"]))}</a>' for p in PACKAGES)
+    dest_links = "".join(f'<a class="sub" href="{pg.link("destinations/index.html")}#{r["slug"]}">{esc(t(r["name"]))}</a>' for r in REGIONS)
 
     def cols_panel(intro, links, all_href, all_label):
         return (f'<div class="dd dd-cols"><div class="dd-in"><div class="dd-intro"><p>{esc(t(intro))}</p>'
@@ -177,7 +190,7 @@ def footer(pg):
       <li><a href="mailto:{CONTACT["email_enquiry"]}">{CONTACT["email_enquiry"]}</a></li>
       <li><small>WhatsApp</small><a href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{CONTACT["whatsapp_display"]}</a></li>
       <li><small>{esc(t(UI["footer_company"]))}</small><span>{esc(CONTACT["company"])}</span></li>
-      <li><small>{esc(t(UI["footer_office"]))}</small><a href="{CONTACT["map_url"]}" target="_blank" rel="noopener">{esc(CONTACT["address"])}</a></li></ul></div>
+      <li><small>{esc(t(UI["footer_office"]))}</small><span>{esc(CONTACT["address"])}</span></li></ul></div>
     <div><h3>{esc(t(UI["footer_partner"]))}</h3><ul class="f-list">
       <li><a href="mailto:{CONTACT["email_partner"]}">{CONTACT["email_partner"]}</a></li></ul></div>
     <div><h3>{esc(t(UI["footer_follow"]))} @komodoandko</h3><ul class="f-list">{socials}</ul></div>
@@ -309,19 +322,43 @@ def services_index_block(pg):
     return f'<div class="svc"><div class="svc-media" aria-hidden="true">{media}</div><div class="svc-list">{rows}</div></div>'
 
 
-def package_grid(pg, cls="pk", exclude=None):
+def package_card(pg, p, dropdown=False):
+    """A package card. Categories with several durations (Komodo Tour, Raja Ampat
+    Tour) get a dropdown of their variants when dropdown=True, so picking one goes
+    straight to that variant's page; otherwise it is a plain link to its own page."""
+    t = pg.t
+    cat_href = pg.link(package_own_page(p))
+    style = pic_style(pg, "packages", p["slug"], p["pic"])
+    if dropdown and p.get("variants"):
+        opts = []
+        for v in p["variants"]:
+            opts.append(f'<option value="{variant_href(pg, p, v)}">{esc(t(v["name"]))}</option>')
+        opts = "".join(opts)
+        return (f'<div class="ed cat"><a class="pic" href="{cat_href}"><div class="bg" style="{style}"></div></a>'
+                f'<div class="txt"><span class="meta">{esc(t(p["duration"]))}</span><h3>{esc(t(p["name"]))}</h3>'
+                f'<select data-nav aria-label="{esc(t(p["name"]))}">'
+                f'<option value="{cat_href}" selected>{esc(t(UI["choose_duration"]))}</option>{opts}</select></div></div>')
+    return ed_card(cat_href, t(p["name"]), style, meta=t(p["duration"]), link_label=t(UI["view_package"]))
+
+
+def package_grid(pg, cls="g3", exclude=None, dropdown=False):
     t = pg.t
     items = [p for p in PACKAGES if p["slug"] != exclude]
-    return f'<div class="grid {cls}">' + "".join(
-        ed_card(pg.link(f"packages/{p['slug']}.html"), t(p["name"]), pic_style(pg, "packages", p["slug"], p["pic"]),
-                meta=t(p["duration"]), link_label=t(UI["view_package"]))
-        for p in items) + "</div>"
+    return f'<div class="grid {cls}">' + "".join(package_card(pg, p, dropdown=dropdown) for p in items) + "</div>"
 
 
 def dest_card(pg, d, desc=True):
     t = pg.t
     return ed_card(pg.link(f"destinations/{d['slug']}.html"), t(d["name"]), pic_style(pg, "destinations", d["slug"], d["pic"]),
                    t(d["short"]) if desc else None)
+
+
+def region_card(pg, r):
+    t = pg.t
+    n = len([d for d in DESTINATIONS if d["region"] == r["slug"]])
+    style = pic_style(pg, "destinations", "region-" + r["slug"], r["pic"])
+    return ed_card(pg.link("destinations/index.html") + "#" + r["slug"], t(r["name"]), style,
+                   t(r["short"]), meta=t(UI["places_count"]).format(n=n), link_label=t(UI["view_region"]))
 
 
 # ---------------------------------------------------------------------------
@@ -338,11 +375,8 @@ def home(pg):
         for x, y, lab, val in H["hotspots"])
     feats = "".join(f'<a href="{pg.link(service_own_page(s))}">{esc(t(s["name"]))}</a>' for s in SERVICES)
     why = "".join(f"<div><h3>{esc(t(a))}</h3><p>{esc(t(b))}</p></div>" for a, b in H["why"])
-    rail = "".join(dest_card(pg, d) for d in DESTINATIONS)
-    pkg_rail = "".join(
-        ed_card(pg.link(f"packages/{p['slug']}.html"), t(p["name"]), pic_style(pg, "packages", p["slug"], p["pic"]),
-                meta=t(p["duration"]), link_label=t(UI["view_package"]))
-        for p in PACKAGES if p.get("home"))
+    rail = "".join(region_card(pg, r) for r in REGIONS)
+    pkg_rail = "".join(package_card(pg, p, dropdown=True) for p in PACKAGES if p.get("home"))
 
     body = f"""
 <section id="story" data-scene="0" aria-label="Komodo and Ko">
@@ -475,7 +509,7 @@ def related_card(pg, path):
     parts = path[:-5].split("/")
     if parts[0] == "packages":
         p = next(x for x in PACKAGES if x["slug"] == parts[1])
-        return ed_card(pg.link(path), t(p["name"]), pic_style(pg, "packages", p["slug"], p["pic"]), meta=t(p["duration"]))
+        return ed_card(pg.link(package_own_page(p)), t(p["name"]), pic_style(pg, "packages", p["slug"], p["pic"]), meta=t(p["duration"]))
     if parts[0] == "destinations":
         d = next(x for x in DESTINATIONS if x["slug"] == parts[1])
         return dest_card(pg, d)
@@ -520,15 +554,48 @@ def packages_index(pg):
     t = pg.t
     title = t(UI["nav_packages"])
     body = page_hero(pg, title, t(UI["dd_packages"]), [(title, None)], pic_style(pg, "packages", "index", ("padar-island", "70% 60%", "cover"))) + \
-        f'<section class="sec"><div class="wrap">{package_grid(pg, cls="g3")}</div></section>' + cta_band(pg)
+        f'<section class="sec"><div class="wrap">{package_grid(pg, cls="g3", dropdown=True)}</div></section>' + cta_band(pg)
     return layout(pg, f"{title} | Komodo and Ko", t(UI["dd_packages"]), body)
 
 
-def package_page(pg, p):
+def package_category_page(pg, p):
+    """Landing page for a package that has several durations (Komodo Tour, Raja
+    Ampat Tour): an intro plus a card for every duration, and the same dropdown
+    shown on the packages grid so guests can jump straight to one."""
     t = pg.t
     name = t(p["name"])
     hero = page_hero(pg, name, t(p["duration"]), [(t(UI["nav_packages"]), pg.link("packages/index.html")), (name, None)],
                      pic_style(pg, "packages", p["slug"], p["pic"]))
+    cards = "".join(
+        ed_card(variant_href(pg, p, v), t(v["name"]),
+                pic_style(pg, "packages", p["slug"] + "-" + v["slug"], v["pic"]),
+                meta=t(v["duration"]), link_label=t(UI["view_package"]))
+        for v in p["variants"])
+    body = (hero + f'<div class="wrap"><div class="block"><p class="lead">{esc(t(p["intro"]))}</p></div>'
+            f'<div class="grid g3">{cards}</div></div>' + cta_band(pg))
+    return layout(pg, f"{name} | Komodo and Ko", t(p["intro"])[:155], body)
+
+
+def package_variant_page(pg, p, v):
+    """One duration of a package category, e.g. Komodo Tour's 5D4N (Private)."""
+    t = pg.t
+    cat_name, name = t(p["name"]), t(v["name"])
+    cat_href = pg.link(package_own_page(p))
+    hero = page_hero(pg, f"{cat_name} – {name}", t(v["duration"]),
+                     [(t(UI["nav_packages"]), pg.link("packages/index.html")),
+                      (cat_name, cat_href), (name, None)],
+                     pic_style(pg, "packages", p["slug"] + "-" + v["slug"], v["pic"]))
+    others = [x for x in p["variants"] if x["slug"] != v["slug"]]
+    other_links = "".join(f'<a class="sub" href="{variant_href(pg, p, x)}">{esc(t(x["name"]))}</a>' for x in others)
+    body = package_body(pg, v) + (
+        f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(cat_name)}</h2>'
+        f'<a class="link" href="{cat_href}">{esc(t(UI["view_all"]))}</a></div>'
+        f'<div class="other-durations">{other_links}</div></div></section>' if others else "") + cta_band(pg)
+    return layout(pg, f"{name} | {cat_name} | Komodo and Ko", t(v["intro"])[:155], body)
+
+
+def package_body(pg, p):
+    t = pg.t
     blocks = [f'<div class="block"><p class="lead">{esc(t(p["intro"]))}</p></div>']
     if p.get("options"):
         opts = "".join(f"<div><h3>{esc(t(a))}</h3><p>{esc(t(b))}</p></div>" for a, b in p["options"])
@@ -550,9 +617,19 @@ def package_page(pg, p):
       <div><dt>{esc(t(UI["price"]))}</dt><dd class="price">{esc(price)}</dd></div></dl>
       <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
       <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
+    return f'<div class="wrap"><div class="pkg"><div>{"".join(blocks)}</div>{facts}</div></div>'
+
+
+def package_page(pg, p):
+    """A package with no separate durations (Anniversary, Honeymoon, Corporate
+    Event, Yacht Party, Helicopter Tour): one page, like before."""
+    t = pg.t
+    name = t(p["name"])
+    hero = page_hero(pg, name, t(p["duration"]), [(t(UI["nav_packages"]), pg.link("packages/index.html")), (name, None)],
+                     pic_style(pg, "packages", p["slug"], p["pic"]))
     others = (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["other_packages"]))}</h2></div>'
               f'{package_grid(pg, cls="g4", exclude=p["slug"])}</div></section>')
-    body = hero + f'<div class="wrap"><div class="pkg"><div>{"".join(blocks)}</div>{facts}</div></div>' + others + cta_band(pg)
+    body = hero + package_body(pg, p) + others + cta_band(pg)
     return layout(pg, f"{name} | Komodo and Ko", t(p["intro"])[:155], body)
 
 
@@ -562,9 +639,20 @@ def package_page(pg, p):
 def destinations_index(pg):
     t = pg.t
     title = t(UI["nav_destinations"])
+
+    def region_block(r):
+        items = [d for d in DESTINATIONS if d["region"] == r["slug"]]
+        cards = "".join(dest_card(pg, d) for d in items)
+        style = pic_style(pg, "destinations", "region-" + r["slug"], r["pic"])
+        count = t(UI["places_count"]).format(n=len(items))
+        return (f'<details class="region" id="{r["slug"]}"><summary><div class="bg" style="{style}"></div>'
+                f'<div class="region-txt"><span class="meta">{esc(count)}</span><h3>{esc(t(r["name"]))}</h3>'
+                f'<p>{esc(t(r["short"]))}</p></div><i class="chev" aria-hidden="true"></i></summary>'
+                f'<div class="grid g3 region-grid">{cards}</div></details>')
+
+    regions = "".join(region_block(r) for r in REGIONS)
     body = page_hero(pg, title, t(UI["dd_destinations"]), [(title, None)], pic_style(pg, "destinations", "index", ("padar-island", "50% 50%", "cover"))) + \
-        '<section class="sec"><div class="wrap"><div class="grid g3">' + "".join(dest_card(pg, d) for d in DESTINATIONS) + \
-        '</div></div></section>' + cta_band(pg)
+        f'<section class="sec"><div class="wrap"><div class="regions">{regions}</div></div></section>' + cta_band(pg)
     return layout(pg, f"{title} | Komodo and Ko", t(UI["dd_destinations"]), body)
 
 
@@ -585,9 +673,10 @@ def destination_page(pg, d):
     article = (f'<div class="wrap"><div class="article"><nav class="toc" aria-label="{esc(t(UI["on_this_page"]))}">'
                f'<span class="label">{esc(t(UI["on_this_page"]))}</span>{"".join(toc)}</nav>'
                f'<div class="prose">{"".join(secs)}</div></div></div>')
-    related = [x for x in DESTINATIONS if x["slug"] != d["slug"]]
-    idx = DESTINATIONS.index(d)
-    pick = [related[(idx + i) % len(related)] for i in range(4)]
+    same_region = [x for x in DESTINATIONS if x["region"] == d["region"]]
+    related = [x for x in same_region if x["slug"] != d["slug"]]
+    idx = same_region.index(d)
+    pick = [related[(idx + i) % len(related)] for i in range(min(4, len(related)))]
     more = (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["more_destinations"]))}</h2>'
             f'<a class="link" href="{pg.link("destinations/index.html")}">{esc(t(UI["all_destinations"]))}</a></div>'
             '<div class="grid g4">' + "".join(dest_card(pg, x) for x in pick) + "</div></div></section>")
@@ -849,7 +938,12 @@ def build():
                 if f"{s['slug']}/{it[0]}" in OFFERS:
                     pages[f"services/{s['slug']}/{it[0]}.html"] = (lambda s, it: lambda pg: offer_page(pg, s, it))(s, it)
         for p in PACKAGES:
-            pages[f"packages/{p['slug']}.html"] = (lambda p: lambda pg: package_page(pg, p))(p)
+            if p.get("variants"):
+                pages[package_own_page(p)] = (lambda p: lambda pg: package_category_page(pg, p))(p)
+                for v in p["variants"]:
+                    pages[f"packages/{p['slug']}/{v['slug']}.html"] = (lambda p, v: lambda pg: package_variant_page(pg, p, v))(p, v)
+            else:
+                pages[package_own_page(p)] = (lambda p: lambda pg: package_page(pg, p))(p)
         for d in DESTINATIONS:
             pages[f"destinations/{d['slug']}.html"] = (lambda d: lambda pg: destination_page(pg, d))(d)
         all_paths = list(pages)

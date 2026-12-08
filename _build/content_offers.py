@@ -32,7 +32,7 @@ OFFERS = {
             L("A route and daily schedule designed around you", "Rute dan jadwal harian yang dirancang untuk Anda"),
             L("Meals, snorkeling equipment and Labuan Bajo transfers arranged", "Makanan, peralatan snorkeling, dan transfer di Labuan Bajo sudah diatur"),
         ],
-        "see": ["packages/private-trip.html", "packages/honeymoon.html", "packages/4d3n.html"],
+        "see": ["packages/komodo-tour.html", "packages/honeymoon.html"],
     },
     "yacht-boat-phinisi/vip": {
         "img": ("services", "yacht-boat-phinisi"),
@@ -51,10 +51,10 @@ OFFERS = {
             L("Meals on board, mineral water, coffee and tea", "Makan di kapal, air mineral, kopi, dan teh"),
             L("Snorkeling equipment and life jackets", "Peralatan snorkeling dan jaket pelampung"),
         ],
-        "see": ["packages/private-trip.html", "packages/3d2n.html", "packages/anniversary.html"],
+        "see": ["packages/komodo-tour.html", "packages/anniversary.html"],
     },
     "yacht-boat-phinisi/deluxe": {
-        "img": ("packages", "private-trip"),
+        "img": ("packages", "komodo-tour"),
         "lead": L("Comfortable boats with private cabins, and very good value.",
                   "Kapal yang nyaman dengan kabin pribadi, dengan harga yang sangat sepadan."),
         "paras": [
@@ -69,25 +69,7 @@ OFFERS = {
             L("Meals on board, mineral water, coffee and tea", "Makan di kapal, air mineral, kopi, dan teh"),
             L("Tour guide, snorkeling equipment and life jackets", "Pemandu wisata, peralatan snorkeling, dan jaket pelampung"),
         ],
-        "see": ["packages/sharing-trip.html", "packages/3d2n.html", "packages/private-trip.html"],
-    },
-    "yacht-boat-phinisi/speedboat": {
-        "img": ("packages", "one-day-trip"),
-        "lead": L("The fastest way to see the highlights of Komodo National Park.",
-                  "Cara tercepat untuk menikmati destinasi utama Taman Nasional Komodo."),
-        "paras": [
-            L("A speedboat covers in one day what a larger boat reaches in two. It is ideal for day trips, tight schedules and early starts to reach Padar before the crowds.",
-              "Speedboat dapat menjangkau dalam satu hari apa yang ditempuh kapal besar dalam dua hari. Cocok untuk trip sehari, jadwal yang padat, dan berangkat pagi agar tiba di Padar sebelum ramai."),
-            L("Choose a private speedboat for your own group and timing, or join a sharing trip on a fixed route.",
-              "Pilih speedboat private untuk rombongan dan jadwal Anda sendiri, atau bergabung dalam sharing trip dengan rute yang sudah ditentukan."),
-        ],
-        "points": [
-            L("Full-day trips, private or sharing", "Trip sehari penuh, private atau sharing"),
-            L("Early departure for Padar, Pink Beach and Komodo Island", "Berangkat pagi menuju Padar, Pink Beach, dan Pulau Komodo"),
-            L("Snorkeling stops at Taka Makassar and Manta Point", "Singgah untuk snorkeling di Taka Makassar dan Manta Point"),
-            L("Tour guide, snorkeling equipment and life jackets", "Pemandu wisata, peralatan snorkeling, dan jaket pelampung"),
-        ],
-        "see": ["packages/one-day-trip.html", "destinations/padar-island.html", "destinations/manta-point.html"],
+        "see": ["packages/komodo-tour.html"],
     },
     # ------------------------------------------------------------ Experiences
     "experiences/island-hopping": {
@@ -142,7 +124,7 @@ OFFERS = {
             L("Established dive centres and experienced guides", "Pusat selam terpercaya dan pemandu berpengalaman"),
             L("Leisure, diving or combination trips", "Trip santai, diving, atau kombinasi keduanya"),
         ],
-        "see": ["destinations/batu-bolong.html", "destinations/manta-point.html", "packages/4d3n.html"],
+        "see": ["destinations/batu-bolong.html", "destinations/manta-point.html", "packages/komodo-tour.html"],
     },
     "experiences/water-activities": {
         "img": ("services/experiences", "water-activities"),
@@ -215,5 +197,25 @@ OFFERS = {
             L("One point of contact for the whole trip", "Satu kontak untuk seluruh perjalanan"),
         ],
         "see": ["packages/corporate-event.html", "services/ground-transportation.html", "services/stays.html"],
+    },
+    "experiences/helicopter-tour": {
+        "img": ("packages", "helicopter-tour"),
+        "lead": L("See Komodo National Park from above, or skip the road and the harbour altogether.",
+                  "Lihat Taman Nasional Komodo dari udara, atau lewati jalan darat dan pelabuhan sepenuhnya."),
+        "paras": [
+            L("A helicopter changes how you see the park: Padar's three bays, the coastline and the open sea laid out below you, "
+              "all in a short flight.",
+              "Helikopter mengubah cara Anda melihat taman nasional: tiga teluk Padar, garis pantai, dan laut lepas terhampar di bawah Anda, "
+              "semuanya dalam penerbangan singkat."),
+            L("We also arrange helicopter transfers for guests who want to skip the drive or the harbour, timed around your flights.",
+              "Kami juga mengatur transfer helikopter bagi tamu yang ingin melewati perjalanan darat atau pelabuhan, diatur waktunya sesuai jadwal penerbangan Anda."),
+        ],
+        "points": [
+            L("Private helicopter charter for your group", "Sewa helikopter pribadi untuk rombongan Anda"),
+            L("Scenic flights over Padar, Komodo and nearby islands", "Penerbangan panorama di atas Padar, Komodo, dan pulau-pulau di sekitarnya"),
+            L("Fast transfers between the airport, hotel or harbour", "Transfer cepat antara bandara, hotel, atau pelabuhan"),
+            L("Flexible timing, including sunrise and sunset flights", "Waktu fleksibel, termasuk penerbangan saat matahari terbit dan terbenam"),
+        ],
+        "see": ["packages/helicopter-tour.html", "services/ground-transportation.html"],
     },
 }

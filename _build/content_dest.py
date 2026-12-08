@@ -28,9 +28,27 @@ DRY_SEASON = L(
     "Musim kemarau, sekitar April hingga November, membawa laut yang tenang, air jernih, dan hari yang cerah.",
 )
 
+# Destinations are grouped into two regions. Each region gets a short landing
+# card on the destinations page; clicking it reveals the places inside it.
+REGIONS = [
+    {
+        "slug": "komodo",
+        "name": L("Komodo Island", "Pulau Komodo"),
+        "short": L("Dragons, savanna and the Seven Wonders view", "Komodo, sabana, dan pemandangan tujuh keajaiban dunia"),
+        "pic": ("komodo-dragon", "50% 35%", "cover"),
+    },
+    {
+        "slug": "raja-ampat",
+        "name": L("Raja Ampat", "Raja Ampat"),
+        "short": L("Karst islands and some of the richest reefs on earth", "Kepulauan karst dan terumbu karang terkaya di dunia"),
+        "pic": ("padar-island", "50% 20%", "cover"),
+    },
+]
+
 DESTINATIONS = [
     {
         "slug": "komodo-island",
+        "region": "komodo",
         "name": L("Komodo Island", "Pulau Komodo"),
         "short": L("Home of the Komodo dragon", "Rumah sang komodo"),
         "pic": ("komodo-dragon", "50% 35%", "cover"),
@@ -84,6 +102,7 @@ DESTINATIONS = [
     },
     {
         "slug": "pink-beach",
+        "region": "komodo",
         "name": L("Pink Beach", "Pink Beach"),
         "short": L("Soft pink sand and coral", "Pasir merah muda dan terumbu karang"),
         "pic": ("padar-island", "92% 72%", "260%"),
@@ -130,6 +149,7 @@ DESTINATIONS = [
     },
     {
         "slug": "padar-island",
+        "region": "komodo",
         "name": L("Padar Island", "Pulau Padar"),
         "short": L("The famous three-bay view", "Pemandangan tiga teluk yang terkenal"),
         "pic": ("padar-island", "50% 55%", "cover"),
@@ -180,6 +200,7 @@ DESTINATIONS = [
     },
     {
         "slug": "sebayur-island",
+        "region": "komodo",
         "name": L("Sebayur Island", "Pulau Sebayur"),
         "short": L("Calm water and coral gardens", "Air tenang dan taman karang"),
         "pic": ("padar-island", "18% 88%", "260%"),
@@ -220,6 +241,7 @@ DESTINATIONS = [
     },
     {
         "slug": "batu-bolong",
+        "region": "komodo",
         "name": L("Batu Bolong", "Batu Bolong"),
         "short": L("One of Komodo's richest dive sites", "Salah satu titik selam terbaik di Komodo"),
         "pic": ("padar-island", "96% 50%", "320%"),
@@ -260,6 +282,7 @@ DESTINATIONS = [
     },
     {
         "slug": "manta-point",
+        "region": "komodo",
         "name": L("Manta Point", "Manta Point"),
         "short": L("Swim with manta rays", "Berenang bersama pari manta"),
         "pic": ("padar-island", "62% 96%", "300%"),
@@ -300,6 +323,7 @@ DESTINATIONS = [
     },
     {
         "slug": "kelor-island",
+        "region": "komodo",
         "name": L("Kelor Island", "Pulau Kelor"),
         "short": L("A short hike, a wide view", "Pendakian singkat, pemandangan luas"),
         "pic": ("padar-island", "12% 42%", "300%"),
@@ -338,6 +362,7 @@ DESTINATIONS = [
     },
     {
         "slug": "taka-makassar",
+        "region": "komodo",
         "name": L("Taka Makassar", "Taka Makassar"),
         "short": L("A sandbank in turquoise water", "Gosong pasir di tengah laut biru toska"),
         "pic": ("padar-island", "30% 96%", "250%"),
@@ -374,6 +399,7 @@ DESTINATIONS = [
     },
     {
         "slug": "kanawa-island",
+        "region": "komodo",
         "name": L("Kanawa Island", "Pulau Kanawa"),
         "short": L("A peaceful island with an easy reef", "Pulau tenang dengan terumbu yang mudah dijangkau"),
         "pic": ("padar-island", "78% 78%", "230%"),
@@ -412,6 +438,7 @@ DESTINATIONS = [
     },
     {
         "slug": "siaba-island",
+        "region": "komodo",
         "name": L("Siaba Island", "Pulau Siaba"),
         "short": L("Snorkel with sea turtles", "Snorkeling bersama penyu"),
         "pic": ("padar-island", "8% 70%", "290%"),
@@ -448,6 +475,7 @@ DESTINATIONS = [
     },
     {
         "slug": "rinca-island",
+        "region": "komodo",
         "name": L("Rinca Island", "Pulau Rinca"),
         "short": L("Dragons, savanna and wildlife", "Komodo, sabana, dan satwa liar"),
         "pic": ("komodo-dragon", "25% 75%", "190%"),
@@ -488,6 +516,7 @@ DESTINATIONS = [
     },
     {
         "slug": "kalong-island",
+        "region": "komodo",
         "name": L("Kalong Island", "Pulau Kalong"),
         "short": L("Thousands of flying foxes at sunset", "Ribuan kalong saat matahari terbenam"),
         "pic": ("padar-island", "50% 12%", "260%"),
@@ -526,6 +555,7 @@ DESTINATIONS = [
     },
     {
         "slug": "manjarite-island",
+        "region": "komodo",
         "name": L("Manjarite Island", "Pulau Manjarite"),
         "short": L("Gentle snorkeling, clear water", "Snorkeling santai, air jernih"),
         "pic": ("padar-island", "88% 92%", "270%"),
@@ -558,6 +588,239 @@ DESTINATIONS = [
             L("Swim in calm, clear water", "Berenang di air yang tenang dan jernih"),
             L("Relax on the small beach", "Bersantai di pantai kecil"),
             L("Continue to Kalong Island for sunset", "Lanjut ke Pulau Kalong untuk menikmati matahari terbenam"),
+        ],
+    },
+    # ------------------------------------------------------------- Raja Ampat
+    {
+        "slug": "wayag-island",
+        "region": "raja-ampat",
+        "name": L("Wayag Island", "Pulau Wayag"),
+        "short": L("Raja Ampat's iconic karst viewpoint", "Pemandangan karst ikonik Raja Ampat"),
+        "pic": ("padar-island", "50% 30%", "cover"),
+        "what": L(
+            "Wayag is a cluster of steep limestone karst islands rising out of a maze of turquoise lagoons, "
+            "and the single image most people picture when they think of Raja Ampat.",
+            "Wayag adalah kelompok pulau karst batu kapur yang menjulang curam dari labirin laguna biru toska, "
+            "dan menjadi gambaran yang paling diingat orang saat memikirkan Raja Ampat.",
+        ),
+        "where": L(
+            "Wayag lies in the far north of the Raja Ampat archipelago, West Papua, and is usually reached as part of a "
+            "multi-day liveaboard route sailing north from Waisai or Sorong.",
+            "Wayag berada di bagian paling utara kepulauan Raja Ampat, Papua Barat, dan biasanya dikunjungi sebagai bagian dari "
+            "rute liveaboard beberapa hari yang berlayar ke utara dari Waisai atau Sorong.",
+        ),
+        "why": L(
+            "The view from the top, with dozens of jungle-covered islets scattered across the lagoon below, is one of the most "
+            "photographed sights in Indonesia and a highlight of any Raja Ampat trip.",
+            "Pemandangan dari puncaknya, dengan puluhan pulau kecil berhutan yang bertebaran di laguna di bawahnya, adalah salah satu "
+            "pemandangan paling banyak difoto di Indonesia dan menjadi puncak dari setiap perjalanan ke Raja Ampat.",
+        ),
+        "expect": L(
+            "A short but steep scramble over sharp limestone leads to the main viewpoint; sturdy shoes and gloves help. "
+            "Below, the lagoons are calm and ideal for swimming and snorkeling between hikes.",
+            "Jalur pendek namun curam melewati batu kapur yang tajam mengantar ke titik pandang utama; alas kaki yang kuat dan sarung tangan akan membantu. "
+            "Di bawahnya, laguna yang tenang sangat cocok untuk berenang dan snorkeling di sela pendakian.",
+        ),
+        "best": L(
+            "The dry season, from about April to November, brings calmer seas for the crossing north and clearer views from the summit.",
+            "Musim kemarau, sekitar April hingga November, membawa laut yang lebih tenang untuk pelayaran ke utara dan pemandangan yang lebih jernih dari puncak.",
+        ),
+        "todo": [
+            L("Hike to the viewpoint over the lagoon islands", "Mendaki ke titik pandang di atas laguna berpulau"),
+            L("Swim and snorkel in the sheltered lagoons", "Berenang dan snorkeling di laguna yang terlindung"),
+            L("Photograph the karst islands from the water", "Memotret pulau-pulau karst dari atas air"),
+            L("Combine with a stop at nearby Piaynemo", "Lanjutkan perjalanan ke Piaynemo yang berada tidak jauh"),
+        ],
+    },
+    {
+        "slug": "piaynemo",
+        "region": "raja-ampat",
+        "name": L("Piaynemo", "Piaynemo"),
+        "short": L("A famous viewpoint over the karst lagoon", "Titik pandang terkenal di atas laguna karst"),
+        "pic": ("padar-island", "70% 50%", "230%"),
+        "what": L(
+            "Piaynemo is a small group of karst islets known for the sweeping view from its wooden staircase viewpoint, "
+            "often described as a smaller, closer alternative to Wayag.",
+            "Piaynemo adalah kelompok pulau karst kecil yang terkenal dengan pemandangan luas dari titik pandang tangga kayunya, "
+            "sering digambarkan sebagai versi Wayag yang lebih kecil dan lebih mudah dijangkau.",
+        ),
+        "where": L(
+            "Piaynemo sits in the Dampier Strait area of Raja Ampat, closer to Waisai than Wayag, which makes it an easier "
+            "stop on shorter itineraries.",
+            "Piaynemo berada di kawasan Selat Dampier, Raja Ampat, lebih dekat ke Waisai dibanding Wayag, sehingga menjadikannya "
+            "persinggahan yang lebih mudah untuk itinerary yang lebih singkat.",
+        ),
+        "why": L(
+            "A short, well-built staircase leads to one of the best panoramic views in Raja Ampat, making it accessible "
+            "even for guests who prefer not to scramble over rock.",
+            "Tangga yang singkat dan terawat mengantar ke salah satu pemandangan panorama terbaik di Raja Ampat, menjadikannya "
+            "mudah dijangkau bahkan bagi tamu yang tidak ingin mendaki batu.",
+        ),
+        "expect": L(
+            "Wooden steps climb to a platform above the lagoon in about 10 to 15 minutes. "
+            "The water below is calm and clear, good for a swim after the climb.",
+            "Tangga kayu menanjak ke sebuah platform di atas laguna dalam waktu sekitar 10 sampai 15 menit. "
+            "Air di bawahnya tenang dan jernih, cocok untuk berenang setelah mendaki.",
+        ),
+        "best": L(
+            "Morning light keeps the climb cool and the lagoon calm. The dry season, from about April to November, offers the clearest views.",
+            "Cahaya pagi membuat pendakian lebih sejuk dan laguna lebih tenang. Musim kemarau, sekitar April hingga November, menawarkan pemandangan paling jernih.",
+        ),
+        "todo": [
+            L("Climb the staircase for the panoramic view", "Mendaki tangga untuk menikmati pemandangan panorama"),
+            L("Swim in the lagoon below the viewpoint", "Berenang di laguna di bawah titik pandang"),
+            L("Photograph the scattered karst islets", "Memotret pulau-pulau karst yang bertebaran"),
+            L("Continue north toward Wayag Island", "Lanjutkan perjalanan ke utara menuju Pulau Wayag"),
+        ],
+    },
+    {
+        "slug": "sauwandarek",
+        "region": "raja-ampat",
+        "name": L("Sauwandarek", "Sauwandarek"),
+        "short": L("A village jetty with an easy house reef", "Dermaga desa dengan terumbu yang mudah dijangkau"),
+        "pic": ("padar-island", "25% 70%", "250%"),
+        "what": L(
+            "Sauwandarek is a small village on Mansuar Island with a long jetty and a shallow house reef right offshore, "
+            "home to giant clams, reef fish and the occasional turtle.",
+            "Sauwandarek adalah desa kecil di Pulau Mansuar dengan dermaga panjang dan terumbu dangkal tepat di lepas pantai, "
+            "rumah bagi kerang raksasa, ikan karang, dan kadang penyu.",
+        ),
+        "where": L(
+            "It lies on the southern shore of Mansuar Island, in the Dampier Strait, a short boat ride from the villages "
+            "and dive resorts around Kri and Arborek.",
+            "Sauwandarek berada di sisi selatan Pulau Mansuar, di Selat Dampier, dengan jarak tempuh singkat dari desa dan "
+            "resor selam di sekitar Kri dan Arborek.",
+        ),
+        "why": L(
+            "You can snorkel straight off the jetty without a boat ride, making it a relaxed, easy stop to see healthy reef "
+            "and giant clams up close.",
+            "Anda bisa snorkeling langsung dari dermaga tanpa perlu naik kapal lagi, menjadikannya persinggahan yang santai dan "
+            "mudah untuk melihat terumbu yang sehat dan kerang raksasa dari dekat.",
+        ),
+        "expect": L(
+            "Calm, shallow water just off the jetty, with a small lake and village walk also on offer for those who want to stay on land a while.",
+            "Air yang tenang dan dangkal tepat di depan dermaga, dengan danau kecil dan jalan-jalan di desa bagi yang ingin menikmati waktu di darat.",
+        ),
+        "best": L(
+            "The dry season, from about April to November, usually has the calmest water for snorkeling off the jetty.",
+            "Musim kemarau, sekitar April hingga November, biasanya memiliki air paling tenang untuk snorkeling di dekat dermaga.",
+        ),
+        "todo": [
+            L("Snorkel from the jetty with giant clams and reef fish", "Snorkeling dari dermaga bersama kerang raksasa dan ikan karang"),
+            L("Walk through the village and meet the local community", "Berjalan-jalan di desa dan bertemu warga setempat"),
+            L("Visit the nearby lake", "Mengunjungi danau kecil di dekatnya"),
+            L("Combine with a stop at Pasir Timbul sandbank", "Lanjutkan perjalanan ke gosong pasir Pasir Timbul"),
+        ],
+    },
+    {
+        "slug": "timbul-sand",
+        "region": "raja-ampat",
+        "name": L("Pasir Timbul (Timbul Sand)", "Pasir Timbul"),
+        "short": L("A sandbank that appears with the tide", "Gosong pasir yang muncul mengikuti air"),
+        "pic": ("padar-island", "40% 90%", "240%"),
+        "what": L(
+            "Pasir Timbul, meaning \"sand that rises\", is a narrow white sandbank that appears between islands as the tide drops, "
+            "surrounded by shallow, impossibly clear water.",
+            "Pasir Timbul, yang berarti \"pasir yang muncul\", adalah gosong pasir putih tipis yang muncul di antara pulau-pulau saat air surut, "
+            "dikelilingi air dangkal yang sangat jernih.",
+        ),
+        "where": L(
+            "It lies in the Dampier Strait area of Raja Ampat, near Mansuar and the surrounding islands, and is usually "
+            "visited as a short stop between dive or snorkel sites.",
+            "Pasir Timbul berada di kawasan Selat Dampier, Raja Ampat, dekat Pulau Mansuar dan pulau-pulau di sekitarnya, dan biasanya "
+            "dikunjungi sebagai persinggahan singkat di antara lokasi diving atau snorkeling.",
+        ),
+        "why": L(
+            "Standing on a thin strip of sand with open sea on both sides, with nothing else in sight, is a simple and memorable moment "
+            "on a Raja Ampat trip.",
+            "Berdiri di atas jalur pasir tipis dengan laut terbuka di kedua sisinya, tanpa pemandangan lain, menjadi momen sederhana namun berkesan "
+            "dalam perjalanan ke Raja Ampat.",
+        ),
+        "expect": L(
+            "How much sand is visible depends entirely on the tide; we plan the visit around the tide tables for your travel date. "
+            "There is no shade, so bring sun protection.",
+            "Luas pasir yang terlihat sepenuhnya bergantung pada pasang surut; kami mengatur waktu kunjungan sesuai jadwal pasang surut pada tanggal perjalanan Anda. "
+            "Tidak ada tempat berteduh, jadi bawalah pelindung matahari.",
+        ),
+        "best": L(
+            "Low tide, in the dry season. We time the stop to match the tide on the day.",
+            "Saat air surut, di musim kemarau. Kami menyesuaikan waktu persinggahan dengan pasang surut pada hari itu.",
+        ),
+        "todo": [
+            L("Walk the sandbank between the open sea", "Berjalan di gosong pasir di antara laut terbuka"),
+            L("Swim in the shallow, clear water around it", "Berenang di air dangkal dan jernih di sekitarnya"),
+            L("Take photos from the water and the sand", "Berfoto dari air maupun dari atas pasir"),
+            L("Combine with snorkeling at Sauwandarek", "Lanjutkan dengan snorkeling di Sauwandarek"),
+        ],
+    },
+    {
+        "slug": "harfat",
+        "region": "raja-ampat",
+        "name": L("Harfat", "Harfat"),
+        "short": L("A quiet bay away from the crowds", "Teluk yang tenang dan sepi pengunjung"),
+        "pic": ("padar-island", "60% 15%", "260%"),
+        "what": L(
+            "Harfat is a quiet bay within the Raja Ampat archipelago, with calm water and a reef that sees far fewer visitors "
+            "than the better-known sites nearby.",
+            "Harfat adalah teluk yang tenang di dalam kepulauan Raja Ampat, dengan air yang tenang dan terumbu yang jauh lebih sepi pengunjung "
+            "dibanding lokasi terkenal di sekitarnya.",
+        ),
+        "where": L(
+            "It is included on multi-day Raja Ampat routes as a quieter stop between the more famous sights, with the exact "
+            "timing planned around your itinerary and the weather.",
+            "Harfat termasuk dalam rute Raja Ampat beberapa hari sebagai persinggahan yang lebih tenang di antara destinasi yang lebih terkenal, "
+            "dengan waktu yang disesuaikan dengan itinerary dan cuaca Anda.",
+        ),
+        "why": L(
+            "It is a good place to slow down between the busier karst viewpoints, with calm water that suits relaxed snorkeling and swimming.",
+            "Tempat yang pas untuk melambatkan ritme di antara titik pandang karst yang lebih ramai, dengan air tenang yang cocok untuk snorkeling dan berenang santai.",
+        ),
+        "expect": L(
+            "A peaceful bay with limited facilities, so we bring everything you need on board. Conditions are usually calm and suit all swimmers.",
+            "Teluk yang tenang dengan fasilitas terbatas, sehingga semua kebutuhan kami siapkan di kapal. Kondisinya biasanya tenang dan cocok untuk semua perenang.",
+        ),
+        "best": L(
+            "The dry season, from about April to November, offers the calmest conditions for this stop.",
+            "Musim kemarau, sekitar April hingga November, menawarkan kondisi paling tenang untuk persinggahan ini.",
+        ),
+        "todo": [
+            L("Snorkel a quiet reef away from the crowds", "Snorkeling di terumbu yang tenang dan sepi pengunjung"),
+            L("Swim and relax between busier stops", "Berenang dan bersantai di sela persinggahan yang lebih ramai"),
+            L("Enjoy lunch on board in a calm bay", "Menikmati makan siang di kapal di teluk yang tenang"),
+        ],
+    },
+    {
+        "slug": "dafalen",
+        "region": "raja-ampat",
+        "name": L("Dafalen", "Dafalen"),
+        "short": L("A peaceful island stop in Raja Ampat", "Persinggahan pulau yang tenang di Raja Ampat"),
+        "pic": ("padar-island", "15% 45%", "220%"),
+        "what": L(
+            "Dafalen is a small, peaceful island stop within the Raja Ampat archipelago, with clear water and a relaxed atmosphere "
+            "away from the main tourist routes.",
+            "Dafalen adalah persinggahan pulau kecil yang tenang di dalam kepulauan Raja Ampat, dengan air jernih dan suasana santai "
+            "yang jauh dari jalur wisata utama.",
+        ),
+        "where": L(
+            "It is included on select multi-day Raja Ampat itineraries, with the route and timing arranged around the rest of your trip.",
+            "Dafalen termasuk dalam itinerary Raja Ampat beberapa hari tertentu, dengan rute dan waktu yang diatur sesuai dengan perjalanan Anda secara keseluruhan.",
+        ),
+        "why": L(
+            "It offers a quieter contrast to the archipelago's famous viewpoints, a good place to simply enjoy the water and the scenery.",
+            "Menawarkan suasana yang lebih tenang dibanding titik pandang terkenal di kepulauan ini, tempat yang pas untuk menikmati air dan pemandangan dengan santai.",
+        ),
+        "expect": L(
+            "A relaxed stop with calm, clear water, best enjoyed at an easy pace with time to swim and unwind on deck.",
+            "Persinggahan yang santai dengan air tenang dan jernih, paling baik dinikmati dengan ritme santai, dengan waktu untuk berenang dan bersantai di dek.",
+        ),
+        "best": L(
+            "The dry season, from about April to November, brings the calmest seas for this part of the route.",
+            "Musim kemarau, sekitar April hingga November, membawa laut paling tenang untuk bagian rute ini.",
+        ),
+        "todo": [
+            L("Swim and snorkel in calm water", "Berenang dan snorkeling di air yang tenang"),
+            L("Relax on deck between the archipelago's bigger sights", "Bersantai di dek di sela kunjungan ke destinasi utama kepulauan"),
+            L("Take in the scenery at an easy pace", "Menikmati pemandangan dengan ritme yang santai"),
         ],
     },
 ]
