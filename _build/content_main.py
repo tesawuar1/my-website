@@ -764,8 +764,8 @@ HOME = {
     ],
     "about_title": L("About Komodo and Ko", "Tentang Komodo and Ko"),
     "about_p": L(
-        "We are a concierge team for Komodo National Park and Labuan Bajo, bringing boats, stays, transport and experiences together into one easy journey.",
-        "Kami adalah tim concierge untuk Taman Nasional Komodo dan Labuan Bajo, yang menyatukan kapal, akomodasi, transportasi, dan pengalaman menjadi satu perjalanan yang mudah.",
+        "We are a luxury travel concierge team for Komodo National Park and Labuan Bajo, bringing yacht, stays, transport and experiences together into one easy journey.",
+        "Kami adalah tim concierge perjalanan mewah untuk Taman Nasional Komodo dan Labuan Bajo, yang menyatukan yacht, akomodasi, transportasi, dan pengalaman menjadi satu perjalanan yang mudah.",
     ),
 }
 

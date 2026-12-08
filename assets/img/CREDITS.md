@@ -48,3 +48,4 @@ All photos are from Unsplash and used under the Unsplash License
 | assets/img/packages/yacht-party.jpg | Eugene Chystiakov | https://images.unsplash.com/photo-1562281302-809108fd533c |
 | assets/img/packages/helicopter-tour.jpg | Stepan Konev | https://images.unsplash.com/photo-1709673028708-a3cce0396bf5 |
 | assets/img/services/ground-transportation/helicopter.jpg | James Coleman | https://images.unsplash.com/photo-1568518988484-a4cd9667bd80 |
+| assets/img/services/ground-transportation/car-rent.jpg | Andreas Rasmussen | https://images.unsplash.com/photo-1550148314-fe17400e6261 |
