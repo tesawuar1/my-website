@@ -43,7 +43,7 @@ All photos are from Unsplash and used under the Unsplash License
 | assets/img/destinations/harfat.jpg | Ernests Vaga | https://images.unsplash.com/photo-1650509009946-32b00cb21a0a |
 | assets/img/destinations/dafalen.jpg | Bart ter Haar | https://images.unsplash.com/photo-1675377668920-86545643d25c |
 | assets/img/destinations/region-raja-ampat.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605293-2280634db93b |
-| assets/img/packages/komodo-tour.jpg | Wayan Aditya | https://images.unsplash.com/photo-1696488997773-3982fd023c20 |
+| assets/img/packages/komodo-tour.jpg | Pascal van de Vendel | https://images.unsplash.com/photo-1767986857017-0b1f95af57b1 |
 | assets/img/packages/raja-ampat-tour.jpg | Satria | https://images.unsplash.com/photo-1789660860147-a23165e11529 |
 | assets/img/packages/yacht-party.jpg | Eugene Chystiakov | https://images.unsplash.com/photo-1562281302-809108fd533c |
 | assets/img/packages/helicopter-tour.jpg | Stepan Konev | https://images.unsplash.com/photo-1709673028708-a3cce0396bf5 |
