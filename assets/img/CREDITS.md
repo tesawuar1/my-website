@@ -35,7 +35,6 @@ All photos are from Unsplash and used under the Unsplash License
 | assets/img/packages/corporate-event.jpg | Matthew Hamilton | https://images.unsplash.com/photo-1722032259251-91cc9365b349 |
 | assets/img/services/yacht-boat-phinisi/vvip.jpg | Oliver Hayes | https://images.unsplash.com/photo-1697124510322-27ef594f67fd |
 | assets/img/services/experiences/water-activities.jpg | Ishan @seefromthesky | https://images.unsplash.com/photo-1484896104369-90eb48a7596b |
-| assets/img/assets/img/padar-island-phone.jpg | Mitch Hodiono | https://images.unsplash.com/photo-1660279582815-8d9a2b0d7e27 |
 | assets/img/destinations/wayag-island.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605314-18648cfc3428 |
 | assets/img/destinations/piaynemo.jpg | SnapSaga | https://images.unsplash.com/photo-1724258455199-b735e0754adb |
 | assets/img/destinations/sauwandarek.jpg | Simon Spring | https://images.unsplash.com/photo-1703769605307-395ace742240 |

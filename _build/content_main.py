@@ -82,14 +82,11 @@ UI = {
     "about": L("About Us", "Tentang Kami"),
     "rights": L("All rights reserved.", "Hak cipta dilindungi."),
     "lang_label": L("Language", "Bahasa"),
-    "scroll": L("Scroll to explore", "Gulir untuk menjelajah"),
-    "hud_park": L("Komodo National Park", "Taman Nasional Komodo"),
     "discover": L("Discover", "Jelajahi"),
     "view_package": L("View package", "Lihat paket"),
     "prev": L("Previous", "Sebelumnya"),
     "next": L("Next", "Berikutnya"),
     "hero_label": L("Komodo National Park, Indonesia", "Taman Nasional Komodo, Indonesia"),
-    "promise": L("Our promise", "Janji kami"),
     "chat_wa": L("Chat on WhatsApp", "Chat via WhatsApp"),
     "dd_packages": L(
         "Private charters, sharing trips and celebrations at sea.",
@@ -686,37 +683,7 @@ HOME = {
         "Padar Island, Komodo National Park<br>East Nusa Tenggara, Indonesia",
         "Pulau Padar, Taman Nasional Komodo<br>Nusa Tenggara Timur, Indonesia",
     ),
-    "vision_lines": [
-        L("One trusted team", "Satu tim terpercaya"),
-        L("for your entire", "untuk seluruh"),
-        L("Komodo journey", "perjalanan Komodo Anda"),
-    ],
-    "vision_p": L(
-        "Yachts, stays, transfers and experiences, planned and coordinated by people who know these islands.",
-        "Yacht, akomodasi, transfer, dan pengalaman, direncanakan dan dikoordinasikan oleh orang-orang yang mengenal pulau-pulau ini.",
-    ),
-    "acct": L(
-        "We plan the route, book the boat and the rooms, time every transfer and stay in touch with the crew, so all you have to do is show up and look around.",
-        "Kami merencanakan rute, memesan kapal dan kamar, mengatur waktu setiap transfer, dan terus berkoordinasi dengan kru, sehingga Anda cukup datang dan menikmati pemandangan.",
-    ),
-    "hotspots": [
-        # (x, y) as fractions of the Padar photo
-        (0.51, 0.58, L("Summit trail", "Jalur menuju puncak"), L("30 to 45 min hike", "Pendakian 30 sampai 45 menit")),
-        (0.42, 0.76, L("Black-sand bay", "Teluk pasir hitam"), L("Seen from the top", "Terlihat dari puncak")),
-        (0.71, 0.64, L("White-sand bay", "Teluk pasir putih"), L("Where the boats anchor", "Tempat kapal berlabuh")),
-    ],
-    "station_title": L("Komodo is wild. Your trip doesn't have to be.", "Komodo itu liar. Perjalanan Anda tidak harus begitu."),
-    "station_p": L(
-        "Four services, one point of contact. Choose what you need, or let us handle all of it.",
-        "Empat layanan, satu kontak. Pilih yang Anda butuhkan, atau serahkan semuanya kepada kami.",
-    ),
-    "dragon_card_title": L("Komodo dragon", "Komodo"),
-    "dragon_card_latin": "Varanus komodoensis",
     "dragon_len": L("up to 3 m long", "panjang hingga 3 m"),
-    "dragon_note": L(
-        "Found in the wild only on Komodo, Rinca, Flores and a few small nearby islands.",
-        "Di alam liar hanya ditemukan di Komodo, Rinca, Flores, dan beberapa pulau kecil di sekitarnya.",
-    ),
     "services_title": L("Concierge services", "Layanan concierge"),
     "services_p": L(
         "Everything you need for Komodo, arranged by one team.",

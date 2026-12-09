@@ -211,14 +211,6 @@ def ver(rel):
     return hashlib.md5((ROOT / "assets" / rel).read_bytes()).hexdigest()[:8]
 
 
-def hero_preload(pg):
-    """Start downloading the hero photo straight away: a small one for phones, the full one for bigger screens."""
-    ph, full = "img/padar-island-phone.jpg", "img/padar-island.jpg"
-    nl = "\n"
-    return (f'{nl}<link rel="preload" as="image" href="{pg.asset(ph)}?v={ver(ph)}" media="(max-width: 960px)" fetchpriority="high">'
-            f'{nl}<link rel="preload" as="image" href="{pg.asset(full)}?v={ver(full)}" media="(min-width: 961px)" fetchpriority="high">')
-
-
 def org_jsonld():
     """Organization structured data (name + logo + social profiles) so Google can show
     the brand logo in search results and knowledge panels. Lives on the main homepage only."""
@@ -254,7 +246,7 @@ def layout(pg, title, desc, body, home_page=False, scripts=()):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{pg.asset("css/style.css")}?v={ver("css/style.css")}">{hero_preload(pg) if home_page else ""}
+<link rel="stylesheet" href="{pg.asset("css/style.css")}?v={ver("css/style.css")}">
 </head>
 <body class="{'home' if home_page else 'inner'}">
 <a class="skip" href="#main">Skip to content</a>
@@ -367,61 +359,22 @@ def region_card(pg, r):
 def home(pg):
     t = pg.t
     H = HOME
-    vision = "<br>".join(" ".join(f'<span class="w">{esc(w)}</span>' for w in t(line).split()) for line in H["vision_lines"])
-    acct = " ".join(f'<span class="w">{esc(w)}</span>' for w in t(H["acct"]).split())
-    spots = "".join(
-        f'<div class="spot" data-x="{x}" data-y="{y}" role="button" tabindex="0"><span class="dot"></span>'
-        f'<span class="lbl">{esc(t(lab))}<em>{esc(t(val))}</em></span></div>'
-        for x, y, lab, val in H["hotspots"])
     feats = "".join(f'<a href="{pg.link(service_own_page(s))}">{esc(t(s["name"]))}</a>' for s in SERVICES)
     why = "".join(f"<div><h3>{esc(t(a))}</h3><p>{esc(t(b))}</p></div>" for a, b in H["why"])
     rail = "".join(region_card(pg, r) for r in REGIONS)
     pkg_rail = "".join(package_card(pg, p, dropdown=True) for p in PACKAGES if p.get("home"))
 
     body = f"""
-<section id="story" data-scene="0" aria-label="Komodo and Ko">
- <i class="snap" data-stop="0"></i><i class="snap" data-stop="0.26"></i><i class="snap" data-stop="0.52"></i><i class="snap" data-stop="0.86"></i>
- <div class="stage">
-  <div class="cam"><picture><source media="(max-width: 960px)" srcset="{pg.asset("img/padar-island-phone.jpg")}?v={ver("img/padar-island-phone.jpg")}"><img class="plate" src="{pg.asset("img/padar-island.jpg")}?v={ver("img/padar-island.jpg")}" fetchpriority="high" alt="View over the bays of Padar Island in Komodo National Park, with boats at anchor"></picture><div class="mist"></div></div>
-  <div class="veil"></div>
-  <div class="shade"></div>
-
-  <div class="layer L0"><div class="hero-copy">
-    <span class="label">{esc(t(UI["hero_label"]))}</span>
-    <h1><span class="ln"><span>{esc(t(H["h1a"]))} {esc(t(H["h1b"]))}</span></span></h1>
-  </div></div>
-
-  <div class="cam camF" aria-hidden="true"><img class="plateF" src="{pg.asset("img/padar-island.jpg")}?v={ver("img/padar-island.jpg")}" loading="lazy" alt=""></div>
-
-  <div class="layer L1">
-    <div class="veil-b"></div>
-    <div class="hud"><span class="hud-name">{esc(t(DESTINATIONS[2]["name"]))}</span>
-      <pre>LAT    8.6534&deg; S
-LON  119.5714&deg; E
-{esc(t(UI["hud_park"]))}</pre></div>
-    <div class="caption"><p>{esc(t(H["tagline"]))}</p>
-      <a class="btn btn-ivory" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a></div>
-    <div class="hint" aria-hidden="true">{esc(t(UI["scroll"]))}<i></i></div>
-  </div>
-
-  <div class="layer L2"><div class="vision">
-    <span class="label">{esc(t(UI["promise"]))}</span>
-    <h2>{vision}</h2>
-    <p>{esc(t(H["vision_p"]))}</p>
-  </div></div>
-
-  <div class="layer L3"><p class="acct">{acct}</p><div class="spots">{spots}</div></div>
-
-  <div class="night"></div>
-  <div class="layer L4"><div class="station">
-    <div class="dragon" tabindex="0" role="button" aria-label="Komodo dragon"><div class="dimg"><img src="{pg.asset("img/komodo-dragon.jpg")}?v={ver("img/komodo-dragon.jpg")}" alt="A Komodo dragon resting with its tongue out"></div>
-      <div class="dcard"><h4>{esc(t(H["dragon_card_title"]))}</h4><div class="latin">{H["dragon_card_latin"]}</div>
-        <p>{esc(t(H["dragon_note"]))}</p></div></div>
-    <div class="st-copy"><h2>{esc(t(H["station_title"]))}</h2><p>{esc(t(H["station_p"]))}</p>
-      <a class="btn btn-line light" href="{pg.link("services/index.html")}">{esc(t(H["services_title"]))}</a></div>
-  </div></div>
-
-  <div class="prog" aria-hidden="true"><i></i></div>
+<section id="hero" aria-label="Komodo and Ko">
+ <video class="hero-video" autoplay muted loop playsinline poster="{pg.asset("img/hero-poster.jpg")}?v={ver("img/hero-poster.jpg")}">
+  <source src="{pg.asset("video/hero.mp4")}?v={ver("video/hero.mp4")}" type="video/mp4">
+ </video>
+ <div class="hero-shade"></div>
+ <div class="hero-copy">
+  <span class="label">{esc(t(UI["hero_label"]))}</span>
+  <h1><span class="ln"><span>{esc(t(H["h1a"]))} {esc(t(H["h1b"]))}</span></span></h1>
+  <p class="tagline">{esc(t(H["tagline"]))}</p>
+  <div class="btns"><a class="btn btn-ivory" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a></div>
  </div>
 </section>
 
@@ -453,7 +406,7 @@ LON  119.5714&deg; E
 
  {cta_band(pg)}
 </div>"""
-    return layout(pg, t(H["title"]), t(H["desc"]), body, home_page=True, scripts=("js/story.js",))
+    return layout(pg, t(H["title"]), t(H["desc"]), body, home_page=True)
 
 
 # ---------------------------------------------------------------------------
