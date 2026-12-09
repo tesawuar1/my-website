@@ -128,17 +128,12 @@ body.menu-open{overflow:hidden}
 /* ---------------- Home: hero ---------------- */
 #hero{position:relative;min-height:100vh;overflow:hidden;background:var(--forest);isolation:isolate}
 .hero-video{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center}
-@media (max-width:960px){
-  /* the source clip has a fixed letterbox baked in; zoom into the real footage
-     band so it fills the phone screen edge-to-edge (crops a little off the sides) */
-  .hero-video{transform:scaleY(3.1513)}
-}
 .hero-shade{position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(180deg,rgba(14,22,14,.46) 0%,rgba(14,22,14,.1) 38%,rgba(14,22,14,.16) 62%,rgba(14,22,14,.5) 100%)}
+  background:linear-gradient(180deg,rgba(14,22,14,.5) 0%,rgba(14,22,14,.22) 38%,rgba(14,22,14,.28) 62%,rgba(14,22,14,.55) 100%)}
 
 .hero-copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
   padding:calc(var(--nav-h) + 24px) 24px 48px;color:var(--ivory)}
-.hero-copy .label{color:var(--brass-l);margin-bottom:22px;font-size:15px;letter-spacing:.1em}
+.hero-copy .label{color:var(--brass-l);margin-bottom:22px;font-size:15px;letter-spacing:.1em;text-shadow:0 1px 14px rgba(0,0,0,.6)}
 .hero-copy h1{color:var(--ivory);margin:0 auto;font-size:clamp(50px,6.4vw,100px);
   text-shadow:0 2px 28px rgba(8,14,8,.55),0 1px 4px rgba(8,14,8,.6)}
 .hero-copy h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;white-space:nowrap}
