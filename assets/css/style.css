@@ -170,6 +170,16 @@ body.menu-open{overflow:hidden}
 .svc-list a:hover .go,.svc-list a.on .go{width:72px}
 .svc-list .thumb{display:none}
 
+/* Concierge services: dark forest band, ivory text */
+#services{background:var(--forest)}
+#services .sec-head h2{color:var(--ivory)}
+#services .sec-head p{color:rgba(244,240,227,.8)}
+#services .svc-list{border-top-color:var(--line-d)}
+#services .svc-list a{border-bottom-color:var(--line-d)}
+#services .svc-list h3{color:var(--ivory)}
+#services .svc-list p{color:rgba(244,240,227,.8)}
+#services .svc-list .go{background:var(--brass-l)}
+
 /* Card photos always read as lifted, not just on hover (hover adds a bigger one on top) */
 .ed .pic,.item-pic,.svc-media,.svc-list .thumb,.crest{
   box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
@@ -475,6 +485,7 @@ body.menu-open{overflow:hidden}
   .item.has-pic:hover .item-pic{transform:translateY(-6px);box-shadow:0 22px 44px -18px rgba(20,32,19,.45)}
   .item.has-pic:hover .item-pic .bg{transform:scale(1.07)}
   .svc-list a:hover h3{color:var(--moss)}
+  #services .svc-list a:hover h3{color:var(--brass-l)}
   .svc-media:hover{transform:scale(1.015)}
   .crest:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 30px 60px -24px rgba(20,32,19,.55)}
   .why-grid div,.options div,.item:not(.has-pic){transition:transform .5s var(--ease)}
