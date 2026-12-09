@@ -366,9 +366,12 @@ def home(pg):
 
     body = f"""
 <section id="hero" aria-label="Komodo and Ko">
- <video class="hero-video" autoplay muted loop playsinline poster="{pg.asset("img/hero-poster.jpg")}?v={ver("img/hero-poster.jpg")}">
+ <video class="hero-video" autoplay muted loop playsinline poster="{pg.asset("img/hero-poster.jpg")}?v={ver("img/hero-poster.jpg")}"
+   data-poster-mobile="{pg.asset("img/hero-poster-mobile.jpg")}?v={ver("img/hero-poster-mobile.jpg")}">
+  <source media="(max-width:960px)" src="{pg.asset("video/hero-mobile.mp4")}?v={ver("video/hero-mobile.mp4")}" type="video/mp4">
   <source src="{pg.asset("video/hero.mp4")}?v={ver("video/hero.mp4")}" type="video/mp4">
  </video>
+ <script>(function(v){{if(matchMedia("(max-width:960px)").matches)v.poster=v.dataset.posterMobile}})(document.currentScript.previousElementSibling)</script>
  <div class="hero-shade"></div>
  <div class="hero-copy">
   <span class="label">{esc(t(UI["hero_label"]))}</span>

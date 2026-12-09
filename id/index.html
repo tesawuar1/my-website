@@ -45,9 +45,12 @@
 <main id="main">
 
 <section id="hero" aria-label="Komodo and Ko">
- <video class="hero-video" autoplay muted loop playsinline poster="../assets/img/hero-poster.jpg?v=6bb295ec">
+ <video class="hero-video" autoplay muted loop playsinline poster="../assets/img/hero-poster.jpg?v=6bb295ec"
+   data-poster-mobile="../assets/img/hero-poster-mobile.jpg?v=47bbc54d">
+  <source media="(max-width:960px)" src="../assets/video/hero-mobile.mp4?v=5505914c" type="video/mp4">
   <source src="../assets/video/hero.mp4?v=f723f38f" type="video/mp4">
  </video>
+ <script>(function(v){if(matchMedia("(max-width:960px)").matches)v.poster=v.dataset.posterMobile})(document.currentScript.previousElementSibling)</script>
  <div class="hero-shade"></div>
  <div class="hero-copy">
   <span class="label">Taman Nasional Komodo, Indonesia</span>
