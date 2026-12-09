@@ -19,14 +19,34 @@ var TYPES = {
   ".ico": "image/x-icon", ".woff2": "font/woff2", ".mp4": "video/mp4", ".glb": "model/gltf-binary"
 };
 
-function send(res, code, file) {
+function send(res, code, file, range) {
   var ext = path.extname(file).toLowerCase();
   var long = /\.(jpe?g|png|webp|svg|woff2|mp4|glb)$/.test(ext);
-  res.writeHead(code, {
+  var headers = {
     "Content-Type": TYPES[ext] || "application/octet-stream",
     "Cache-Control": long ? "public, max-age=604800" : "public, max-age=300",
-    "X-Content-Type-Options": "nosniff"
-  });
+    "X-Content-Type-Options": "nosniff",
+    "Accept-Ranges": "bytes"
+  };
+  var size = fs.statSync(file).size;
+  // video/audio playback needs ranged reads (seeking, and Chromium probes the end of
+  // large mp4 files before playing them at all), so answer Range requests with 206
+  var m = range && /^bytes=(\d*)-(\d*)$/.exec(range);
+  if (m && (m[1] || m[2])) {
+    var start = m[1] ? parseInt(m[1], 10) : size - parseInt(m[2], 10);
+    var end = m[2] && m[1] ? Math.min(size - 1, start + parseInt(m[2], 10) - 1) : size - 1;
+    if (m[1] && m[2]) end = Math.min(size - 1, parseInt(m[2], 10));
+    if (start >= size || start > end) {
+      res.writeHead(416, { "Content-Range": "bytes */" + size });
+      return res.end();
+    }
+    headers["Content-Range"] = "bytes " + start + "-" + end + "/" + size;
+    headers["Content-Length"] = end - start + 1;
+    res.writeHead(206, headers);
+    return fs.createReadStream(file, { start: start, end: end }).pipe(res);
+  }
+  headers["Content-Length"] = size;
+  res.writeHead(code, headers);
   fs.createReadStream(file).pipe(res);
 }
 
@@ -52,15 +72,16 @@ http.createServer(function (req, res) {
 
   var file = path.normalize(path.join(BASE, url));
   if (file.indexOf(BASE) !== 0) return notFound(res);          // no escaping the site folder
+  var range = req.headers.range;
   fs.stat(file, function (err, st) {
     if (!err && st.isDirectory()) {
       if (url.slice(-1) !== "/") { res.writeHead(301, { Location: url + "/" }); return res.end(); }
       file = path.join(file, "index.html");
-      return fs.stat(file, function (e2, s2) { return !e2 && s2.isFile() ? send(res, 200, file) : notFound(res); });
+      return fs.stat(file, function (e2, s2) { return !e2 && s2.isFile() ? send(res, 200, file, range) : notFound(res); });
     }
-    if (!err && st.isFile()) return send(res, 200, file);
+    if (!err && st.isFile()) return send(res, 200, file, range);
     // a clean URL for a page: serve the matching .html file behind the scenes
-    fs.stat(file + ".html", function (e3, s3) { return !e3 && s3.isFile() ? send(res, 200, file + ".html") : notFound(res); });
+    fs.stat(file + ".html", function (e3, s3) { return !e3 && s3.isFile() ? send(res, 200, file + ".html", range) : notFound(res); });
   });
 }).listen(PORT, function () {
   console.log("Komodo & Ko. website running on port " + PORT + " (serving " + BASE + ")");
