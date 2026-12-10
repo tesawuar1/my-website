@@ -465,22 +465,12 @@ def service_page(pg, s):
 FLEET_PIC = ("padar-island", "50% 60%", "cover")
 
 
-def fleet_photo_style(pg, slug):
-    """Whole-boat photo, uncropped (contain, not cover) with room for the sea around it."""
-    for ext in ("jpg", "jpeg", "webp", "png"):
-        f = ROOT / "assets" / "img" / "fleet" / f"{slug}.{ext}"
-        if f.exists():
-            rel = f"img/fleet/{slug}.{ext}"
-            return f"background-image:url('{pg.asset(rel)}?v={ver(rel)}');background-size:contain;background-repeat:no-repeat;background-position:center"
-    return pic_style(pg, "fleet", slug, FLEET_PIC)
-
-
 def boat_href(pg, s, a, slug):
     return pg.link(f"services/{s['slug']}/{a}/{slug}.html")
 
 
 def fleet_card(pg, href, slug, name, meta, link_label):
-    return ed_card(href, name, fleet_photo_style(pg, slug), meta=meta, link_label=link_label)
+    return ed_card(href, name, pic_style(pg, "fleet", slug, FLEET_PIC), meta=meta, link_label=link_label)
 
 
 def offer_fleet_section(pg, s, a):
@@ -576,7 +566,8 @@ def boat_page(pg, s, item, boat):
                      [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))),
                       (cat_name, sub_href(pg, s, a)), (name, None)],
                      pic_style(pg, "fleet", slug, FLEET_PIC))
-    photo = f'<div class="fleet-full" style="{fleet_photo_style(pg, slug)}"></div>'
+    o = OFFERS.get(f"{s['slug']}/{a}")
+    content = f'<div class="block offer-text"><p class="lead">{esc(t(o["lead"]))}</p></div>' if o else ""
     side = f"""<aside class="facts"><p class="facts-name">{esc(name)}</p><p class="facts-text">{esc(specs)}</p>
       <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
       <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
@@ -585,7 +576,7 @@ def boat_page(pg, s, item, boat):
                               f'{b[2]} {t(UI["fleet_length"])} · {b[3]} {t(UI["fleet_cabins"])} · {b[4]} {t(UI["fleet_guests"])}',
                               t(UI["fleet_view"]))
                    for b in others[:4])
-    body = (hero + f'<div class="wrap"><div class="pkg"><div><div class="block">{photo}</div></div>{side}</div></div>'
+    body = (hero + f'<div class="wrap"><div class="pkg"><div>{content}</div>{side}</div></div>'
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(cat_name)}</h2>'
                f'<a class="link" href="{sub_href(pg, s, a)}">{esc(t(UI["view_all"]))}</a></div>'
                f'<div class="grid fleet g4">{more}</div></div></section>' if more else "")
