@@ -138,6 +138,7 @@ body.menu-open{overflow:hidden}
 .hero-copy .label{color:var(--brass-l);margin-bottom:22px;font-size:15px;letter-spacing:.1em;text-shadow:0 1px 14px rgba(0,0,0,.6)}
 .hero-copy h1{color:var(--ivory);margin:0 auto;font-size:clamp(50px,6.4vw,100px);
   text-shadow:0 2px 28px rgba(8,14,8,.55),0 1px 4px rgba(8,14,8,.6)}
+html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .hero-copy h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;white-space:nowrap}
 .hero-copy h1 .ln span{display:inline-block;transform:translateY(105%);animation:rise 1.4s var(--ease) forwards}
 @keyframes rise{to{transform:none}}
