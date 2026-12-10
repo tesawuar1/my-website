@@ -201,6 +201,22 @@ body.menu-open{overflow:hidden}
 .ed p{margin-top:8px;color:var(--ink2);font-size:16.5px}
 .ed .link{margin-top:16px;color:var(--forest)}
 
+/* Fleet cards: full-bleed photo, name/specs over a bottom gradient, equal-width
+   "Learn More" / "Book Trip" buttons in a dark bar below */
+.fleet-card{display:block;border-radius:14px;overflow:hidden;box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
+.fleet-media{position:relative;display:block;aspect-ratio:4/5;background:var(--forest)}
+.fleet-media::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(to top,rgba(10,14,9,.88),rgba(10,14,9,.88) 10%,rgba(10,14,9,0) 58%)}
+.fleet-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 24px;color:#fff}
+.fleet-info h3{font-family:var(--sans);font-weight:700;font-size:clamp(20px,1.7vw,24px);color:#fff;letter-spacing:.005em;margin-bottom:10px}
+.fleet-specs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:500;letter-spacing:.03em;color:#fff}
+.fleet-specs .sep{opacity:.45}
+.fleet-actions{display:flex;background:var(--deep)}
+.fleet-btn{flex:1;text-align:center;padding:18px 10px;font-family:var(--sans);font-size:14px;font-weight:600;
+  letter-spacing:.04em;color:#fff;transition:background .25s}
+.fleet-actions .fleet-btn+.fleet-btn{border-left:1px solid var(--line-d)}
+.fleet-btn:hover{background:rgba(244,240,227,.08)}
+
 /* Destination rail */
 .rail-ctl{display:flex;gap:10px}
 .rail-ctl button{width:54px;height:54px;border:1px solid var(--forest);color:var(--forest);display:grid;place-items:center;transition:background .3s,color .3s}

@@ -104,7 +104,8 @@ UI = {
     "fleet_cabins": L("CABINS", "KABIN"),
     "fleet_guests": L("GUESTS", "TAMU"),
     "fleet_enquire": L("Enquire about this yacht", "Tanya tentang kapal ini"),
-    "fleet_view": L("View yacht", "Lihat kapal"),
+    "fleet_learn": L("Learn More", "Pelajari Lebih Lanjut"),
+    "fleet_book": L("Book Trip", "Pesan Perjalanan"),
     "fleet_up_to": L("Up to {n} guests", "Hingga {n} tamu"),
 }
 

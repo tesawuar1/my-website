@@ -469,8 +469,14 @@ def boat_href(pg, s, a, slug):
     return pg.link(f"services/{s['slug']}/{a}/{slug}.html")
 
 
-def fleet_card(pg, href, slug, name, meta, link_label):
-    return ed_card(href, name, pic_style(pg, "fleet", slug, FLEET_PIC), meta=meta, link_label=link_label)
+def fleet_card(pg, slug, name, specs, buttons):
+    """Full-bleed photo card: name/specs over a bottom gradient, an equal-width CTA
+    bar below (buttons: a list of (label, href) tuples, one or two of them)."""
+    specs_html = '<span class="sep">|</span>'.join(f"<span>{esc(p)}</span>" for p in specs)
+    btns = "".join(f'<a class="fleet-btn" href="{href}">{esc(label)}</a>' for label, href in buttons)
+    return (f'<div class="fleet-card"><a class="fleet-media" href="{buttons[0][1]}" style="{pic_style(pg, "fleet", slug, FLEET_PIC)}">'
+            f'<div class="fleet-info"><h3>{esc(name)}</h3><p class="fleet-specs">{specs_html}</p></div></a>'
+            f'<div class="fleet-actions">{btns}</div></div>')
 
 
 def offer_fleet_section(pg, s, a):
@@ -481,20 +487,20 @@ def offer_fleet_section(pg, s, a):
     boats = FLEET.get(key)
     heli = HELICOPTER_FLEET.get(key)
     if boats:
-        cards = "".join(fleet_card(pg, boat_href(pg, s, a, slug), slug, name,
-                                    f'{length} {t(UI["fleet_length"])} · {cabins} {t(UI["fleet_cabins"])} · {guests} {t(UI["fleet_guests"])}',
-                                    t(UI["fleet_view"]))
+        cards = "".join(fleet_card(pg, slug, name,
+                                    [f'{length} {t(UI["fleet_length"])}', f'{cabins} {t(UI["fleet_cabins"])}', f'{guests} {t(UI["fleet_guests"])}'],
+                                    [(t(UI["fleet_learn"]), boat_href(pg, s, a, slug)), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
                          for slug, name, length, cabins, guests in boats)
         n = len(boats)
     elif heli:
-        cards = "".join(fleet_card(pg, pg.link("enquiry.html"), slug, name,
-                                    f'{aircraft} · {t(UI["fleet_up_to"]).format(n=guests)}', t(UI["discover"]))
+        cards = "".join(fleet_card(pg, slug, name, [aircraft, t(UI["fleet_up_to"]).format(n=guests)],
+                                    [(t(UI["fleet_enquire"]), pg.link("enquiry.html"))])
                          for slug, name, aircraft, guests in heli)
         n = len(heli)
     else:
         return ""
     return (f'<section class="sec tight"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["our_fleet"]))}</h2></div>'
-            f'<div class="grid fleet {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
+            f'<div class="grid {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
 
 
 def offer_pic(pg, s, a):
@@ -572,14 +578,14 @@ def boat_page(pg, s, item, boat):
       <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
       <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
     others = [b for b in FLEET.get(f"{s['slug']}/{a}", []) if b[0] != slug]
-    more = "".join(fleet_card(pg, boat_href(pg, s, a, b[0]), b[0], b[1],
-                              f'{b[2]} {t(UI["fleet_length"])} · {b[3]} {t(UI["fleet_cabins"])} · {b[4]} {t(UI["fleet_guests"])}',
-                              t(UI["fleet_view"]))
+    more = "".join(fleet_card(pg, b[0], b[1],
+                              [f'{b[2]} {t(UI["fleet_length"])}', f'{b[3]} {t(UI["fleet_cabins"])}', f'{b[4]} {t(UI["fleet_guests"])}'],
+                              [(t(UI["fleet_learn"]), boat_href(pg, s, a, b[0])), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
                    for b in others[:4])
     body = (hero + f'<div class="wrap"><div class="pkg"><div>{content}</div>{side}</div></div>'
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(cat_name)}</h2>'
                f'<a class="link" href="{sub_href(pg, s, a)}">{esc(t(UI["view_all"]))}</a></div>'
-               f'<div class="grid fleet g4">{more}</div></div></section>' if more else "")
+               f'<div class="grid g4">{more}</div></div></section>' if more else "")
             + cta_band(pg))
     return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
 
