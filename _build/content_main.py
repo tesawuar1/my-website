@@ -86,7 +86,6 @@ UI = {
     "view_package": L("View package", "Lihat paket"),
     "prev": L("Previous", "Sebelumnya"),
     "next": L("Next", "Berikutnya"),
-    "hero_label": L("Komodo National Park, Indonesia", "Taman Nasional Komodo, Indonesia"),
     "chat_wa": L("Chat on WhatsApp", "Chat via WhatsApp"),
     "dd_packages": L(
         "Private charters, sharing trips and celebrations at sea.",
@@ -278,9 +277,13 @@ FLEET = {
     ],
 }
 
-# Helicopter fleet: (slug, name, aircraft, guests) shown on the helicopter-tour page.
+# Helicopter fleet: (slug, name, aircraft, guests) shown on the helicopter-tour
+# and ground-transportation helicopter pages.
 HELICOPTER_FLEET = {
     "experiences/helicopter-tour": [
+        ("sumba-air", "Sumba Air", "Bell 407 Helicopter", 6),
+    ],
+    "ground-transportation/helicopter": [
         ("sumba-air", "Sumba Air", "Bell 407 Helicopter", 6),
     ],
 }
@@ -722,8 +725,8 @@ HOME = {
     "h1a": L("You Explore.", "Anda Menjelajah."),
     "h1b": L("We Handle the Rest", "Sisanya Kami yang Urus"),
     "tagline": L(
-        "From planning and booking to coordinating every detail, we bring your Komodo journey together so you can travel with ease.",
-        "Dari perencanaan dan pemesanan hingga koordinasi setiap detail, kami menyatukan perjalanan Komodo Anda agar Anda bisa bepergian dengan tenang.",
+        "Yachts, accommodation, transportation, and experiences, in one place.",
+        "Yacht, akomodasi, transportasi, dan pengalaman, dalam satu tempat.",
     ),
     "caption": L(
         "Padar Island, Komodo National Park<br>East Nusa Tenggara, Indonesia",

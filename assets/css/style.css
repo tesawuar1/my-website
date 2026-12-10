@@ -13,8 +13,8 @@
   --ink2:#4d574b;
   --line:#e3ded0;
   --line-d:rgba(244,240,227,.18);
-  --serif:"Cormorant Garamond",Garamond,Georgia,serif;
-  --sans:"Jost","Avenir Next","Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:"Lato","Helvetica Neue",Arial,sans-serif;
+  --sans:"Work Sans","Helvetica Neue","Segoe UI",Arial,sans-serif;
   --nav-h:88px;
   --wrap:1280px;
   --ease:cubic-bezier(.22,.7,.2,1);
@@ -140,6 +140,7 @@ body.menu-open{overflow:hidden}
 .hero-copy h1 .ln span{display:inline-block;transform:translateY(105%);animation:rise 1.4s var(--ease) forwards}
 @keyframes rise{to{transform:none}}
 .hero-copy .tagline{margin:26px auto 0;max-width:560px;font-size:19px;line-height:1.6;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.hero-copy .tagline-spaced{margin-top:48px}
 .hero-copy .btns{margin-top:30px}
 
 /* ---------------- Home: sections ---------------- */
@@ -165,15 +166,8 @@ body.menu-open{overflow:hidden}
 .svc-list a:hover .go,.svc-list a.on .go{width:72px}
 .svc-list .thumb{display:none}
 
-/* Concierge services: dark forest band, ivory text */
-#services{background:var(--forest)}
-#services .sec-head h2{color:var(--ivory)}
-#services .sec-head p{color:rgba(244,240,227,.8)}
-#services .svc-list{border-top-color:var(--line-d)}
-#services .svc-list a{border-bottom-color:var(--line-d)}
-#services .svc-list h3{color:var(--ivory)}
-#services .svc-list p{color:rgba(244,240,227,.8)}
-#services .svc-list .go{background:var(--brass-l)}
+/* Concierge services: white band */
+#services{background:var(--white)}
 
 /* Card photos always read as lifted, not just on hover (hover adds a bigger one on top) */
 .ed .pic,.item-pic,.svc-media,.svc-list .thumb,.crest{
@@ -495,7 +489,6 @@ body.menu-open{overflow:hidden}
   .item.has-pic:hover .item-pic{transform:translateY(-6px);box-shadow:0 22px 44px -18px rgba(20,32,19,.45)}
   .item.has-pic:hover .item-pic .bg{transform:scale(1.07)}
   .svc-list a:hover h3{color:var(--moss)}
-  #services .svc-list a:hover h3{color:var(--brass-l)}
   .svc-media:hover{transform:scale(1.015)}
   .crest:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 30px 60px -24px rgba(20,32,19,.55)}
   .why-grid div,.options div,.item:not(.has-pic){transition:transform .5s var(--ease)}

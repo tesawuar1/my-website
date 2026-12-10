@@ -218,4 +218,40 @@ OFFERS = {
         ],
         "see": ["packages/helicopter-tour.html", "services/ground-transportation.html"],
     },
+    "ground-transportation/helicopter": {
+        "img": ("fleet", "sumba-air"),
+        "lead": L("Fast helicopter transfers between the airport, your hotel or remote areas, saving hours over road or boat.",
+                  "Transfer helikopter yang cepat antara bandara, hotel, atau area terpencil, menghemat waktu dibanding jalur darat atau laut."),
+        "paras": [
+            L("Skip the drive and the harbour altogether: a helicopter transfer gets you from the airport to your hotel, "
+              "or on to a remote area, in a fraction of the time.",
+              "Lewati perjalanan darat dan pelabuhan sepenuhnya: transfer helikopter membawa Anda dari bandara ke hotel, "
+              "atau ke area terpencil, dalam waktu yang jauh lebih singkat."),
+            L("Every transfer is timed to your flights and your plans, with a dedicated helicopter and crew for your group.",
+              "Setiap transfer disesuaikan dengan jadwal penerbangan dan rencana Anda, dengan helikopter dan kru khusus untuk rombongan Anda."),
+        ],
+        "points": [
+            L("Private helicopter charter for your group", "Sewa helikopter pribadi untuk rombongan Anda"),
+            L("Transfers between the airport, hotel or remote areas", "Transfer antara bandara, hotel, atau area terpencil"),
+            L("Timing built around your flights", "Waktu yang disesuaikan dengan jadwal penerbangan Anda"),
+        ],
+        "see": ["services/ground-transportation/car-rent.html", "services/experiences/helicopter-tour.html"],
+    },
+    "ground-transportation/car-rent": {
+        "img": ("services/ground-transportation", "car-rent"),
+        "lead": L("Self-drive or chauffeured car rental in Labuan Bajo, for guests who want to explore at their own pace.",
+                  "Sewa mobil lepas kunci atau dengan sopir di Labuan Bajo, untuk tamu yang ingin menjelajah dengan ritme sendiri."),
+        "paras": [
+            L("A comfortable car and driver on call, or a self-drive rental if you prefer to go it alone, "
+              "timed around your flights and your boat.",
+              "Mobil dan sopir yang nyaman dan siap sedia, atau sewa lepas kunci bila Anda ingin menjelajah sendiri, "
+              "diatur waktunya sesuai jadwal penerbangan dan kapal Anda."),
+        ],
+        "points": [
+            L("Self-drive or chauffeured options", "Pilihan lepas kunci atau dengan sopir"),
+            L("Airport, hotel and harbour transfers", "Transfer bandara, hotel, dan pelabuhan"),
+            L("Flexible booking lengths, by the day or for your whole trip", "Durasi sewa fleksibel, per hari atau untuk seluruh perjalanan"),
+        ],
+        "see": ["services/ground-transportation/helicopter.html"],
+    },
 }

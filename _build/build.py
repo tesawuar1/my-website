@@ -20,8 +20,8 @@ from content_main import (  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://komodoandko.com"
 LANGS = ("en", "id")
-FONTS = ("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500"
-         "&family=Jost:wght@400;500&display=swap")
+FONTS = ("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700"
+         "&family=Work+Sans:wght@400;500;600;700&display=swap")
 WORDMARK = '<span class="brand-word">KOMODO AND KO</span>'
 
 
@@ -383,9 +383,8 @@ def home(pg):
  <script>(function(v){{if(matchMedia("(max-width:960px)").matches)v.poster=v.dataset.posterMobile}})(document.currentScript.previousElementSibling)</script>
  <div class="hero-shade"></div>
  <div class="hero-copy">
-  <span class="label">{esc(t(UI["hero_label"]))}</span>
   <h1><span class="ln"><span>{esc(t(H["h1a"]))} {esc(t(H["h1b"]))}</span></span></h1>
-  <p class="tagline">{esc(t(H["tagline"]))}</p>
+  <p class="tagline tagline-spaced">{esc(t(H["tagline"]))}</p>
   <div class="btns"><a class="btn btn-ivory" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a></div>
  </div>
 </section>
@@ -457,8 +456,9 @@ def service_page(pg, s):
         items = "".join(one(a, n, d) for a, n, d in s["items"])
         cls = "items three" if len(s["items"]) in (3, 7) else "items"
         grid = f'<div class="{cls}">{items}</div>'
-    body = (hero + f'<div class="wrap"><div class="svc-intro"><h2>{esc(name)}</h2><p>{esc(t(s["intro"]))}</p></div>'
-            f'{grid}</div>' + cta_band(pg))
+    intro = (f'<div class="svc-intro"><h2>{esc(name)}</h2><p>{esc(t(s["intro"]))}</p></div>'
+              if s["slug"] != "ground-transportation" else "")
+    body = hero + f'<div class="wrap">{intro}{grid}</div>' + cta_band(pg)
     return layout(pg, f"{name} | Komodo and Ko", t(s["short"]), body)
 
 
