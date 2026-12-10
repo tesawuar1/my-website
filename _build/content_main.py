@@ -99,6 +99,12 @@ UI = {
     "choose_duration": L("Choose a duration", "Pilih durasi"),
     "places_count": L("{n} places", "{n} tempat"),
     "view_region": L("View destinations", "Lihat destinasi"),
+    "our_fleet": L("Our fleet", "Armada Kami"),
+    "fleet_length": L("M", "M"),
+    "fleet_cabins": L("CABINS", "KABIN"),
+    "fleet_guests": L("GUESTS", "TAMU"),
+    "fleet_enquire": L("Enquire about this yacht", "Tanya tentang kapal ini"),
+    "fleet_up_to": L("Up to {n} guests", "Hingga {n} tamu"),
 }
 
 # ---------------------------------------------------------------------------
@@ -238,6 +244,44 @@ SERVICES = [
         ],
     },
 ]
+
+# ---------------------------------------------------------------------------
+# Fleet: named vessels shown on the yacht category pages and the helicopter
+# experience page. Keyed by the same "service/item" slug used in OFFERS.
+# Each boat is (slug, name, length_m, cabins, guests).
+# ---------------------------------------------------------------------------
+FLEET = {
+    "yacht-boat-phinisi/vvip": [
+        ("kailana-premier", "Kailana Premier", "40", 8, 19),
+        ("celestia", "Celestia", "45", 7, 14),
+        ("mutiara-laut", "Mutiara Laut", "46", 7, 15),
+        ("aliikai-voyage", "Aliikai Voyage", "40", 7, 15),
+        ("samsara-samudra", "Samsara Samudra", "42", 6, 12),
+        ("the-oracle", "The Oracle", "35", 3, 6),
+        ("kayra-phinisi", "Kayra Phinisi", "37", 4, 8),
+        ("anne-bonny", "Anne Bonny", "23", 3, 9),
+    ],
+    "yacht-boat-phinisi/vip": [
+        ("ambai", "Ambai", "32", 8, 16),
+        ("jakare", "Jakare", "30", 5, 10),
+        ("ikan-kayu", "Ikan Kayu", "32", 5, 13),
+        ("seahorse", "Seahorse", "33", 8, 16),
+        ("ayvara", "Ayvara", "25", 7, 15),
+        ("malca", "Malca", "30", 7, 21),
+        ("naturalia", "Naturalia", "33.45", 8, 24),
+        ("catnazse", "Catnazse", "34.4", 8, 18),
+    ],
+    "yacht-boat-phinisi/deluxe": [
+        ("jinggo-janggo", "Jinggo Janggo", "22", 2, 5),
+    ],
+}
+
+# Helicopter fleet: (slug, name, aircraft, guests) shown on the helicopter-tour page.
+HELICOPTER_FLEET = {
+    "experiences/helicopter-tour": [
+        ("sumba-air", "Sumba Air", "Bell 407 Helicopter", 6),
+    ],
+}
 
 # ---------------------------------------------------------------------------
 # Packages
@@ -762,14 +806,7 @@ ENQUIRY = {
         "special_request": (L("Special request", "Permintaan khusus"),
                              L("Anything else we should know? (optional)", "Ada hal lain yang perlu kami ketahui? (opsional)")),
     },
-    "service_options": [
-        L("Boats & private yacht charters", "Kapal & sewa yacht pribadi"),
-        L("Hotels, resorts & villas", "Hotel, resor & villa"),
-        L("Airport transfers and private transportation", "Transfer bandara dan transportasi pribadi"),
-        L("Restaurants, and spas", "Restoran, dan spa"),
-        L("Activities and experiences", "Aktivitas dan pengalaman"),
-        L("Helicopter transfer or car rent", "Transfer helikopter atau sewa mobil"),
-    ],
+    "service_options": [],
     "service_detail_ph": L("Please explain and specify what you're looking for",
                             "Mohon jelaskan dan sebutkan layanan yang Anda cari"),
     "budget_options": ["Under $500", "$500 - $1,000", "$1,000 - $5,000", "$10,000 - $20,000", "$30,000 - $50,000", "$50,000+",

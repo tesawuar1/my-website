@@ -166,8 +166,8 @@ body.menu-open{overflow:hidden}
 .svc-list .thumb{display:none}
 
 /* Concierge services: dark forest band, ivory text */
-#services{background:var(--forest)}
-#services .sec-head h2{color:var(--ivory)}
+#services{background:var(--forest);overflow-x:clip}
+#services .sec-head h2{color:var(--ivory);font-size:clamp(50px,7.2vw,118px);will-change:transform}
 #services .sec-head p{color:rgba(244,240,227,.8)}
 #services .svc-list{border-top-color:var(--line-d)}
 #services .svc-list a{border-bottom-color:var(--line-d)}

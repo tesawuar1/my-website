@@ -14,7 +14,7 @@ import re  # noqa: E402
 from content_dest import DESTINATIONS, DEST_HEADINGS, REGIONS  # noqa: E402
 from content_offers import OFFERS, POINTS_TITLE, SEE_TITLE  # noqa: E402
 from content_main import (  # noqa: E402
-    ABOUT, CONTACT, ENQUIRY, HOME, PACKAGES, PRIVACY, SERVICES, UI,
+    ABOUT, CONTACT, ENQUIRY, FLEET, HELICOPTER_FLEET, HOME, PACKAGES, PRIVACY, SERVICES, UI,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -453,6 +453,35 @@ def service_page(pg, s):
     return layout(pg, f"{name} | Komodo and Ko", t(s["short"]), body)
 
 
+FLEET_PIC = ("padar-island", "50% 60%", "cover")
+
+
+def fleet_card(pg, slug, name, meta, link_label):
+    return ed_card(pg.link("enquiry.html"), name, pic_style(pg, "fleet", slug, FLEET_PIC), meta=meta, link_label=link_label)
+
+
+def offer_fleet_section(pg, key):
+    """'Our fleet' grid of named vessels for a yacht category or the helicopter page,
+    if FLEET/HELICOPTER_FLEET has an entry for this offer's slug."""
+    t = pg.t
+    boats = FLEET.get(key)
+    heli = HELICOPTER_FLEET.get(key)
+    if boats:
+        cards = "".join(fleet_card(pg, slug, name,
+                                    f'{length} {t(UI["fleet_length"])} · {cabins} {t(UI["fleet_cabins"])} · {guests} {t(UI["fleet_guests"])}',
+                                    t(UI["fleet_enquire"]))
+                         for slug, name, length, cabins, guests in boats)
+        n = len(boats)
+    elif heli:
+        cards = "".join(fleet_card(pg, slug, name, f'{aircraft} · {t(UI["fleet_up_to"]).format(n=guests)}', t(UI["discover"]))
+                         for slug, name, aircraft, guests in heli)
+        n = len(heli)
+    else:
+        return ""
+    return (f'<section class="sec tight"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["our_fleet"]))}</h2></div>'
+            f'<div class="grid {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
+
+
 def offer_pic(pg, s, a):
     o = OFFERS.get(f"{s['slug']}/{a}")
     kind, slug = o["img"] if o else ("services", s["slug"])
@@ -494,6 +523,7 @@ def offer_page(pg, s, item):
     more = "".join(ed_card(sub_href(pg, s, x[0]), t(x[1]), offer_pic(pg, s, x[0])) for x in others[:4])
     body = (hero + f'<div class="wrap"><div class="pkg"><div><div class="block offer-text">{paras}</div>'
             f'<div class="block"><h2>{esc(t(POINTS_TITLE))}</h2><ul class="ticks">{points}</ul></div></div>{side}</div></div>'
+            + offer_fleet_section(pg, f"{s['slug']}/{a}")
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(SEE_TITLE))}</h2></div>'
                f'<div class="grid {"g4" if len(o["see"]) == 4 else "g3"}">{see}</div></div></section>' if see else "")
             + (f'<section class="sec"><div class="wrap"><div class="sec-head"><h2>{esc(sname)}</h2>'

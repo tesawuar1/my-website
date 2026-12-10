@@ -43,6 +43,23 @@
   addEventListener("resize", navState);
   addEventListener("load", navState);
 
+  /* Concierge services heading: drifts right as the section scrolls through view */
+  (function () {
+    var h = document.querySelector("#services .sec-head h2");
+    if (!h || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var r = h.getBoundingClientRect();
+      var p = (innerHeight - r.top) / (innerHeight + r.height);
+      p = Math.max(0, Math.min(1, p));
+      h.style.transform = "translateX(" + (p * 110) + "px)";
+    }
+    addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener("resize", update);
+    update();
+  })();
+
   /* Dropdowns: hover on desktop, click/tap everywhere */
   var items = Array.prototype.slice.call(document.querySelectorAll(".menu > li.has-dd"));
   var closeTimer = null;
