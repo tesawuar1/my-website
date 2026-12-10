@@ -312,13 +312,15 @@ def services_grid(pg):
 
 
 def services_index_block(pg):
-    """Homepage 'Concierge services' grid: same full-bleed photo-card format as the
-    fleet cards (short description as the specs line, Learn More to the service, Book Trip to enquiry)."""
     t = pg.t
-    cards = "".join(photo_card(pg, pic_style(pg, "services", s["slug"], s["pic"]), t(s["name"]), [t(s["short"])],
-                                [(t(UI["fleet_learn"]), pg.link(service_own_page(s))), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
-                     for s in SERVICES)
-    return f'<div class="grid {"g4" if len(SERVICES) == 4 else "g3"}">{cards}</div>'
+    media = "".join(f'<div class="bg{" on" if i == 0 else ""}" style="{pic_style(pg, "services", s["slug"], s["pic"])}"></div>'
+                    for i, s in enumerate(SERVICES))
+    rows = "".join(
+        f'<a href="{pg.link(service_own_page(s))}" data-i="{i}" class="{"on" if i == 0 else ""}">'
+        f'<div class="thumb" style="{pic_style(pg, "services", s["slug"], s["pic"])}"></div>'
+        f'<h3>{esc(t(s["name"]))}</h3><span class="go" aria-hidden="true"></span><p>{esc(t(s["short"]))}</p></a>'
+        for i, s in enumerate(SERVICES))
+    return f'<div class="svc"><div class="svc-media" aria-hidden="true">{media}</div><div class="svc-list">{rows}</div></div>'
 
 
 def package_card(pg, p, dropdown=False):
@@ -340,15 +342,6 @@ def package_card(pg, p, dropdown=False):
     return ed_card(cat_href, t(p["name"]), style, meta=t(p["duration"]), link_label=t(UI["view_package"]))
 
 
-def home_package_card(pg, p):
-    """Homepage package card: same full-bleed photo-card format as the fleet cards
-    (duration/boat/type as the specs row, Learn More to the package, Book Trip to enquiry)."""
-    t = pg.t
-    style = pic_style(pg, "packages", p["slug"], p["pic"])
-    return photo_card(pg, style, t(p["name"]), [t(p["duration"]), t(p["boat"]), t(p["type"])],
-                       [(t(UI["fleet_learn"]), pg.link(package_own_page(p))), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
-
-
 def package_grid(pg, cls="g3", exclude=None, dropdown=False):
     t = pg.t
     items = [p for p in PACKAGES if p["slug"] != exclude]
@@ -365,9 +358,8 @@ def region_card(pg, r):
     t = pg.t
     n = len([d for d in DESTINATIONS if d["region"] == r["slug"]])
     style = pic_style(pg, "destinations", "region-" + r["slug"], r["pic"])
-    href = pg.link("destinations/index.html") + "#" + r["slug"]
-    return photo_card(pg, style, t(r["name"]), [t(r["short"]), t(UI["places_count"]).format(n=n)],
-                       [(t(UI["fleet_learn"]), href), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
+    return ed_card(pg.link("destinations/index.html") + "#" + r["slug"], t(r["name"]), style,
+                   t(r["short"]), meta=t(UI["places_count"]).format(n=n), link_label=t(UI["view_region"]))
 
 
 # ---------------------------------------------------------------------------
@@ -379,7 +371,7 @@ def home(pg):
     feats = "".join(f'<a href="{pg.link(service_own_page(s))}">{esc(t(s["name"]))}</a>' for s in SERVICES)
     why = "".join(f"<div><h3>{esc(t(a))}</h3><p>{esc(t(b))}</p></div>" for a, b in H["why"])
     rail = "".join(region_card(pg, r) for r in REGIONS)
-    pkg_rail = "".join(home_package_card(pg, p) for p in PACKAGES if p.get("home"))
+    pkg_rail = "".join(package_card(pg, p, dropdown=True) for p in PACKAGES if p.get("home"))
 
     body = f"""
 <section id="hero" aria-label="Komodo and Ko">
@@ -477,18 +469,14 @@ def boat_href(pg, s, a, slug):
     return pg.link(f"services/{s['slug']}/{a}/{slug}.html")
 
 
-def photo_card(pg, style, name, specs, buttons):
+def fleet_card(pg, slug, name, specs, buttons):
     """Full-bleed photo card: name/specs over a bottom gradient, an equal-width CTA
     bar below (buttons: a list of (label, href) tuples, one or two of them)."""
     specs_html = '<span class="sep">|</span>'.join(f"<span>{esc(p)}</span>" for p in specs)
-    btns = "".join(f'<a class="photo-btn" href="{href}">{esc(label)}</a>' for label, href in buttons)
-    return (f'<div class="photo-card"><a class="photo-media" href="{buttons[0][1]}" style="{style}">'
-            f'<div class="photo-info"><h3>{esc(name)}</h3><p class="photo-specs">{specs_html}</p></div></a>'
-            f'<div class="photo-actions">{btns}</div></div>')
-
-
-def fleet_card(pg, slug, name, specs, buttons):
-    return photo_card(pg, pic_style(pg, "fleet", slug, FLEET_PIC), name, specs, buttons)
+    btns = "".join(f'<a class="fleet-btn" href="{href}">{esc(label)}</a>' for label, href in buttons)
+    return (f'<div class="fleet-card"><a class="fleet-media" href="{buttons[0][1]}" style="{pic_style(pg, "fleet", slug, FLEET_PIC)}">'
+            f'<div class="fleet-info"><h3>{esc(name)}</h3><p class="fleet-specs">{specs_html}</p></div></a>'
+            f'<div class="fleet-actions">{btns}</div></div>')
 
 
 def offer_fleet_section(pg, s, a):

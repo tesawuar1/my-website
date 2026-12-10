@@ -9,7 +9,7 @@
      when the page opens are left alone so nothing jumps. */
   (function () {
     if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    var sel = [".sec-head", ".ed", ".photo-card", ".why h2", ".why-grid > div", ".about > *", ".cta > div",
+    var sel = [".sec-head", ".ed", ".svc-list a", ".why h2", ".why-grid > div", ".about > *", ".cta > div",
                ".item", ".prose section", ".days li", ".options > div", ".svc-intro > *", ".enq-side", ".facts", ".f-grid > div"];
     var els = Array.prototype.slice.call(document.querySelectorAll(sel.join(",")));
     var io = new IntersectionObserver(function (entries) {
@@ -22,7 +22,7 @@
       if (r.top < innerHeight && r.bottom > 0) return;            // already visible: leave it
       var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
       el.style.setProperty("--rv", String(Math.min(sibs, 5)));
-      el.classList.add(el.matches(".days li") ? "rv-x" : "rv", "rv");
+      el.classList.add(el.matches(".svc-list a, .days li") ? "rv-x" : "rv", "rv");
       io.observe(el);
     });
     /* switch the glide on only after the starting position is set, so nothing shifts on load */
@@ -139,11 +139,26 @@
     });
   }
 
-  /* Slider buttons: each rail (packages, destinations, ...) is wired to only its own prev/next pair */
-  Array.prototype.slice.call(document.querySelectorAll(".rail")).forEach(function (rail) {
-    var scope = rail.closest("section") || document;
-    var btns = Array.prototype.slice.call(scope.querySelectorAll("[data-rail]"));
-    function step() { var c = rail.querySelector(".ed, .photo-card"); return c ? c.getBoundingClientRect().width + 28 : 300; }
+  /* Services list: hovering a row changes the photo */
+  var svcList = document.querySelector(".svc-list");
+  if (svcList) {
+    var rows = Array.prototype.slice.call(svcList.querySelectorAll("a"));
+    var pics = Array.prototype.slice.call(document.querySelectorAll(".svc-media .bg"));
+    function activate(i) {
+      rows.forEach(function (r, k) { r.classList.toggle("on", k === i); });
+      pics.forEach(function (p, k) { p.classList.toggle("on", k === i); });
+    }
+    rows.forEach(function (r, i) {
+      r.addEventListener("mouseenter", function () { activate(i); });
+      r.addEventListener("focus", function () { activate(i); });
+    });
+  }
+
+  /* Destination slider buttons */
+  var rail = document.querySelector(".rail");
+  if (rail) {
+    var btns = Array.prototype.slice.call(document.querySelectorAll("[data-rail]"));
+    function step() { var c = rail.querySelector(".ed"); return c ? c.getBoundingClientRect().width + 28 : 300; }
     function update() {
       var max = rail.scrollWidth - rail.clientWidth - 4;
       btns.forEach(function (b) {
@@ -157,7 +172,7 @@
     rail.addEventListener("scroll", update, { passive: true });
     addEventListener("resize", update);
     update();
-  });
+  }
 
   /* Table of contents highlight */
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a"));
