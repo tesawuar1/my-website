@@ -151,34 +151,16 @@ body.menu-open{overflow:hidden}
 .sec-head h2{max-width:720px}
 .sec-head p{color:var(--ink2);font-size:18px;max-width:420px}
 
-/* Services index: one image, hover the list */
-.svc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:7vw;align-items:start}
-.svc-media{position:sticky;top:calc(var(--nav-h) + 40px);aspect-ratio:4/5;overflow:hidden;background:var(--forest)}
-.svc-media .bg{position:absolute;inset:0;background-repeat:no-repeat;opacity:0;transform:scale(1.04);transition:opacity .8s var(--ease),transform 1.6s var(--ease)}
-.svc-media .bg.on{opacity:1;transform:none}
-.svc-list{border-top:1px solid var(--line)}
-.svc-list a{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
-.svc-list h3{font-size:clamp(30px,2.8vw,42px);transition:color .3s,transform .5s var(--ease)}
-.svc-list p{grid-column:1/-1;color:var(--ink2);font-size:16.5px;max-width:52ch}
-.svc-list .go{width:40px;height:1px;background:var(--forest);transition:width .5s var(--ease)}
-.svc-list a:hover h3,.svc-list a.on h3{transform:translateX(10px)}
-.svc-list a:hover .go,.svc-list a.on .go{width:72px}
-.svc-list .thumb{display:none}
-
 /* Concierge services: dark forest band, ivory text */
 #services{background:var(--forest);overflow-x:clip}
 #services .sec-head.drift{align-items:center}
 #services .sec-head h2{color:#fff;font-size:clamp(44px,6.4vw,96px);text-transform:uppercase;letter-spacing:.03em;max-width:none;will-change:transform}
 #services .sec-head .divider{display:block;width:1px;height:86px;background:var(--brass-l);flex:none}
 #services .sec-head p{color:rgba(244,240,227,.8)}
-#services .svc-list{border-top-color:var(--line-d)}
-#services .svc-list a{border-bottom-color:var(--line-d)}
-#services .svc-list h3{color:var(--ivory)}
-#services .svc-list p{color:rgba(244,240,227,.8)}
-#services .svc-list .go{background:var(--brass-l)}
+#services .photo-card{box-shadow:0 0 0 1px rgba(244,240,227,.14),0 22px 44px -22px rgba(0,0,0,.6)}
 
 /* Card photos always read as lifted, not just on hover (hover adds a bigger one on top) */
-.ed .pic,.item-pic,.svc-media,.svc-list .thumb,.crest{
+.ed .pic,.item-pic,.crest{
   box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
 
 /* Editorial cards: picture first, words beneath */
@@ -201,21 +183,22 @@ body.menu-open{overflow:hidden}
 .ed p{margin-top:8px;color:var(--ink2);font-size:16.5px}
 .ed .link{margin-top:16px;color:var(--forest)}
 
-/* Fleet cards: full-bleed photo, name/specs over a bottom gradient, equal-width
-   "Learn More" / "Book Trip" buttons in a dark bar below */
-.fleet-card{display:block;border-radius:14px;overflow:hidden;box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
-.fleet-media{position:relative;display:block;aspect-ratio:4/5;background:var(--forest)}
-.fleet-media::after{content:"";position:absolute;inset:0;z-index:1;
+/* Photo cards: full-bleed photo, name/specs over a bottom gradient, equal-width
+   CTA buttons in a dark bar below. Used for the fleet grids and, on the homepage,
+   for the concierge services, packages and destinations sections. */
+.photo-card{display:block;border-radius:14px;overflow:hidden;box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
+.photo-media{position:relative;display:block;aspect-ratio:4/5;background:var(--forest)}
+.photo-media::after{content:"";position:absolute;inset:0;z-index:1;
   background:linear-gradient(to top,rgba(10,14,9,.88),rgba(10,14,9,.88) 10%,rgba(10,14,9,0) 58%)}
-.fleet-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 24px;color:#fff}
-.fleet-info h3{font-family:var(--sans);font-weight:700;font-size:clamp(20px,1.7vw,24px);color:#fff;letter-spacing:.005em;margin-bottom:10px}
-.fleet-specs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:500;letter-spacing:.03em;color:#fff}
-.fleet-specs .sep{opacity:.45}
-.fleet-actions{display:flex;background:var(--deep)}
-.fleet-btn{flex:1;text-align:center;padding:18px 10px;font-family:var(--sans);font-size:14px;font-weight:600;
+.photo-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 24px;color:#fff}
+.photo-info h3{font-family:var(--sans);font-weight:700;font-size:clamp(20px,1.7vw,24px);color:#fff;letter-spacing:.005em;margin-bottom:10px}
+.photo-specs{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;font-weight:500;letter-spacing:.03em;color:#fff}
+.photo-specs .sep{opacity:.45}
+.photo-actions{display:flex;background:var(--deep)}
+.photo-btn{flex:1;text-align:center;padding:18px 10px;font-family:var(--sans);font-size:14px;font-weight:600;
   letter-spacing:.04em;color:#fff;transition:background .25s}
-.fleet-actions .fleet-btn+.fleet-btn{border-left:1px solid var(--line-d)}
-.fleet-btn:hover{background:rgba(244,240,227,.08)}
+.photo-actions .photo-btn+.photo-btn{border-left:1px solid var(--line-d)}
+.photo-btn:hover{background:rgba(244,240,227,.08)}
 
 /* Destination rail */
 .rail-ctl{display:flex;gap:10px}
@@ -226,7 +209,7 @@ body.menu-open{overflow:hidden}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(260px,25vw,370px);gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;
   padding:0 max(32px,calc((100vw - var(--wrap))/2)) 8px;scroll-padding:0 max(32px,calc((100vw - var(--wrap))/2));scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
-.rail .ed{scroll-snap-align:start}
+.rail .ed,.rail .photo-card{scroll-snap-align:start}
 
 /* Package picker card: a category (Komodo Tour, Raja Ampat Tour) with a
    dropdown of durations instead of a single link */
@@ -437,9 +420,6 @@ body.menu-open{overflow:hidden}
   .burger{display:flex}
   .mark{width:34px;height:28px}
   .sec,.why{padding:96px 0}
-  .svc{grid-template-columns:1fr}
-  .svc-media{display:none}
-  .svc-list .thumb{display:block;grid-column:1/-1;aspect-ratio:16/10;background-repeat:no-repeat;margin-bottom:14px}
   .grid.g3,.grid.g4{grid-template-columns:repeat(2,1fr)}
   .grid.pk{grid-template-columns:1fr 1fr}
   .grid.pk .ed{grid-column:auto!important}
@@ -484,7 +464,9 @@ body.menu-open{overflow:hidden}
    menu items, links and headings lift or slide with a brass accent. */
 @media (hover:hover) and (pointer:fine){
   /* photo cards and pictures */
-  .ed .pic,.item-pic,.svc-media,.crest{transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+  .ed .pic,.item-pic,.crest{transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+  .photo-card{transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+  .photo-card:hover{transform:translateY(-8px)}
   .ed .pic .bg,.item-pic .bg{transition:transform 1.4s var(--ease),filter .6s var(--ease)}
   .ed .txt h3,.ed .meta,.ed p{transition:transform .5s var(--ease),color .35s ease}
   .ed:hover .pic{transform:translateY(-8px);box-shadow:0 26px 50px -18px rgba(20,32,19,.45)}
@@ -496,9 +478,6 @@ body.menu-open{overflow:hidden}
   .ed:hover .link{letter-spacing:.1em}
   .item.has-pic:hover .item-pic{transform:translateY(-6px);box-shadow:0 22px 44px -18px rgba(20,32,19,.45)}
   .item.has-pic:hover .item-pic .bg{transform:scale(1.07)}
-  .svc-list a:hover h3{color:var(--moss)}
-  #services .svc-list a:hover h3{color:var(--brass-l)}
-  .svc-media:hover{transform:scale(1.015)}
   .crest:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 30px 60px -24px rgba(20,32,19,.55)}
   .why-grid div,.options div,.item:not(.has-pic){transition:transform .5s var(--ease)}
   .why-grid div:hover,.options div:hover,.item:not(.has-pic):hover{transform:translateY(-6px)}
@@ -582,8 +561,8 @@ body.menu-open{overflow:hidden}
   .ed:active .pic{transform:scale(.97)}
   .ed .pic{transition:transform .25s ease}
   .ed:active .pic .bg{transform:scale(1.06)}
-  .btn:active,.svc-list a:active{transform:scale(.97)}
-  .btn,.svc-list a{transition:transform .2s ease}
+  .btn:active,.photo-card:active{transform:scale(.97)}
+  .btn,.photo-card{transition:transform .2s ease}
 }
 
 @media (prefers-reduced-motion:reduce){
