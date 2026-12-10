@@ -85,6 +85,11 @@ MAIL_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="cu
              '<path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>')
 CHEV_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>'
 CHEV_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+FLAG_GB = ('<svg class="flag" viewBox="0 0 60 36" aria-hidden="true"><rect width="60" height="36" fill="#00247d"/>'
+           '<path d="M0 0L60 36M60 0L0 36" stroke="#fff" stroke-width="7"/><path d="M0 0L60 36M60 0L0 36" stroke="#cf142b" stroke-width="3"/>'
+           '<path d="M30 0V36M0 18H60" stroke="#fff" stroke-width="12"/><path d="M30 0V36M0 18H60" stroke="#cf142b" stroke-width="6"/></svg>')
+FLAG_ID = ('<svg class="flag" viewBox="0 0 60 36" aria-hidden="true"><rect width="60" height="18" fill="#ce1126"/>'
+           '<rect y="18" width="60" height="18" fill="#fff"/></svg>')
 
 
 # ---------------------------------------------------------------------------
@@ -92,8 +97,10 @@ CHEV_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 # ---------------------------------------------------------------------------
 def lang_switch(pg):
     t = pg.t
-    en = '<span>EN</span>' if pg.lang == "en" else f'<a href="{pg.other_lang()}" hreflang="en" lang="en">EN</a>'
-    id_ = '<span>ID</span>' if pg.lang == "id" else f'<a href="{pg.other_lang()}" hreflang="id" lang="id">ID</a>'
+    en = (f'<span>{FLAG_GB}EN</span>' if pg.lang == "en"
+          else f'<a href="{pg.other_lang()}" hreflang="en" lang="en">{FLAG_GB}EN</a>')
+    id_ = (f'<span>{FLAG_ID}ID</span>' if pg.lang == "id"
+           else f'<a href="{pg.other_lang()}" hreflang="id" lang="id">{FLAG_ID}ID</a>')
     return f'<div class="lang" aria-label="{esc(t(UI["lang_label"]))}">{en}<i></i>{id_}</div>'
 
 
@@ -248,6 +255,7 @@ def layout(pg, title, desc, body, home_page=False, scripts=()):
 <meta name="theme-color" content="#283926">
 <link rel="alternate" hreflang="en" href="{pg.up_site + clean_url(pg.path) or "."}">
 <link rel="alternate" hreflang="id" href="{pg.up_site + 'id/' + clean_url(pg.path) or "."}">
+<link rel="alternate" hreflang="x-default" href="{pg.up_site + clean_url(pg.path) or "."}">
 <link rel="canonical" href="{pg.link(pg.path)}">
 <link rel="icon" href="{pg.asset("icons/favicon-32.png")}?v={ver("icons/favicon-32.png")}" sizes="32x32" type="image/png">
 <link rel="icon" href="{pg.asset("icons/favicon-16.png")}?v={ver("icons/favicon-16.png")}" sizes="16x16" type="image/png">
@@ -1030,7 +1038,8 @@ def write_sitemap(paths):
     for path in paths:
         en_url, id_url = page_url("en", path), page_url("id", path)
         alts = (f'<xhtml:link rel="alternate" hreflang="en" href="{esc(en_url)}"/>'
-                f'<xhtml:link rel="alternate" hreflang="id" href="{esc(id_url)}"/>')
+                f'<xhtml:link rel="alternate" hreflang="id" href="{esc(id_url)}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{esc(en_url)}"/>')
         for loc in (en_url, id_url):
             entries.append(f"<url><loc>{esc(loc)}</loc>{alts}</url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'

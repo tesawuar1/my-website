@@ -76,10 +76,12 @@ p{max-width:66ch}
 .chev{width:6px;height:6px;border-right:1.3px solid currentColor;border-bottom:1.3px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .3s}
 .menu>li.open .chev{transform:translateY(1px) rotate(-135deg)}
 .nav-right{justify-self:end;display:flex;align-items:center;gap:22px}
-.lang{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;letter-spacing:.08em}
+.lang{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:500;letter-spacing:.08em}
+.lang span,.lang a{display:inline-flex;align-items:center;gap:6px}
 .lang span{border-bottom:1px solid currentColor}
 .lang a{opacity:.7}.lang a:hover{opacity:1}
 .lang i{width:1px;height:14px;background:currentColor;opacity:.4}
+.lang .flag{width:19px;height:13px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .nav .btn{min-height:46px;padding:0 24px;font-size:14.5px}
 .nav:not(.solid):not(.open-dd) .btn-line:hover{background:var(--ivory);color:var(--forest);border-color:var(--ivory)}
 .burger{display:none;width:44px;height:44px;align-items:center;justify-content:center}
