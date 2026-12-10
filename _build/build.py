@@ -105,10 +105,19 @@ def service_own_page(s):
     return f"services/{s['slug']}.html"
 
 
+def offer_own_page(s, a):
+    """services/<slug>/<item>.html normally, but services/<slug>/<item>/index.html when
+    the item has named boats of its own — otherwise that file would collide with the
+    services/<slug>/<item>/ folder those boat pages live in, once URLs drop the .html."""
+    if FLEET.get(f"{s['slug']}/{a}"):
+        return f"services/{s['slug']}/{a}/index.html"
+    return f"services/{s['slug']}/{a}.html"
+
+
 def sub_href(pg, s, a):
     """Link to an offer's own page when it has one, otherwise to its anchor on the service page."""
     if f"{s['slug']}/{a}" in OFFERS:
-        return pg.link(f"services/{s['slug']}/{a}.html")
+        return pg.link(offer_own_page(s, a))
     return pg.link(service_own_page(s)) + "#" + a
 
 
@@ -456,30 +465,46 @@ def service_page(pg, s):
 FLEET_PIC = ("padar-island", "50% 60%", "cover")
 
 
-def fleet_card(pg, slug, name, meta, link_label):
-    return ed_card(pg.link("enquiry.html"), name, pic_style(pg, "fleet", slug, FLEET_PIC), meta=meta, link_label=link_label)
+def fleet_photo_style(pg, slug):
+    """Whole-boat photo, uncropped (contain, not cover) with room for the sea around it."""
+    for ext in ("jpg", "jpeg", "webp", "png"):
+        f = ROOT / "assets" / "img" / "fleet" / f"{slug}.{ext}"
+        if f.exists():
+            rel = f"img/fleet/{slug}.{ext}"
+            return f"background-image:url('{pg.asset(rel)}?v={ver(rel)}');background-size:contain;background-repeat:no-repeat;background-position:center"
+    return pic_style(pg, "fleet", slug, FLEET_PIC)
 
 
-def offer_fleet_section(pg, key):
+def boat_href(pg, s, a, slug):
+    return pg.link(f"services/{s['slug']}/{a}/{slug}.html")
+
+
+def fleet_card(pg, href, slug, name, meta, link_label):
+    return ed_card(href, name, fleet_photo_style(pg, slug), meta=meta, link_label=link_label)
+
+
+def offer_fleet_section(pg, s, a):
     """'Our fleet' grid of named vessels for a yacht category or the helicopter page,
     if FLEET/HELICOPTER_FLEET has an entry for this offer's slug."""
     t = pg.t
+    key = f"{s['slug']}/{a}"
     boats = FLEET.get(key)
     heli = HELICOPTER_FLEET.get(key)
     if boats:
-        cards = "".join(fleet_card(pg, slug, name,
+        cards = "".join(fleet_card(pg, boat_href(pg, s, a, slug), slug, name,
                                     f'{length} {t(UI["fleet_length"])} · {cabins} {t(UI["fleet_cabins"])} · {guests} {t(UI["fleet_guests"])}',
-                                    t(UI["fleet_enquire"]))
+                                    t(UI["fleet_view"]))
                          for slug, name, length, cabins, guests in boats)
         n = len(boats)
     elif heli:
-        cards = "".join(fleet_card(pg, slug, name, f'{aircraft} · {t(UI["fleet_up_to"]).format(n=guests)}', t(UI["discover"]))
+        cards = "".join(fleet_card(pg, pg.link("enquiry.html"), slug, name,
+                                    f'{aircraft} · {t(UI["fleet_up_to"]).format(n=guests)}', t(UI["discover"]))
                          for slug, name, aircraft, guests in heli)
         n = len(heli)
     else:
         return ""
     return (f'<section class="sec tight"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["our_fleet"]))}</h2></div>'
-            f'<div class="grid {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
+            f'<div class="grid fleet {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
 
 
 def offer_pic(pg, s, a):
@@ -501,7 +526,7 @@ def related_card(pg, path):
     s = next(x for x in SERVICES if x["slug"] == parts[1])
     if len(parts) == 3:
         a, n, d = next(x for x in s["items"] if x[0] == parts[2])
-        return ed_card(pg.link(path), t(n), offer_pic(pg, s, a), t(d))
+        return ed_card(sub_href(pg, s, a), t(n), offer_pic(pg, s, a), t(d))
     return ed_card(pg.link(path), t(s["name"]), pic_style(pg, "services", s["slug"], s["pic"]), t(s["short"]))
 
 
@@ -530,7 +555,7 @@ def offer_page(pg, s, item):
         intro = (f'<div class="wrap"><div class="pkg"><div><div class="block offer-text">{paras}</div>'
                  f'<div class="block"><h2>{esc(t(POINTS_TITLE))}</h2><ul class="ticks">{points}</ul></div></div>{side}</div></div>')
     body = (hero + intro
-            + offer_fleet_section(pg, f"{s['slug']}/{a}")
+            + offer_fleet_section(pg, s, a)
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(SEE_TITLE))}</h2></div>'
                f'<div class="grid {"g4" if len(o["see"]) == 4 else "g3"}">{see}</div></div></section>' if see else "")
             + (f'<section class="sec"><div class="wrap"><div class="sec-head"><h2>{esc(sname)}</h2>'
@@ -538,6 +563,34 @@ def offer_page(pg, s, item):
                f'<div class="grid g4">{more}</div></div></section>' if more else "")
             + cta_band(pg))
     return layout(pg, f"{name} | {sname} | Komodo and Ko", t(o["lead"]), body)
+
+
+def boat_page(pg, s, item, boat):
+    """One page per named yacht in FLEET, linked from its category's 'Our fleet' grid."""
+    t = pg.t
+    a, n, d = item
+    slug, name, length, cabins, guests = boat
+    cat_name, sname = t(n), t(s["name"])
+    specs = f'{length} {t(UI["fleet_length"])} · {cabins} {t(UI["fleet_cabins"])} · {guests} {t(UI["fleet_guests"])}'
+    hero = page_hero(pg, name, specs,
+                     [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))),
+                      (cat_name, sub_href(pg, s, a)), (name, None)],
+                     pic_style(pg, "fleet", slug, FLEET_PIC))
+    photo = f'<div class="fleet-full" style="{fleet_photo_style(pg, slug)}"></div>'
+    side = f"""<aside class="facts"><p class="facts-name">{esc(name)}</p><p class="facts-text">{esc(specs)}</p>
+      <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
+      <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
+    others = [b for b in FLEET.get(f"{s['slug']}/{a}", []) if b[0] != slug]
+    more = "".join(fleet_card(pg, boat_href(pg, s, a, b[0]), b[0], b[1],
+                              f'{b[2]} {t(UI["fleet_length"])} · {b[3]} {t(UI["fleet_cabins"])} · {b[4]} {t(UI["fleet_guests"])}',
+                              t(UI["fleet_view"]))
+                   for b in others[:4])
+    body = (hero + f'<div class="wrap"><div class="pkg"><div><div class="block">{photo}</div></div>{side}</div></div>'
+            + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(cat_name)}</h2>'
+               f'<a class="link" href="{sub_href(pg, s, a)}">{esc(t(UI["view_all"]))}</a></div>'
+               f'<div class="grid fleet g4">{more}</div></div></section>' if more else "")
+            + cta_band(pg))
+    return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
 
 
 # ---------------------------------------------------------------------------
@@ -929,7 +982,10 @@ def build():
             pages[service_own_page(s)] = (lambda s: lambda pg: service_page(pg, s))(s)
             for it in s["items"]:
                 if f"{s['slug']}/{it[0]}" in OFFERS:
-                    pages[f"services/{s['slug']}/{it[0]}.html"] = (lambda s, it: lambda pg: offer_page(pg, s, it))(s, it)
+                    pages[offer_own_page(s, it[0])] = (lambda s, it: lambda pg: offer_page(pg, s, it))(s, it)
+                for boat in FLEET.get(f"{s['slug']}/{it[0]}", []):
+                    pages[f"services/{s['slug']}/{it[0]}/{boat[0]}.html"] = (
+                        lambda s, it, boat: lambda pg: boat_page(pg, s, it, boat))(s, it, boat)
         for p in PACKAGES:
             if p.get("variants"):
                 pages[package_own_page(p)] = (lambda p: lambda pg: package_category_page(pg, p))(p)

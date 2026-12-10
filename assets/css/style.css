@@ -195,6 +195,11 @@ body.menu-open{overflow:hidden}
 .ed .pic .bg{position:absolute;inset:0;background-repeat:no-repeat;transition:transform 1.6s var(--ease)}
 .ed:hover .pic .bg{transform:scale(1.05)}
 .ed.rv:not(.in) .pic .bg{transform:scale(1.14)}
+
+/* Fleet photos: whole boat visible with sea around it, never cropped tight */
+.grid.fleet .ed .pic{aspect-ratio:3/2;background:var(--paper)}
+.grid.fleet .ed:hover .pic .bg,.grid.fleet .ed.rv:not(.in) .pic .bg{transform:none}
+.fleet-full{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--paper);box-shadow:0 22px 44px -22px rgba(20,32,19,.45)}
 .ed .txt{padding-top:22px}
 .ed .meta{display:block;font-size:14.5px;font-weight:500;letter-spacing:.06em;color:var(--brass);margin-bottom:6px}
 .ed h3{font-size:clamp(26px,2.2vw,34px)}
