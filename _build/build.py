@@ -383,7 +383,7 @@ def home(pg):
 
 <div class="panel">
  <section class="sec" id="services"><div class="wrap">
-  <div class="sec-head"><h2>{esc(t(H["services_title"]))}</h2><p>{esc(t(H["services_p"]))}</p></div>
+  <div class="sec-head drift"><h2>{esc(t(H["services_title"]))}</h2><i class="divider"></i><p>{esc(t(H["services_p"]))}</p></div>
   {services_index_block(pg)}
  </div></section>
 
@@ -513,16 +513,23 @@ def offer_page(pg, s, item):
     hero = page_hero(pg, name, t(o["lead"]),
                      [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))), (name, None)],
                      offer_pic(pg, s, a))
-    paras = "".join(f'<p class="{"lead" if i == 0 else ""}">{esc(t(x))}</p>' for i, x in enumerate(o["paras"]))
-    points = "".join(f"<li>{esc(t(x))}</li>" for x in o["points"])
-    side = f"""<aside class="facts"><p class="facts-name">{esc(sname)}</p><p class="facts-text">{esc(t(d))}</p>
-      <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
-      <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
     see = "".join(related_card(pg, p) for p in o.get("see", []))
     others = [x for x in s["items"] if x[0] != a and f"{s['slug']}/{x[0]}" in OFFERS]
     more = "".join(ed_card(sub_href(pg, s, x[0]), t(x[1]), offer_pic(pg, s, x[0])) for x in others[:4])
-    body = (hero + f'<div class="wrap"><div class="pkg"><div><div class="block offer-text">{paras}</div>'
-            f'<div class="block"><h2>{esc(t(POINTS_TITLE))}</h2><ul class="ticks">{points}</ul></div></div>{side}</div></div>'
+    # Fleet pages (yacht categories) lead straight into the "Our fleet" grid: the
+    # generic intro paragraphs/points/facts sidebar would just repeat what the
+    # fleet cards already show.
+    if FLEET.get(f"{s['slug']}/{a}"):
+        intro = ""
+    else:
+        paras = "".join(f'<p class="{"lead" if i == 0 else ""}">{esc(t(x))}</p>' for i, x in enumerate(o["paras"]))
+        points = "".join(f"<li>{esc(t(x))}</li>" for x in o["points"])
+        side = f"""<aside class="facts"><p class="facts-name">{esc(sname)}</p><p class="facts-text">{esc(t(d))}</p>
+      <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
+      <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
+        intro = (f'<div class="wrap"><div class="pkg"><div><div class="block offer-text">{paras}</div>'
+                 f'<div class="block"><h2>{esc(t(POINTS_TITLE))}</h2><ul class="ticks">{points}</ul></div></div>{side}</div></div>')
+    body = (hero + intro
             + offer_fleet_section(pg, f"{s['slug']}/{a}")
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(SEE_TITLE))}</h2></div>'
                f'<div class="grid {"g4" if len(o["see"]) == 4 else "g3"}">{see}</div></div></section>' if see else "")
