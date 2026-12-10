@@ -252,14 +252,14 @@ SERVICES = [
 # ---------------------------------------------------------------------------
 FLEET = {
     "yacht-boat-phinisi/vvip": [
+        ("kayra-phinisi", "Kayra Phinisi", "37", 4, 8),
+        ("anne-bonny", "Anne Bonny", "23", 3, 9),
+        ("mutiara-laut", "Mutiara Laut", "46", 7, 15),
         ("kailana-premier", "Kailana Premier", "40", 8, 19),
         ("celestia", "Celestia", "45", 7, 14),
-        ("mutiara-laut", "Mutiara Laut", "46", 7, 15),
         ("aliikai-voyage", "Aliikai Voyage", "40", 7, 15),
         ("samsara-samudra", "Samsara Samudra", "42", 6, 12),
         ("the-oracle", "The Oracle", "35", 3, 6),
-        ("kayra-phinisi", "Kayra Phinisi", "37", 4, 8),
-        ("anne-bonny", "Anne Bonny", "23", 3, 9),
     ],
     "yacht-boat-phinisi/vip": [
         ("ambai", "Ambai", "32", 8, 16),
