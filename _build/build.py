@@ -20,7 +20,8 @@ from content_main import (  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 SITE_URL = "https://komodoandko.com"
 LANGS = ("en", "id")
-FONTS = ("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700"
+FONTS = ("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600"
+         "&family=Lato:ital,wght@0,400;0,700;1,400;1,700"
          "&family=Work+Sans:wght@400;500;600;700&display=swap")
 WORDMARK = '<span class="brand-word">KOMODO AND KO</span>'
 
