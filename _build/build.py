@@ -392,7 +392,7 @@ def home(pg):
 
 <div class="panel">
  <section class="sec" id="services"><div class="wrap">
-  <div class="sec-head drift"><h2>{esc(t(H["services_title"]))}</h2><i class="divider"></i><p>{esc(t(H["services_p"]))}</p></div>
+  <div class="sec-head"><h2>{esc(t(H["services_title"]))}</h2><p>{esc(t(H["services_p"]))}</p></div>
   {services_index_block(pg)}
  </div></section>
 
