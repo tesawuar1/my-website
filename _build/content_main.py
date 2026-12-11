@@ -720,7 +720,7 @@ HOME = {
     "title": L("Komodo and Ko", "Komodo and Ko"),
     "desc": L(
         "Komodo and Ko - luxury travel concierge in Labuan Bajo. Plan & booking your private yacht charter, stays, transport and experience .",
-        "Komodo and Ko - konsierge perjalanan mewah di Labuan Bajo dan Raja Ampat. Sewa yacht pribadi, akomodasi, transportasi, dan pengalaman, direncanakan dan dipesan untuk Anda.",
+        "Komodo and Ko - konsierge perjalanan mewah di Labuan Bajo. Rencanakan & pesan yacht charter pribadi, akomodasi, transportasi, dan pengalaman Anda.",
     ),
     "h1a": L("You Explore.", "Anda Menjelajah."),
     "h1b": L("We Handle the Rest", "Sisanya Kami yang Urus"),
