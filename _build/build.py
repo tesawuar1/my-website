@@ -90,6 +90,7 @@ FLAG_GB = ('<svg class="flag" viewBox="0 0 60 36" aria-hidden="true"><rect width
            '<path d="M30 0V36M0 18H60" stroke="#fff" stroke-width="12"/><path d="M30 0V36M0 18H60" stroke="#cf142b" stroke-width="6"/></svg>')
 FLAG_ID = ('<svg class="flag" viewBox="0 0 60 36" aria-hidden="true"><rect width="60" height="18" fill="#ce1126"/>'
            '<rect y="18" width="60" height="18" fill="#fff"/></svg>')
+ARROW_UR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>'
 
 
 # ---------------------------------------------------------------------------
@@ -327,7 +328,8 @@ def services_index_block(pg):
     rows = "".join(
         f'<a href="{pg.link(service_own_page(s))}" data-i="{i}" class="{"on" if i == 0 else ""}">'
         f'<div class="thumb" style="{pic_style(pg, "services", s["slug"], s["pic"])}"></div>'
-        f'<h3>{esc(t(s["name"]))}</h3><span class="go" aria-hidden="true"></span><p>{esc(t(s["short"]))}</p></a>'
+        f'<h3>{esc(t(s["name"]))}</h3><span class="go" aria-hidden="true"></span><p>{esc(t(s["short"]))}</p>'
+        f'<span class="svc-cta">{esc(t(UI["discover"]))}<i>{ARROW_UR}</i></span></a>'
         for i, s in enumerate(SERVICES))
     return f'<div class="svc"><div class="svc-media" aria-hidden="true">{media}</div><div class="svc-list">{rows}</div></div>'
 
