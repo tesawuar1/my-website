@@ -264,10 +264,10 @@ FLEET = {
     "yacht-boat-phinisi/vip": [
         ("catnazse", "Catnazse", "34.4", 8, 18),
         ("naturalia", "Naturalia", "33.45", 8, 24),
+        ("jakare", "Jakare", "30", 5, 10),
         ("seahorse", "Seahorse", "33", 8, 16),
         ("ambai", "Ambai", "32", 8, 16),
         ("ikan-kayu", "Ikan Kayu", "32", 5, 13),
-        ("jakare", "Jakare", "30", 5, 10),
         ("malca", "Malca", "30", 7, 21),
         ("ayvara", "Ayvara", "25", 7, 15),
     ],
