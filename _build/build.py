@@ -510,7 +510,7 @@ def offer_fleet_section(pg, s, a):
         n = len(heli)
     else:
         return ""
-    return (f'<section class="sec tight"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["our_fleet"]))}</h2></div>'
+    return (f'<section class="sec tight"><div class="wrap">'
             f'<div class="grid {"g4" if n == 4 else "g3"}">{cards}</div></div></section>')
 
 

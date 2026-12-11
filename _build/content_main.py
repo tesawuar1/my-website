@@ -98,7 +98,6 @@ UI = {
     "choose_duration": L("Choose a duration", "Pilih durasi"),
     "places_count": L("{n} places", "{n} tempat"),
     "view_region": L("View destinations", "Lihat destinasi"),
-    "our_fleet": L("Our fleet", "Armada Kami"),
     "fleet_length": L("M", "M"),
     "fleet_cabins": L("CABINS", "KABIN"),
     "fleet_guests": L("GUESTS", "TAMU"),
