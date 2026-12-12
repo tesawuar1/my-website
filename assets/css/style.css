@@ -355,7 +355,18 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 
 .cabin-list{display:grid;gap:40px}
 .cabin-row{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center}
-.cabin-media{aspect-ratio:4/3;background-size:cover;background-position:center;border-radius:10px}
+.cabin-media{position:relative;aspect-ratio:4/3;background-size:cover;background-position:center;border-radius:10px;overflow:hidden}
+.cabin-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .5s var(--ease)}
+.cabin-slide.on{opacity:1}
+.cabin-arrow{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:0;z-index:2;
+  display:flex;align-items:center;justify-content:center;background:rgba(27,39,25,.55);color:#fff;cursor:pointer;transition:background .2s}
+.cabin-arrow svg{width:15px;height:15px}
+.cabin-arrow:hover{background:rgba(27,39,25,.8)}
+.cabin-arrow.prev{left:10px}
+.cabin-arrow.next{right:10px}
+.cabin-dots{position:absolute;bottom:12px;left:0;right:0;z-index:2;display:flex;justify-content:center;gap:6px}
+.cabin-dot{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer;transition:background .2s,transform .2s}
+.cabin-dot.on{background:#fff;transform:scale(1.3)}
 .cabin-row h3{font-family:var(--serif);font-size:24px}
 .cabin-count{display:block;font-size:13.5px;color:rgba(244,240,227,.6);margin:4px 0 16px}
 .cabin-feat{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px}

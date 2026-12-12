@@ -600,8 +600,21 @@ def boat_detail_sections(pg, slug, name, cat_name):
               + "".join(f'<a href="{href}">{esc(t(label))}</a>' for href, label in tabs)
               + '</div></div></nav>')
 
+    def cabin_media(c):
+        photos = c.get("photos") or [c.get("photo")]
+        slides = "".join(
+            f'<div class="cabin-slide{" on" if i == 0 else ""}" style="{pic_style(pg, f"fleet/{slug}", p, FLEET_PIC)}"></div>'
+            for i, p in enumerate(photos))
+        if len(photos) <= 1:
+            return f'<div class="cabin-media">{slides}</div>'
+        dots = "".join(f'<button class="cabin-dot{" on" if i == 0 else ""}" aria-label="{i + 1}"></button>' for i in range(len(photos)))
+        return (f'<div class="cabin-media cabin-slider">{slides}'
+                f'<button class="cabin-arrow prev" aria-label="Previous photo">{CHEV_L}</button>'
+                f'<button class="cabin-arrow next" aria-label="Next photo">{CHEV_R}</button>'
+                f'<div class="cabin-dots">{dots}</div></div>')
+
     cabins_html = "".join(
-        f'<div class="cabin-row"><div class="cabin-media" style="{pic_style(pg, f"fleet/{slug}", c["photo"], FLEET_PIC)}"></div>'
+        f'<div class="cabin-row">{cabin_media(c)}'
         f'<div><h3>{esc(t(c["name"]))}</h3><span class="cabin-count">{c["count"]} {esc(t(UI["cabins_title"]))}</span>'
         f'<ul class="cabin-feat">{"".join(f"<li>{esc(t(x))}</li>" for x in c["features"])}</ul></div></div>'
         for c in det["cabins"])

@@ -183,6 +183,22 @@
     document.querySelectorAll(".boat-dark section[id]").forEach(function (s) { bio.observe(s); });
   }
 
+  /* Cabin photo sliders */
+  document.querySelectorAll(".cabin-slider").forEach(function (slider) {
+    var slides = Array.prototype.slice.call(slider.querySelectorAll(".cabin-slide"));
+    var dots = Array.prototype.slice.call(slider.querySelectorAll(".cabin-dot"));
+    var current = 0;
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach(function (s, j) { s.classList.toggle("on", j === current); });
+      dots.forEach(function (d, j) { d.classList.toggle("on", j === current); });
+    }
+    var prev = slider.querySelector(".cabin-arrow.prev"), next = slider.querySelector(".cabin-arrow.next");
+    if (prev) prev.addEventListener("click", function () { show(current - 1); });
+    if (next) next.addEventListener("click", function () { show(current + 1); });
+    dots.forEach(function (d, j) { d.addEventListener("click", function () { show(j); }); });
+  });
+
   /* Enquiry form */
   var form = document.getElementById("enquiry-form");
   if (form) {
