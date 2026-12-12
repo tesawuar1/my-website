@@ -364,14 +364,19 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 
 .boat-full{padding:90px 0;border-bottom:1px solid var(--line-d)}
 .boat-full:last-child{border-bottom:0}
+.boat-full h2{font-size:clamp(28px,2.4vw,36px);margin-bottom:36px}
 
-.contract-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:70px}
-.contract-grid h3{font-size:20px;margin-bottom:20px}
-.contract-list{list-style:decimal;padding-left:22px;display:grid;gap:14px}
-.contract-list li{font-size:15.5px;line-height:1.7;color:rgba(244,240,227,.82)}
-.contract-list li::marker{color:var(--brass-l)}
-.contract-list ul{list-style:disc;padding-left:20px;margin-top:8px;display:grid;gap:6px}
-.contract-list ul li::marker{color:rgba(244,240,227,.4)}
+.contract-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px 80px}
+.contract-grid>div{padding-top:24px;border-top:1px solid var(--line-d)}
+.contract-grid h3{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-l);margin-bottom:24px}
+.contract-list{list-style:none;counter-reset:item;display:grid;gap:16px}
+.contract-list>li{position:relative;padding-left:34px;counter-increment:item;font-size:15.5px;line-height:1.7;color:rgba(244,240,227,.82)}
+.contract-list>li::before{content:counter(item);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:12px;font-weight:600;
+  color:var(--brass-l);border:1px solid rgba(205,182,138,.4)}
+.contract-list ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.contract-list ul li{position:relative;padding-left:18px;font-size:14.5px;color:rgba(244,240,227,.65)}
+.contract-list ul li::before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:rgba(244,240,227,.35)}
 
 .equip-block{margin-bottom:70px}
 .equip-block h3{font-size:20px;margin-bottom:14px}
