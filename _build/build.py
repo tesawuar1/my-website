@@ -573,35 +573,74 @@ def offer_page(pg, s, item):
     return layout(pg, f"{name} | {sname} | Komodo and Ko", t(o["lead"]), body)
 
 
-def boat_detail_sections(pg, slug):
-    """Fact-sheet content for a boat with a BOAT_DETAILS entry: an image strip
-    (placed right under the hero, image-first), a short intro block (about +
-    facilities, next to the facts sidebar), and the full-width sections below
-    it (cabins, gallery). Kept deliberately brief — photos do the talking."""
+def boat_detail_sections(pg, slug, name, cat_name):
+    """Fact-sheet content for a boat with a BOAT_DETAILS entry, styled as one
+    dark charter page: an info bar (class, status, destination, reserve),
+    a sticky tab nav (About/Facilities/Cabin/Gallery/Price/FAQ), an About +
+    Facilities + Gallery + Cabin block next to a sticky Charter Price /
+    Technical Specification sidebar, then full-width Price and FAQ sections."""
     t = pg.t
     det = BOAT_DETAILS[slug]
+    enquiry = pg.link("enquiry.html")
+    wa = f'https://wa.me/{CONTACT["whatsapp_intl"]}'
 
-    strip_html = "".join(
-        f'<div class="strip-item{" wide" if i == 1 else ""}" style="{pic_style(pg, f"fleet/{slug}", photo, FLEET_PIC)}"></div>'
-        for i, photo in enumerate(det["strip"]))
-    strip = f'<div class="wrap"><div class="boat-strip">{strip_html}</div></div>'
+    infobar = (
+        f'<div class="boat-infobar"><div class="wrap"><div class="boat-infobar-row">'
+        f'<div><span class="label light">{esc(t(UI["boat_class_label"]))}</span><p>{esc(cat_name)}</p></div>'
+        f'<div><span class="label light">{esc(t(UI["status_label"]))}</span><p>{esc(t(UI["status_available"]))}</p></div>'
+        f'<div><span class="label light">{esc(t(UI["destination_label"]))}</span><p>{esc(t(det["destination"]))}</p>'
+        f'<span class="boat-depart">{esc(t(det["depart"]))}</span></div>'
+        f'<a class="btn btn-ivory boat-reserve" href="{enquiry}">{esc(t(UI["reserve_now"]).format(name=name))}</a>'
+        f'</div></div></div>')
 
-    intro = (f'<div class="block offer-text"><p class="lead">{esc(t(det["about"]))}</p></div>'
-             f'<div class="block"><h2>{esc(t(UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></div>')
+    tabs = ("#about", UI["about_title"]), ("#facilities", UI["facilities_title_short"]), \
+           ("#cabin", UI["cabins_title"]), ("#gallery", UI["gallery_title"]), \
+           ("#price", UI["price_title"]), ("#faq", UI["faq_title"])
+    tabnav = ('<nav class="boat-tabs"><div class="wrap"><div class="boat-tabs-row">'
+              + "".join(f'<a href="{href}">{esc(t(label))}</a>' for href, label in tabs)
+              + '</div></div></nav>')
 
     cabins_html = "".join(
-        f'<div class="cabin-card"><div class="cabin-media" style="{pic_style(pg, f"fleet/{slug}", photo, FLEET_PIC)}"></div>'
-        f'<h3>{esc(t(name))}</h3><p>{esc(t(desc))}</p></div>'
-        for photo, name, desc in det["cabins"])
-    cabins_section = (f'<section class="sec"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["cabins_title"]))}</h2></div>'
-                       f'<div class="grid g3 cabins-grid">{cabins_html}</div></div></section>')
+        f'<div class="cabin-row"><div class="cabin-media" style="{pic_style(pg, f"fleet/{slug}", c["photo"], FLEET_PIC)}"></div>'
+        f'<div><h3>{esc(t(c["name"]))}</h3><span class="cabin-count">{c["count"]} {esc(t(UI["cabins_title"]))}</span>'
+        f'<ul class="cabin-feat">{"".join(f"<li>{esc(t(x))}</li>" for x in c["features"])}</ul></div></div>'
+        for c in det["cabins"])
 
     gallery_html = "".join(
         f'<div class="gallery-item" style="{pic_style(pg, f"fleet/{slug}", photo, FLEET_PIC)}"></div>' for photo in det["gallery"])
-    gallery_section = (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(t(UI["gallery_title"]))}</h2></div>'
-                        f'<div class="gallery-grid">{gallery_html}</div></div></section>')
 
-    return strip, intro, cabins_section + gallery_section
+    specs_html = "".join(f'<div><dt>{esc(t(k))}</dt><dd>{esc(t(v))}</dd></div>' for k, v in det["specs"])
+    lowest = min(det["seasons"], key=lambda r: r[2])
+    side = (
+        f'<aside class="boat-side"><p class="label light">{esc(t(UI["charter_price_title"]))}</p>'
+        f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
+        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(UI["per_night"]))}</span></p>'
+        f'<a class="btn btn-ivory" href="{enquiry}">{esc(t(UI["plan_now"]))}</a>'
+        f'<a class="btn btn-line light" href="{wa}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a>'
+        f'<p class="label light boat-side-spec">{esc(t(UI["technical_spec_title"]))}</p>'
+        f'<dl class="boat-specs">{specs_html}</dl></aside>')
+
+    main = (
+        f'<section id="about"><h2>{esc(t(UI["about_title"]))} {esc(name)}</h2><p>{esc(t(det["about"]))}</p></section>'
+        f'<section id="facilities"><h2>{esc(t(UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></section>'
+        f'<section id="gallery"><h2>{esc(t(UI["gallery_title"]))}</h2><div class="gallery-grid">{gallery_html}</div></section>'
+        f'<section id="cabin"><h2>{esc(t(UI["cabins_title"]))}</h2><div class="cabin-list">{cabins_html}</div></section>')
+    grid = f'<div class="wrap"><div class="boat-grid"><div class="boat-main">{main}</div>{side}</div></div>'
+
+    price_rows = "".join(
+        f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
+        f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
+        for pname, when, price, nights in det["seasons"])
+    price_section = (f'<section id="price" class="boat-full"><div class="wrap"><h2>{esc(t(UI["charter_price_title"]))}</h2>'
+                      f'<dl class="boat-price-table">{price_rows}</dl></div></section>')
+
+    faq_html = "".join(
+        f'<details class="boat-faq-item"><summary>{esc(t(q))}</summary><p>{esc(t(ans))}</p></details>'
+        for q, ans in det["faq"])
+    faq_section = (f'<section id="faq" class="boat-full"><div class="wrap"><h2>{esc(t(UI["faq_heading"]))}</h2>'
+                    f'<div class="boat-faq">{faq_html}</div></div></section>')
+
+    return (f'<div class="boat-dark">{infobar}{tabnav}{grid}{price_section}{faq_section}</div>')
 
 
 def boat_page(pg, s, item, boat):
@@ -615,25 +654,14 @@ def boat_page(pg, s, item, boat):
                      [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))),
                       (cat_name, sub_href(pg, s, a)), (name, None)],
                      pic_style(pg, "fleet", slug, FLEET_PIC))
+    det = BOAT_DETAILS.get(slug)
+    if det:
+        body = hero + boat_detail_sections(pg, slug, name, cat_name) + cta_band(pg)
+        return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
+
     o = OFFERS.get(f"{s['slug']}/{a}")
     lead = f'<div class="block offer-text"><p class="lead">{esc(t(o["lead"]))}</p></div>' if o else ""
-    det = BOAT_DETAILS.get(slug)
-    price_dl = ""
-    strip = ""
-    extra_sections = ""
-    if det:
-        strip, intro, extra_sections = boat_detail_sections(pg, slug)
-        lead = ""
-        price_rows = "".join(
-            f'<div><dt>{esc(t(name))}{" " + esc(t(when)) if when else ""}</dt><dd class="price">{esc(price)}'
-            f'<span class="price-note">{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
-            for name, when, price, nights in det["seasons"])
-        price_dl = f'<dl>{price_rows}</dl>'
-        specs = f'{specs} · {det["crew"]} {t(UI["fleet_crew"])}'
-    else:
-        intro = ""
-    content = lead + intro
-    side = f"""<aside class="facts"><p class="facts-name">{esc(name)}</p><p class="facts-text">{esc(specs)}</p>{price_dl}
+    side = f"""<aside class="facts"><p class="facts-name">{esc(name)}</p><p class="facts-text">{esc(specs)}</p>
       <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
       <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
     others = [b for b in FLEET.get(f"{s['slug']}/{a}", []) if b[0] != slug]
@@ -641,8 +669,7 @@ def boat_page(pg, s, item, boat):
                               [f'{b[2]} {t(UI["fleet_length"])}', f'{b[3]} {t(UI["fleet_cabins"])}', f'{b[4]} {t(UI["fleet_guests"])}'],
                               [(t(UI["fleet_learn"]), boat_href(pg, s, a, b[0])), (t(UI["fleet_book"]), pg.link("enquiry.html"))])
                    for b in others[:4])
-    body = (hero + strip + f'<div class="wrap"><div class="pkg"><div>{content}</div>{side}</div></div>'
-            + extra_sections
+    body = (hero + f'<div class="wrap"><div class="pkg"><div>{lead}</div>{side}</div></div>'
             + (f'<section class="sec paper"><div class="wrap"><div class="sec-head"><h2>{esc(cat_name)}</h2>'
                f'<a class="link" href="{sub_href(pg, s, a)}">{esc(t(UI["view_all"]))}</a></div>'
                f'<div class="grid g4">{more}</div></div></section>' if more else "")

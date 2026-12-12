@@ -111,6 +111,19 @@ UI = {
     "cabins_title": L("Cabins", "Kabin"),
     "facilities_title": L("Facilities & Toys", "Fasilitas & Wahana"),
     "gallery_title": L("Gallery", "Galeri"),
+    "about_title": L("About", "Tentang"),
+    "facilities_title_short": L("Facilities", "Fasilitas"),
+    "boat_class_label": L("Boat Class", "Kelas Kapal"),
+    "status_label": L("Status", "Status"),
+    "status_available": L("Available", "Tersedia"),
+    "destination_label": L("Destination", "Destinasi"),
+    "reserve_now": L("Reserve {name} Now", "Reservasi {name} Sekarang"),
+    "charter_price_title": L("Charter Price", "Harga Charter"),
+    "start_from": L("Start from", "Mulai dari"),
+    "technical_spec_title": L("Technical Specification", "Spesifikasi Teknis"),
+    "price_title": L("Price", "Harga"),
+    "faq_title": L("FAQ", "FAQ"),
+    "faq_heading": L("Frequently Asked Questions", "Pertanyaan yang Sering Diajukan"),
 }
 
 # ---------------------------------------------------------------------------

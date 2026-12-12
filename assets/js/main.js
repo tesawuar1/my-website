@@ -170,6 +170,19 @@
     document.querySelectorAll(".prose section[id]").forEach(function (s) { io.observe(s); });
   }
 
+  /* Boat charter page: sticky tab nav highlight (same pattern as the TOC above) */
+  var boatTabs = Array.prototype.slice.call(document.querySelectorAll(".boat-tabs a"));
+  if (boatTabs.length && "IntersectionObserver" in window) {
+    var bio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          boatTabs.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id); });
+        }
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    document.querySelectorAll(".boat-grid section[id]").forEach(function (s) { bio.observe(s); });
+  }
+
   /* Enquiry form */
   var form = document.getElementById("enquiry-form");
   if (form) {

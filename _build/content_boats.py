@@ -12,6 +12,8 @@ from content_dest import L
 BOAT_DETAILS = {
     "kayra-phinisi": {
         "crew": "10",
+        "destination": L("Komodo Island", "Pulau Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
         "strip": ["19", "06", "17"],
         "about": L(
             "Step aboard Kayra, where modern luxury, wellbeing and Indonesia's natural beauty come together in a "
@@ -28,16 +30,41 @@ BOAT_DETAILS = {
             "yang lengkap — paddle board, sea kayak, wakeboard, waterski, seabob, eFoil, hingga peralatan snorkeling "
             "dan diving."),
         "cabins": [
-            ("12", L("Master Cabin", "Kabin Master"),
-             L("Panoramic view · en-suite bathroom · bathtub", "Pemandangan panorama · kamar mandi en-suite · bathtub")),
-            ("14", L("VIP Cabin", "Kabin VIP"),
-             L("Balcony · en-suite bathroom", "Balkon · kamar mandi en-suite")),
-            ("08", L("Guest Cabins (x2)", "Kabin Tamu (x2)"),
-             L("Double + twin bed · en-suite bathrooms", "Ranjang double + twin · kamar mandi en-suite")),
+            {"photo": "12", "name": L("Master Cabin", "Kabin Master"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("Panoramic View", "Pemandangan Panorama"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Bathtub", "Bathtub")]},
+            {"photo": "14", "name": L("VIP Cabin", "Kabin VIP"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("Balcony", "Balkon"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photo": "08", "name": L("Guest Cabin", "Kabin Tamu"), "count": 2,
+             "features": [L("2 Persons", "2 Tamu"), L("Double + Twin Bed", "Ranjang Double + Twin"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi Yacht", "Kapal Phinisi")),
+            (L("Dimension", "Dimensi"), "37 m x 8 m"),
+            (L("Engine", "Mesin"), "Mitsubishi"),
+            (L("Crew", "Kru"), "10"),
         ],
         "seasons": [
             (L("Peak Season", "Musim Puncak"), L("Jul – Aug", "Jul – Agu"), "USD 8,500", 4),
             (L("Standard Season", "Musim Reguler"), "", "USD 7,900", 3),
+        ],
+        "faq": [
+            (L("What's included in the charter?", "Apa saja yang termasuk dalam charter?"),
+             L("Full crew, all meals and soft drinks, laundry, onboard facilities, water toys, shore excursions, "
+               "park permits, fuel and airport transfers.",
+               "Kru lengkap, semua hidangan dan minuman ringan, laundry, fasilitas kapal, wahana air, ekskursi "
+               "darat, izin taman nasional, bahan bakar, dan transfer bandara.")),
+            (L("How many guests can Kayra accommodate?", "Berapa jumlah tamu yang dapat ditampung Kayra?"),
+             L("Up to 8 guests across 4 cabins.", "Hingga 8 tamu di 4 kabin.")),
+            (L("Are the cabins air-conditioned?", "Apakah kabin dilengkapi AC?"),
+             L("Yes, all cabins are fully air-conditioned.", "Ya, semua kabin sudah dilengkapi AC.")),
+            (L("What destinations does Kayra visit?", "Destinasi apa saja yang disinggahi Kayra?"),
+             L("Komodo National Park and Sumbawa — contact us to plan a custom route.",
+               "Taman Nasional Komodo dan Sumbawa — hubungi kami untuk rencanakan rute khusus.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
         ],
         "gallery": [f"{i:02d}" for i in range(1, 21)],
     },
