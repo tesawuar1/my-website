@@ -65,6 +65,145 @@ BOAT_DETAILS = {
              L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
                "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
         ],
+        "inclusions": [
+            L("Full professional crew including Captain, Cruise Director, and Masseuse",
+              "Kru profesional lengkap termasuk Kapten, Cruise Director, dan Masseuse"),
+            L("All gourmet meals and snacks", "Semua hidangan gourmet dan camilan"),
+            L("Soft drinks and fresh juices", "Minuman ringan dan jus segar"),
+            L("Personal laundry service", "Layanan laundry pribadi"),
+            (L("Use of onboard facilities", "Penggunaan fasilitas kapal"),
+             [L("Sauna", "Sauna"), L("Gym", "Gym"),
+              L("Exercise bike, weights & yoga mats", "Sepeda statis, alat beban & matras yoga"),
+              L("Board games", "Board games")]),
+            (L("Water toys & equipment", "Wahana & peralatan air"),
+             [L("Stand Up Paddle Boards", "Stand Up Paddle Board"), L("Wakeboard & Waterski", "Wakeboard & Waterski"),
+              L("Fishing Equipment", "Peralatan memancing"), L("Sea Kayaks", "Sea kayak"),
+              L("Snorkelling & Diving Equipment (for certified divers)",
+                "Peralatan snorkeling & diving (untuk penyelam bersertifikat)"),
+              L("E-foil", "E-foil"), L("Sea scooter", "Sea scooter"),
+              L("Inflatable equipment", "Peralatan inflatable"), L("Towed buoy", "Towed buoy")]),
+            L("1 Tender (RIB 10m – 200hp)", "1 Tender (RIB 10m – 200hp)"),
+            L("All shore excursions and guide fees", "Semua ekskursi darat dan biaya pemandu"),
+            L("National Park permits and clearances", "Izin dan clearance Taman Nasional"),
+            L("Fuel charges", "Biaya bahan bakar"),
+            L("Airport transfers", "Transfer bandara"),
+            L("2 hours of massage therapy per day", "2 jam terapi pijat per hari"),
+        ],
+        "exclusions": [
+            L("International and domestic airfares", "Tiket pesawat internasional dan domestik"),
+            L("Excess baggage fees", "Biaya kelebihan bagasi"),
+            L("Passports, visas, and airport taxes", "Paspor, visa, dan pajak bandara"),
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Service charge for onboard consumption", "Service charge untuk konsumsi di kapal"),
+            L("Additional spa and massage treatments beyond the included allowance",
+              "Perawatan spa dan pijat tambahan di luar yang sudah termasuk"),
+            L("Personal expenses and crew gratuities", "Pengeluaran pribadi dan gratuitas kru"),
+            L("Travel and diving insurance (mandatory)", "Asuransi perjalanan dan diving (wajib)"),
+            L("Unscheduled excursions", "Ekskursi di luar jadwal"),
+            L("Drone usage fees (where applicable)", "Biaya penggunaan drone (jika berlaku)"),
+            L("Extra hours of massage therapy: USD 60 / hour", "Jam tambahan terapi pijat: USD 60 / jam"),
+            L("Anything not explicitly listed under Inclusions",
+              "Hal lain yang tidak tercantum secara eksplisit dalam bagian Termasuk"),
+        ],
+        "equipment_note": L(
+            "The Owner provides the following onboard equipment and amenities for complimentary use only. "
+            "These items do not form part of the essential Charter services and are provided strictly on an "
+            "“as is” and “as available” basis. The Owner makes no warranty that all items will be "
+            "available at all times and shall not be liable for any non-availability, malfunction, substitution, "
+            "withdrawal, or restriction due to safety, weather, operational reasons, force majeure, or decisions "
+            "of the Crew.",
+            "Owner menyediakan peralatan dan fasilitas kapal berikut untuk penggunaan gratis semata. Barang-barang "
+            "ini bukan merupakan bagian dari layanan Charter yang utama dan disediakan secara “apa adanya” "
+            "(as is) dan “sesuai ketersediaan” (as available). Owner tidak memberikan jaminan bahwa seluruh "
+            "barang akan selalu tersedia dan tidak bertanggung jawab atas ketidaktersediaan, kerusakan, "
+            "penggantian, penarikan, atau pembatasan karena alasan keselamatan, cuaca, operasional, force "
+            "majeure, atau keputusan Kru."),
+        "equipment": [
+            (L("Board Games", "Board Games"),
+             ["Catan", "Code Name (Word)", "Code Name (Drawing)", "Classic Playing Cards", "Chess", "Werewolf",
+              "Uno", "Uno – Show Them No Mercy", "Uno Flip", "Who Is This (Kids Game)", "Rapid Rumble",
+              "Do You Really Know Your Family", "Monopoly Deal", "2 Poker Sets"]),
+            (L("Gaming & Entertainment", "Gaming & Entertainment"),
+             ["PlayStation 5: Minecraft Legends – Deluxe Edition, Tekken 8, Mortal Kombat, NBA 2K24, FC24, "
+              "Ratchet & Clank, Horizon: Forbidden West",
+              "2 Microphones", "1 Projector", "1 Portable Projector Screen"]),
+            (L("Observation", "Observasi"), ["C2 Binoculars", "1 Mini Telescope (Kit)"]),
+            (L("Beach & Recreation", "Pantai & Rekreasi"), ["Beach Tennis Rackets"]),
+            (L("Spa & Fitness Area", "Area Spa & Kebugaran"),
+             ["Electric Bike", "Multi-function Workout Machine", "Bench",
+              "Dumbbells (2kg, 4kg, 6kg, 8kg, 10kg – 2 of each)", "8 Yoga Mats", "Sauna",
+              "Boxing Equipment", "Massage Table"]),
+            (L("Watersports & Floating Toys", "Watersports & Wahana Apung"),
+             ["1 Electric Foil", "Diving Equipment for 8 People", "Snorkelling Equipment", "2 Fishing Gear Sets",
+              "2 Sea Scooters", "2 Stand-Up Paddle Boards (4 additional available upon request)", "2 Kayaks",
+              "1 Towed Buoy", "1 Wakeboard", "1 Pair of Water Skis"]),
+            (L("Inflatables — pick 2 per trip (subject to availability)",
+               "Inflatable — pilih 2 per trip (sesuai ketersediaan)"),
+             ["Inflatable Cabana (sofa & table)", "Inflatable XXL Sunbed", "Inflatable Slide",
+              "Inflatable Platform", "Inflatable Pool"]),
+            (L("In Every Cabin", "Di Setiap Kabin"),
+             ["Espresso Machine", "Smart TV", "Room & Linen Spray", "Hair Dryer", "Prayer Mat",
+              "Soft & Firm Pillows"]),
+            (L("Bathroom Amenities", "Perlengkapan Kamar Mandi"),
+             ["Shower: Shampoo, Conditioner, Body Wash (Kayra Signature Scent)",
+              "Body Lotion, Sunscreen, Aftersun, Face & Body Mist, Insect Repellent",
+              "Toiletry Pouch (Dental Kit, Vanity Kit, Comb, Soap, Sewing Kit)"]),
+            (L("Baby Equipment (on request)", "Perlengkapan Bayi (atas permintaan)"),
+             ["High Chair x1", "Baby Bed x1", "Life Jacket Baby S (x3)", "Life Jacket Baby M (x5)"]),
+        ],
+        "cancellation": {
+            "intro": L(
+                "Cancellations must be received from the booking contact in writing. Bookings cancelled or "
+                "reduced in number are charged as indicated below:",
+                "Pembatalan harus diterima secara tertulis dari kontak pemesan. Pemesanan yang dibatalkan atau "
+                "dikurangi jumlah tamunya akan dikenakan biaya sebagai berikut:"),
+            "items": [
+                L("More than 90 days before departure: (a) free rescheduling within 12 months of original dates "
+                  "(according to availability, with fare adjustment according to the applicable rate on such "
+                  "rescheduled dates, if applicable) or (b) if booking is cancelled then 30% cancellation fee is "
+                  "retained by Owner.",
+                  "Lebih dari 90 hari sebelum keberangkatan: (a) penjadwalan ulang gratis dalam 12 bulan dari "
+                  "tanggal semula (sesuai ketersediaan, dengan penyesuaian tarif sesuai harga yang berlaku pada "
+                  "tanggal baru tersebut, jika ada) atau (b) jika pemesanan dibatalkan maka biaya pembatalan "
+                  "sebesar 30% akan ditahan oleh Owner."),
+                L("Between 60 and 90 days or less before departure: (a) free rescheduling within 12 months of "
+                  "original dates (according to availability, with fare adjustment according to the applicable "
+                  "rate on such rescheduled dates, if applicable) or (b) if booking is cancelled then 50% "
+                  "cancellation fee is retained by Owner.",
+                  "Antara 60 dan 90 hari atau kurang sebelum keberangkatan: (a) penjadwalan ulang gratis dalam 12 "
+                  "bulan dari tanggal semula (sesuai ketersediaan, dengan penyesuaian tarif sesuai harga yang "
+                  "berlaku pada tanggal baru tersebut, jika ada) atau (b) jika pemesanan dibatalkan maka biaya "
+                  "pembatalan sebesar 50% akan ditahan oleh Owner."),
+                L("60 days or less before departure: (a) no rescheduling or cancellation is allowed, and (b) 100% "
+                  "of total Charter Fee is retained by Owner.",
+                  "60 hari atau kurang sebelum keberangkatan: (a) tidak ada penjadwalan ulang atau pembatalan yang "
+                  "diperbolehkan, dan (b) 100% dari total Biaya Charter akan ditahan oleh Owner."),
+            ],
+            "notes": [
+                L("All refunds will be processed within 30 days upon receipt of a written cancellation notice. No "
+                  "refund will be provided for no-shows or for days not utilized due to early disembarkation. For "
+                  "rescheduling requests made within 15 days prior to departure, guests may be required to cover "
+                  "the Owner's preparation costs.",
+                  "Semua pengembalian dana akan diproses dalam 30 hari setelah pemberitahuan pembatalan tertulis "
+                  "diterima. Tidak ada pengembalian dana untuk ketidakhadiran (no-show) atau untuk hari yang "
+                  "tidak digunakan akibat turun kapal lebih awal. Untuk permintaan penjadwalan ulang yang diajukan "
+                  "dalam 15 hari sebelum keberangkatan, tamu dapat diminta menanggung biaya persiapan Owner."),
+                L("Cancellations due to force majeure may be initiated either by the owner of the boat or the "
+                  "charterer, provided the inability to travel aboard the vessel is substantiated.",
+                  "Pembatalan akibat force majeure dapat diajukan baik oleh pemilik kapal maupun penyewa, dengan "
+                  "syarat ketidakmampuan untuk berlayar di atas kapal dapat dibuktikan."),
+                L("In the event of a cancellation due to force majeure or unavoidable acts of man, the total "
+                  "Charter Fee will be retained by the Owner for rescheduling within 24 months of the original "
+                  "dates.",
+                  "Jika terjadi pembatalan akibat force majeure atau peristiwa yang tidak dapat dihindari, total "
+                  "Biaya Charter akan ditahan oleh Owner untuk penjadwalan ulang dalam 24 bulan dari tanggal "
+                  "semula."),
+                L("Rescheduling is subject to availability and may involve fare adjustments based on the "
+                  "applicable rate for the new dates, if necessary.",
+                  "Penjadwalan ulang tergantung pada ketersediaan dan dapat melibatkan penyesuaian tarif "
+                  "berdasarkan harga yang berlaku untuk tanggal baru, jika diperlukan."),
+            ],
+        },
         "gallery": [f"{i:02d}" for i in range(1, 21)],
     },
 }

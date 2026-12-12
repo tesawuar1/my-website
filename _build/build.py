@@ -595,7 +595,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
 
     tabs = ("#about", UI["about_title"]), ("#facilities", UI["facilities_title_short"]), \
            ("#cabin", UI["cabins_title"]), ("#gallery", UI["gallery_title"]), \
-           ("#price", UI["price_title"]), ("#faq", UI["faq_title"])
+           ("#details", UI["details_title"]), ("#price", UI["price_title"]), ("#faq", UI["faq_title"])
     tabnav = ('<nav class="boat-tabs"><div class="wrap"><div class="boat-tabs-row">'
               + "".join(f'<a href="{href}">{esc(t(label))}</a>' for href, label in tabs)
               + '</div></div></nav>')
@@ -627,6 +627,46 @@ def boat_detail_sections(pg, slug, name, cat_name):
         f'<section id="cabin"><h2>{esc(t(UI["cabins_title"]))}</h2><div class="cabin-list">{cabins_html}</div></section>')
     grid = f'<div class="wrap"><div class="boat-grid"><div class="boat-main">{main}</div>{side}</div></div>'
 
+    def contract_items(items):
+        parts = []
+        for it in items:
+            if isinstance(it, tuple):
+                label, subs = it
+                subs_html = "".join(f"<li>{esc(t(x))}</li>" for x in subs)
+                parts.append(f'<li>{esc(t(label))}<ul>{subs_html}</ul></li>')
+            else:
+                parts.append(f"<li>{esc(t(it))}</li>")
+        return "".join(parts)
+
+    details_section = ""
+    if det.get("inclusions") or det.get("equipment") or det.get("cancellation"):
+        contract_html = ""
+        if det.get("inclusions") or det.get("exclusions"):
+            contract_html = (
+                f'<div class="contract-grid">'
+                f'<div><h3>{esc(t(UI["inclusions_title"]))}</h3><ol class="contract-list">{contract_items(det.get("inclusions", []))}</ol></div>'
+                f'<div><h3>{esc(t(UI["exclusions_title"]))}</h3><ol class="contract-list">{contract_items(det.get("exclusions", []))}</ol></div>'
+                f'</div>')
+        equip_html = ""
+        if det.get("equipment"):
+            cats = "".join(
+                f'<details class="boat-faq-item"><summary>{esc(t(cat))}</summary>'
+                f'<p>{", ".join(esc(x) for x in items)}</p></details>'
+                for cat, items in det["equipment"])
+            equip_html = (f'<div class="equip-block"><h3>{esc(t(UI["equipment_title"]))}</h3>'
+                          f'<p class="equip-note">{esc(t(det["equipment_note"]))}</p>'
+                          f'<div class="boat-faq">{cats}</div></div>')
+        cancel_html = ""
+        if det.get("cancellation"):
+            c = det["cancellation"]
+            notes_html = "".join(f"<p>{esc(t(n))}</p>" for n in c.get("notes", []))
+            cancel_html = (f'<div class="cancel-block"><h3>{esc(t(UI["cancellation_title"]))}</h3>'
+                           f'<p>{esc(t(c["intro"]))}</p><ol class="contract-list">{contract_items(c["items"])}</ol>'
+                           f'{notes_html}</div>')
+        details_section = (f'<section id="details" class="boat-full"><div class="wrap">'
+                            f'<h2>{esc(t(UI["details_title"]))}</h2>{contract_html}{equip_html}{cancel_html}'
+                            f'</div></section>')
+
     price_rows = "".join(
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
         f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
@@ -640,7 +680,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
     faq_section = (f'<section id="faq" class="boat-full"><div class="wrap"><h2>{esc(t(UI["faq_heading"]))}</h2>'
                     f'<div class="boat-faq">{faq_html}</div></div></section>')
 
-    return (f'<div class="boat-dark">{infobar}{tabnav}{grid}{price_section}{faq_section}</div>')
+    return (f'<div class="boat-dark">{infobar}{tabnav}{grid}{details_section}{price_section}{faq_section}</div>')
 
 
 def boat_page(pg, s, item, boat):

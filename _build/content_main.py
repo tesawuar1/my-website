@@ -124,6 +124,11 @@ UI = {
     "price_title": L("Price", "Harga"),
     "faq_title": L("FAQ", "FAQ"),
     "faq_heading": L("Frequently Asked Questions", "Pertanyaan yang Sering Diajukan"),
+    "details_title": L("Details", "Detail"),
+    "inclusions_title": L("Inclusions", "Termasuk"),
+    "exclusions_title": L("Exclusions", "Tidak Termasuk"),
+    "equipment_title": L("Onboard Equipment & Amenities", "Peralatan & Fasilitas di Kapal"),
+    "cancellation_title": L("Cancellation Conditions", "Ketentuan Pembatalan"),
 }
 
 # ---------------------------------------------------------------------------

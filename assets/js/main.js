@@ -180,7 +180,7 @@
         }
       });
     }, { rootMargin: "-30% 0px -60% 0px" });
-    document.querySelectorAll(".boat-grid section[id]").forEach(function (s) { bio.observe(s); });
+    document.querySelectorAll(".boat-dark section[id]").forEach(function (s) { bio.observe(s); });
   }
 
   /* Enquiry form */
