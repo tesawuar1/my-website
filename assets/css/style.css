@@ -338,7 +338,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 
 .boat-side{position:sticky;top:calc(var(--nav-h) + 90px);background:rgba(244,240,227,.06);border:1px solid var(--line-d);padding:34px 32px}
 .boat-side-note{font-size:14px;color:rgba(244,240,227,.65);margin-top:18px}
-.boat-price-big{font-family:var(--serif);font-size:38px;color:var(--ivory);margin:4px 0 24px}
+.boat-price-big{font-family:var(--serif);font-size:52px;font-weight:700;line-height:1.05;color:var(--ivory);margin:6px 0 24px}
 .boat-price-big span{display:block;font-family:var(--sans);font-size:14px;font-weight:400;color:rgba(244,240,227,.65);margin-top:4px}
 .boat-side .btn{width:100%}
 .boat-side .btn+.btn{margin-top:12px}
