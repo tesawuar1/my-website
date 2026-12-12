@@ -121,7 +121,6 @@ UI = {
     "charter_price_title": L("Charter Price", "Harga Charter"),
     "start_from": L("Start from", "Mulai dari"),
     "technical_spec_title": L("Technical Specification", "Spesifikasi Teknis"),
-    "price_title": L("Price", "Harga"),
     "faq_title": L("FAQ", "FAQ"),
     "faq_heading": L("Frequently Asked Questions", "Pertanyaan yang Sering Diajukan"),
     "details_title": L("Details", "Detail"),
