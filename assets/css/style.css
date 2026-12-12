@@ -331,15 +331,15 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .boat-tabs a:hover{color:var(--ivory)}
 .boat-tabs a.on{color:var(--ivory);border-color:var(--brass-l)}
 
-.boat-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:80px;padding:100px 0;align-items:start}
+.boat-grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:80px;padding:100px 0;align-items:start}
 .boat-grid section{padding-bottom:70px;margin-bottom:70px;border-bottom:1px solid var(--line-d);scroll-margin-top:calc(var(--nav-h) + 90px)}
 .boat-grid section:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
 .boat-grid h2{font-size:clamp(28px,2.4vw,36px);margin-bottom:22px}
 
 .boat-side{position:sticky;top:calc(var(--nav-h) + 90px);background:rgba(244,240,227,.06);border:1px solid var(--line-d);padding:34px 32px}
-.boat-side-note{font-size:14px;color:rgba(244,240,227,.65);margin-top:18px}
-.boat-price-big{font-family:var(--serif);font-size:52px;font-weight:700;line-height:1.05;color:var(--ivory);margin:6px 0 24px}
-.boat-price-big span{display:block;font-family:var(--sans);font-size:14px;font-weight:400;color:rgba(244,240,227,.65);margin-top:4px}
+.boat-side .boat-side-note{font-size:14px;color:rgba(244,240,227,.65);margin-top:18px;max-width:none}
+.boat-side .boat-price-big{font-family:var(--serif);font-size:64px;font-weight:700;line-height:1.02;color:var(--ivory);margin:8px 0 26px;max-width:none}
+.boat-side .boat-price-big span{display:block;font-family:var(--sans);font-size:14px;font-weight:400;color:rgba(244,240,227,.65);margin-top:4px}
 .boat-side .btn{width:100%}
 .boat-side .btn+.btn{margin-top:12px}
 .boat-side-spec{margin-top:34px}
@@ -564,6 +564,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .boat-infobar-row{flex-direction:column;align-items:flex-start;gap:18px}
   .boat-price-table div{flex-direction:column;gap:4px}
   .boat-price-table dd{text-align:left}
+  .boat-side .boat-price-big{font-size:46px}
 
   /* Concierge services: full-bleed photo cards, stacked */
   .svc-list{border-top:none}
