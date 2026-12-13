@@ -985,8 +985,8 @@ BOAT_DETAILS = {
             (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
         ],
         "seasons": [
-            (L("Komodo", "Komodo"), "", "USD 6,250", None),
-            (L("Raja Ampat & Other Destinations", "Raja Ampat & Destinasi Lainnya"), "", "USD 6,850", None),
+            (L("2027", "2027"), "Komodo", "USD 6,250", 3),
+            (L("2027", "2027"), L("Raja Ampat", "Raja Ampat"), "USD 6,850", 5),
         ],
         "vat_percent": 11,
         "faq": [
