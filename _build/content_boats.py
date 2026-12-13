@@ -988,7 +988,7 @@ BOAT_DETAILS = {
             (L("Komodo", "Komodo"), "", "USD 6,250", None),
             (L("Raja Ampat & Other Destinations", "Raja Ampat & Destinasi Lainnya"), "", "USD 6,850", None),
             (L("2027", "2027"), "Komodo", "USD 6,250", 3),
-            (L("2027", "2027"), L("Raja Ampat", "Raja Ampat"), "USD 6,850", 5),
+            (L("2027", "2027"), L("Raja Ampat & Other Destinations", "Raja Ampat & Destinasi Lainnya"), "USD 6,850", 5),
         ],
         "vat_percent": 11,
         "faq": [
@@ -1080,5 +1080,130 @@ BOAT_DETAILS = {
         ],
         "gallery": ["aerial-vessel", "exterior-deck", "lounge-bar", "dining-aerial", "dining-closeup", "family",
                     "yoga", "wakeboard", "kayaking", "massage"],
+    },
+    "jinggo-janggo": {
+        "crew": "5",
+        "destination": L("Komodo National Park", "Taman Nasional Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Jinggo Janggo is a traditional 22-metre Phinisi, built in Sulawesi and designed as a private "
+            "sanctuary at sea. Sailing from Labuan Bajo into Komodo National Park, she blends the timeless "
+            "character of a traditional Indonesian Phinisi with light, contemporary interiors. With 2 cozy "
+            "private cabins sharing an air-conditioned bathroom, a crew of 5 and a maximum of 5 guests, she "
+            "is available exclusively for private charter — ideal for couples, families or close groups of "
+            "friends seeking an intimate, relaxed escape.",
+            "Jinggo Janggo adalah kapal Phinisi tradisional sepanjang 22 meter, dibangun di Sulawesi dan "
+            "dirancang sebagai sanctuary pribadi di laut. Berlayar dari Labuan Bajo menuju Taman Nasional "
+            "Komodo, ia memadukan karakter khas Phinisi tradisional Indonesia dengan interior yang ringan dan "
+            "kontemporer. Dengan 2 kabin pribadi yang nyaman berbagi kamar mandi ber-AC, kru berjumlah 5 "
+            "orang, dan maksimal 5 tamu, kapal ini tersedia eksklusif untuk private charter — pilihan ideal "
+            "untuk pasangan, keluarga, atau kelompok kecil teman yang mencari pelarian yang intim dan santai."),
+        "facilities_short": L(
+            "A private chef, indoor lounge and dining area, and a cozy, fully shaded sun deck perfect for "
+            "relaxing and alfresco dining. Activities include diving with skilled dive-master supervision, "
+            "snorkelling with equipment provided, paddleboarding, trekking and island hopping.",
+            "Private chef, lounge indoor dan ruang makan, serta sun deck yang nyaman dan teduh penuh, cocok "
+            "untuk bersantai dan makan alfresco. Aktivitas meliputi diving dengan pengawasan dive-master yang "
+            "terampil, snorkeling dengan peralatan disediakan, paddleboard, trekking, dan island hopping."),
+        "cabins": [
+            {"photos": ["cabin1-lounge", "cabin1-doorway", "cabin1-bed", "bathroom"],
+             "name": L("Cabin 1", "Kabin 1"), "count": 1,
+             "features": [L("Double Bed", "Ranjang Double"),
+                          L("Bedside Organizer", "Organizer Samping Ranjang"),
+                          L("Air-Conditioned", "Dilengkapi AC"),
+                          L("Shared Bathroom", "Kamar Mandi Berbagi")]},
+            {"photos": ["cabin2-hats", "cabin2-table", "cabin2-family", "bathroom"],
+             "name": L("Cabin 2", "Kabin 2"), "count": 1,
+             "features": [L("Double Bed with Additional Single Bed", "Ranjang Double dengan Ranjang Single Tambahan"),
+                          L("Bedside Organizer", "Organizer Samping Ranjang"),
+                          L("Air-Conditioned", "Dilengkapi AC"),
+                          L("Shared Bathroom", "Kamar Mandi Berbagi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi Yacht", "Kapal Phinisi")),
+            (L("Dimension", "Dimensi"), "22 m x 4.5 m"),
+            (L("Draft", "Draft"), "1.8 m"),
+            (L("Engine", "Mesin"), "Mitsubishi Diesel 75 HP"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "5-6 Knots"),
+            (L("Crew", "Kru"), "5"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("Off-Peak Season", "Musim Rendah"), "", "USD 1,750", None),
+            (L("Peak Season", "Musim Puncak"), "", "USD 1,950", None),
+        ],
+        "faq": [
+            (L("What is Jinggo Janggo?", "Apa itu Jinggo Janggo?"),
+             L("Jinggo Janggo is a traditional 22-metre Phinisi yacht, built in Sulawesi and designed as a "
+               "close-knit private sanctuary at sea, blending traditional Indonesian boatbuilding with light, "
+               "contemporary interiors.",
+               "Jinggo Janggo adalah kapal Phinisi tradisional sepanjang 22 meter, dibangun di Sulawesi dan "
+               "dirancang sebagai sanctuary pribadi di laut yang hangat, memadukan pembuatan kapal tradisional "
+               "Indonesia dengan interior yang ringan dan kontemporer.")),
+            (L("How many guests can Jinggo Janggo accommodate?", "Berapa jumlah tamu yang dapat ditampung Jinggo Janggo?"),
+             L("Jinggo Janggo welcomes up to 5 guests across 2 cozy, air-conditioned double cabins with a "
+               "shared bathroom.",
+               "Jinggo Janggo menampung hingga 5 tamu di 2 kabin double yang nyaman dan ber-AC dengan kamar "
+               "mandi berbagi.")),
+            (L("What is the cabin configuration?", "Bagaimana konfigurasi kabinnya?"),
+             L("Jinggo Janggo features 2 double cabins with a shared bathroom, bedside organizers and air "
+               "conditioning. One cabin also has an additional single bed.",
+               "Jinggo Janggo memiliki 2 kabin double dengan kamar mandi berbagi, organizer samping ranjang, "
+               "dan AC. Salah satu kabin juga memiliki ranjang single tambahan.")),
+            (L("Who is Jinggo Janggo best suited for?", "Jinggo Janggo paling cocok untuk siapa?"),
+             L("Jinggo Janggo is ideal for couples seeking an intimate escape, families, and friends "
+               "travelling together who want a close-knit, comfortable charter at excellent value.",
+               "Jinggo Janggo ideal untuk pasangan yang mencari pelarian yang intim, keluarga, dan teman yang "
+               "bepergian bersama yang menginginkan charter yang hangat, nyaman, dan bernilai sangat baik.")),
+            (L("Is Jinggo Janggo available for shared trips?", "Apakah Jinggo Janggo tersedia untuk perjalanan berbagi (shared trip)?"),
+             L("No. Jinggo Janggo is available only for private charter.",
+               "Tidak. Jinggo Janggo hanya tersedia untuk private charter.")),
+            (L("Which destinations does Jinggo Janggo visit?", "Destinasi apa saja yang disinggahi Jinggo Janggo?"),
+             L("Jinggo Janggo cruises Komodo National Park and its surrounding islands.",
+               "Jinggo Janggo berlayar ke Taman Nasional Komodo dan pulau-pulau sekitarnya.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A crew of 5 is onboard, including an English-speaking cruise director.",
+               "Kru berjumlah 5 orang berada di kapal, termasuk cruise director yang berbahasa Inggris.")),
+            (L("What water activities are available?", "Aktivitas air apa saja yang tersedia?"),
+             L("Guests can enjoy diving with skilled dive-master supervision, snorkelling with equipment "
+               "provided, and paddleboarding.",
+               "Tamu dapat menikmati diving dengan pengawasan dive-master yang terampil, snorkeling dengan "
+               "peralatan disediakan, dan paddleboard.")),
+            (L("Are diving and snorkelling equipment included?", "Apakah peralatan diving dan snorkeling termasuk?"),
+             L("Snorkelling equipment is included. Diving is available at USD 165 per diver, plus diving "
+               "equipment at USD 30 per person per day.",
+               "Peralatan snorkeling sudah termasuk. Diving tersedia dengan biaya USD 165 per penyelam, "
+               "ditambah peralatan diving USD 30 per orang per hari.")),
+            (L("Are national park fees included?", "Apakah biaya taman nasional termasuk?"),
+             L("No. Komodo National Park fees are USD 25 per person per day, payable separately.",
+               "Tidak. Biaya Taman Nasional Komodo sebesar USD 25 per orang per hari, dibayar terpisah.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "inclusions": [
+            L("Three meals per day plus all-day snacks", "Tiga kali makan per hari ditambah snack sepanjang hari"),
+            L("Soft drinks", "Minuman ringan"),
+            L("Private boat", "Kapal pribadi"),
+            L("Return airport transfers", "Transfer bandara pulang-pergi"),
+            L("English-speaking cruise director", "Cruise director berbahasa Inggris"),
+            L("Snorkelling equipment", "Peralatan snorkeling"),
+            L("Professional crew", "Kru profesional"),
+        ],
+        "exclusions": [
+            L("Diving package: USD 165 per diver", "Paket diving: USD 165 per penyelam"),
+            L("Diving equipment: USD 30 per person per day", "Peralatan diving: USD 30 per orang per hari"),
+            L("National park fees & land excursions — Komodo National Park: USD 25 per person per day",
+              "Biaya taman nasional & ekskursi darat — Taman Nasional Komodo: USD 25 per orang per hari"),
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Gratuities for the crew", "Gratuitas untuk kru"),
+            L("Diving certification", "Sertifikasi diving"),
+            L("Dive computer: USD 10 per day (not included in the diving equipment package)",
+              "Dive computer: USD 10 per hari (tidak termasuk dalam paket peralatan diving)"),
+            L("Dive torch: USD 5 per day (not included in the diving equipment package)",
+              "Dive torch: USD 5 per hari (tidak termasuk dalam paket peralatan diving)"),
+        ],
+        "gallery": ["vessel-paddleboard", "aerial-deck-yoga", "bow-lounge-wine", "bow-lounge", "bow-sunset",
+                    "family", "dining-spread", "galley"],
     },
 }
