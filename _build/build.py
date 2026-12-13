@@ -631,6 +631,9 @@ def boat_detail_sections(pg, slug, name, cat_name):
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
         f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
         for pname, when, price, nights in det["seasons"])
+    side_price_rows += "".join(
+        f'<div><dt>{esc(t(label))}</dt><dd>{esc(t(value))}</dd></div>'
+        for label, value in det.get("charter_notes", []))
     shared_html = ""
     if det.get("shared_cabins"):
         shared_rows = "".join(

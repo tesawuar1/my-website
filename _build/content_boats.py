@@ -265,6 +265,9 @@ BOAT_DETAILS = {
         "seasons": [
             (L("Private Charter", "Private Charter"), "", "USD 25,000", 7),
         ],
+        "charter_notes": [
+            (L("Charter <5 Nights", "Charter <5 Malam"), L("By request only", "Hanya berdasarkan permintaan")),
+        ],
         "shared_cabins": [
             (L("Komodo National Park", "Taman Nasional Komodo"), "USD 1,300++"),
             (L("Raja Ampat", "Raja Ampat"), "USD 1,400++"),
