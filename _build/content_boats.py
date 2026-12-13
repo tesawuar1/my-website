@@ -54,8 +54,8 @@ BOAT_DETAILS = {
             (L("Charter Type", "Tipe Charter"), L("Private Charter", "Private Charter")),
         ],
         "seasons": [
-            (L("Peak Season", "Musim Puncak"), L("Jul – Aug", "Jul – Agu"), "USD 8,500", 4),
-            (L("Standard Season", "Musim Reguler"), "", "USD 7,900", 3),
+            (L("Peak Season", "Musim Puncak"), L("Jul – Aug 2027", "Jul – Agu 2027"), "USD 8,500", 4),
+            (L("Standard Season", "Musim Reguler"), "2027", "USD 7,900", 3),
         ],
         "faq": [
             (L("What's included in the charter?", "Apa saja yang termasuk dalam charter?"),
@@ -263,7 +263,7 @@ BOAT_DETAILS = {
             (L("Charter Type", "Tipe Charter"), L("Private Charter & Shared Cabins", "Private Charter & Shared Cabin")),
         ],
         "seasons": [
-            (L("Private Charter", "Private Charter"), "", "USD 25,000", 7),
+            (L("Private Charter", "Private Charter"), "2027", "USD 25,000", 7),
         ],
         "charter_notes": [
             (L("Charter <5 Nights", "Charter <5 Malam"), L("By request only", "Hanya berdasarkan permintaan")),
@@ -340,5 +340,344 @@ BOAT_DETAILS = {
                     "exterior-side", "aerial-deck-pool",
                     "master-lounge", "master-bed", "junior-lounge", "suite-twin-1", "master-bath-1", "junior-twin",
                     "suite-twin-2", "junior-closet", "master-bath-2", "junior-bath", "suite-bath"],
+    },
+    "celestia": {
+        "crew": "17",
+        "destination": L("Komodo, Raja Ampat & Spice Islands", "Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Celestia is a 45-metre Phinisi yacht hand-built by Bulukumba boatbuilders and guided by "
+            "UNESCO-recognised traditions, with interiors by designer Deirdre Renniers blending classic teak "
+            "craftsmanship with modern, understated luxury. Featured among TIME's World's Greatest Places, she "
+            "offers seven spacious, air-conditioned en-suite staterooms for up to 14 guests, every meal crafted "
+            "by a Michelin-trained chef, cared for by a crew of 17 — available exclusively for private charter.",
+            "Celestia adalah kapal Phinisi sepanjang 45 meter yang dibangun tangan oleh para pengrajin kapal "
+            "Bulukumba dan mengikuti tradisi yang diakui UNESCO, dengan interior oleh desainer Deirdre Renniers "
+            "yang memadukan kerajinan teak klasik dengan kemewahan modern yang bersahaja. Masuk dalam TIME's "
+            "World's Greatest Places, Celestia menawarkan tujuh kabin luas, ber-AC, dan en-suite untuk hingga 14 "
+            "tamu, setiap hidangan diracik oleh chef terlatih Michelin, dirawat oleh 17 kru — tersedia eksklusif "
+            "untuk private charter."),
+        "facilities_short": L(
+            "An outdoor shower, high-speed Starlink Wi-Fi, a 55\" LED TV with movie projector, and JBL speakers "
+            "in every stateroom, plus an exceptional range of water toys — kayaks, paddleboards, wakeboard, "
+            "waterski, an underwater scooter, snorkelling and diving equipment with complimentary Nitrox — with "
+            "3 tenders, a beach club and BBQ setup at selected locations.",
+            "Shower outdoor, Wi-Fi Starlink berkecepatan tinggi, TV LED 55\" dengan proyektor film, serta speaker "
+            "JBL di setiap kabin, ditambah ragam wahana air yang lengkap — kayak, paddleboard, wakeboard, "
+            "waterski, underwater scooter, peralatan snorkeling dan diving dengan Nitrox gratis — dilengkapi 3 "
+            "tender, beach club, dan BBQ setup di lokasi-lokasi terpilih."),
+        "cabins": [
+            {"photos": ["master-1", "master-2", "master-3", "master-4", "master-5"],
+             "name": L("Master Stateroom (Main Deck)", "Master Stateroom (Dek Utama)"), "count": 1,
+             "features": [L("King Bed + 2 Bunk Beds", "Ranjang King + 2 Ranjang Bunk"), L("Main Deck", "Dek Utama"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["owners-1", "owners-2", "owners-3", "owners-bath-1", "owners-bath-2", "owners-terrace"],
+             "name": L("Owner's Staterooms (Upper Deck)", "Owner's Staterooms (Dek Atas)"), "count": 2,
+             "features": [L("King Bed", "Ranjang King"), L("Private Terrace & Panoramic Windows", "Teras Pribadi & Jendela Panorama"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["deluxe-queen-1", "deluxe-queen-bath"],
+             "name": L("Deluxe Stateroom - Queen (Lower Deck)", "Deluxe Stateroom - Queen (Dek Bawah)"), "count": 2,
+             "features": [L("Queen Bed", "Ranjang Queen"), L("Lower Deck", "Dek Bawah"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["deluxe-twin-1", "deluxe-twin-2", "deluxe-twin-3", "deluxe-twin-4"],
+             "name": L("Deluxe Stateroom - Twin (Lower Deck)", "Deluxe Stateroom - Twin (Dek Bawah)"), "count": 2,
+             "features": [L("Twin Beds", "Ranjang Twin"), L("Lower Deck", "Dek Bawah"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi Yacht", "Kapal Phinisi")),
+            (L("Dimension", "Dimensi"), "45 m x 8.6 m"),
+            (L("Engine", "Mesin"), L("Yanmar Marine Diesel, 405 HP", "Yanmar Marine Diesel, 405 HP")),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "10 Knots"),
+            (L("Crew", "Kru"), "17"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("2027", "2027"), "", "USD 14,000", None),
+            (L("2028", "2028"), "", "USD 15,000", None),
+        ],
+        "price_vat_note": True,
+        "price_note": L(
+            "Private charter of the entire vessel with 7 staterooms, sleeping a maximum of 14 guests.",
+            "Private charter kapal secara penuh dengan 7 kabin, menampung maksimal 14 tamu."),
+        "faq": [
+            (L("What is Celestia?", "Apa itu Celestia?"),
+             L("Celestia is a 45-metre Phinisi yacht, hand-built in Bulukumba and inspired by Indonesia's rich "
+               "maritime heritage. Traditional teak craftsmanship is refined with modern, understated luxury, "
+               "creating a distinctive setting for exploring Indonesia by sea.",
+               "Celestia adalah kapal Phinisi sepanjang 45 meter, dibangun tangan di Bulukumba dan terinspirasi "
+               "oleh warisan maritim Indonesia yang kaya. Kerajinan teak tradisional disempurnakan dengan "
+               "kemewahan modern yang bersahaja, menciptakan suasana khas untuk menjelajahi Indonesia lewat laut.")),
+            (L("How many guests can Celestia accommodate?", "Berapa jumlah tamu yang dapat ditampung Celestia?"),
+             L("Celestia welcomes up to 14 guests across seven spacious, en-suite and air-conditioned staterooms.",
+               "Celestia menampung hingga 14 tamu di tujuh kabin yang luas, en-suite, dan ber-AC.")),
+            (L("What is the stateroom configuration?", "Bagaimana konfigurasi kabinnya?"),
+             L("Celestia features one Master Stateroom, two Owner's Staterooms and four Deluxe Staterooms, with "
+               "seven en-suite bathrooms in total.",
+               "Celestia memiliki satu Master Stateroom, dua Owner's Staterooms, dan empat Deluxe Staterooms, "
+               "dengan tujuh kamar mandi en-suite secara keseluruhan.")),
+            (L("Is Celestia suitable for families, couples and groups of friends?",
+               "Apakah Celestia cocok untuk keluarga, pasangan, dan kelompok teman?"),
+             L("Yes. With a variety of spacious stateroom configurations and generous shared spaces, Celestia is "
+               "designed to accommodate families, couples and groups of friends travelling together.",
+               "Ya. Dengan beragam konfigurasi kabin yang luas dan ruang bersama yang lapang, Celestia dirancang "
+               "untuk menampung keluarga, pasangan, dan kelompok teman yang bepergian bersama.")),
+            (L("Is Celestia available for shared trips?", "Apakah Celestia tersedia untuk perjalanan berbagi (shared trip)?"),
+             L("No. Celestia is exclusively available for private charter, allowing every itinerary and onboard "
+               "experience to be tailored around your group.",
+               "Tidak. Celestia hanya tersedia untuk private charter, sehingga setiap itinerary dan pengalaman "
+               "di kapal dapat disesuaikan sepenuhnya untuk grup Anda.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A professional crew of 17 delivers full-service hospitality throughout your journey.",
+               "Kru profesional berjumlah 17 orang memberikan pelayanan penuh sepanjang perjalanan Anda.")),
+            (L("What makes a Celestia journey unique?", "Apa yang membuat perjalanan bersama Celestia begitu istimewa?"),
+             L("Celestia brings together Indonesia's traditional Phinisi craftsmanship, modern comfort and "
+               "highly personalised hospitality. Hand-built by Bulukumba boatbuilders and guided by "
+               "UNESCO-recognised traditions, she offers a distinctive way to experience Indonesia's extraordinary "
+               "waters. Featured among TIME's World's Greatest Places, Celestia invites you to discover Indonesia "
+               "from a different perspective — at your own pace, surrounded by the sea.",
+               "Celestia memadukan kerajinan Phinisi tradisional Indonesia, kenyamanan modern, dan pelayanan yang "
+               "sangat personal. Dibangun tangan oleh pengrajin kapal Bulukumba dan mengikuti tradisi yang diakui "
+               "UNESCO, Celestia menawarkan cara khas untuk menjelajahi perairan Indonesia yang luar biasa. Masuk "
+               "dalam TIME's World's Greatest Places, Celestia mengajak Anda menjelajahi Indonesia dari perspektif "
+               "yang berbeda — dengan ritme Anda sendiri, dikelilingi lautan.")),
+            (L("What dining experience can I expect aboard Celestia?",
+               "Pengalaman bersantap seperti apa yang bisa saya nikmati di Celestia?"),
+             L("Every meal aboard Celestia is a journey through flavour and artistry, with freshly prepared "
+               "meals and snacks designed by our Michelin-trained chef.",
+               "Setiap hidangan di Celestia adalah perjalanan rasa dan seni, dengan hidangan dan camilan segar "
+               "yang dirancang oleh chef kami yang terlatih Michelin.")),
+            (L("Can dietary requirements be accommodated?", "Apakah kebutuhan diet khusus dapat diakomodasi?"),
+             L("Yes. Our culinary team can accommodate dietary requirements in most circumstances. Please share "
+               "your requirements with us in advance so we can prepare accordingly.",
+               "Ya. Tim kuliner kami dapat mengakomodasi kebutuhan diet khusus pada sebagian besar kasus. Mohon "
+               "sampaikan kebutuhan Anda kepada kami sebelumnya agar dapat kami persiapkan.")),
+            (L("Can special food requests be arranged?", "Bisakah permintaan makanan khusus diatur?"),
+             L("Yes. Special food requests can be arranged with advance notice, subject to availability. We "
+               "recommend sharing specific requests six to eight weeks before departure.",
+               "Bisa. Permintaan makanan khusus dapat diatur dengan pemberitahuan sebelumnya, tergantung "
+               "ketersediaan. Kami menyarankan menyampaikan permintaan khusus enam hingga delapan minggu sebelum "
+               "keberangkatan.")),
+            (L("What beverages are included in the charter?", "Minuman apa saja yang termasuk dalam charter?"),
+             L("Your charter includes free-flowing soft drinks, tea, coffee, house wine and local beer.",
+               "Charter Anda sudah termasuk minuman ringan, teh, kopi, house wine, dan bir lokal tanpa batas.")),
+            (L("Can I request specific wines or spirits?", "Bisakah saya meminta wine atau spirit tertentu?"),
+             L("Yes. Preferred wines, spirits and other beverage requests can be arranged in advance, subject to "
+               "availability. We recommend sharing specific requests six to eight weeks before departure.",
+               "Bisa. Permintaan wine, spirit, atau minuman lain yang diinginkan dapat diatur sebelumnya, "
+               "tergantung ketersediaan. Kami menyarankan menyampaikan permintaan khusus enam hingga delapan "
+               "minggu sebelum keberangkatan.")),
+            (L("Is there a corkage fee?", "Apakah ada biaya corkage?"),
+             L("No corkage fee applies.", "Tidak ada biaya corkage yang berlaku.")),
+            (L("What coffee is served onboard?", "Kopi apa yang disajikan di kapal?"),
+             L("Celestia features an espresso machine and serves Carpenter House Blend, a combination of Bajawa "
+               "Arabica and Solo Robusta.",
+               "Celestia dilengkapi mesin espresso dan menyajikan Carpenter House Blend, perpaduan Bajawa "
+               "Arabica dan Solo Robusta.")),
+            (L("What diving facilities are available onboard?", "Fasilitas diving apa saja yang tersedia di kapal?"),
+             L("Celestia offers onboard scuba diving with professional dive support, ScubaPro equipment, seven "
+               "dive computers and complimentary Nitrox for certified divers.",
+               "Celestia menawarkan scuba diving di kapal dengan dukungan dive profesional, peralatan ScubaPro, "
+               "tujuh dive computer, dan Nitrox gratis untuk penyelam bersertifikat.")),
+            (L("Can I try diving for the first time aboard Celestia?",
+               "Bisakah saya mencoba diving untuk pertama kali di Celestia?"),
+             L("Yes. Introductory dives are available at no additional charge, allowing guests to discover the "
+               "underwater world with guidance from our dive professionals.",
+               "Bisa. Dive pengenalan tersedia tanpa biaya tambahan, sehingga tamu dapat menjelajahi dunia bawah "
+               "laut dengan bimbingan dive profesional kami.")),
+            (L("What diving equipment is available?", "Peralatan diving apa saja yang tersedia?"),
+             L("ScubaPro diving equipment is available onboard, including BCDs from XXS to XL and 3mm long "
+               "wetsuits from XS to XL. Seven dive computers are also available for guest use.",
+               "Peralatan diving ScubaPro tersedia di kapal, termasuk BCD ukuran XXS hingga XL dan wetsuit "
+               "panjang 3mm ukuran XS hingga XL. Tujuh dive computer juga tersedia untuk digunakan tamu.")),
+            (L("Is Nitrox available?", "Apakah Nitrox tersedia?"),
+             L("Yes. Nitrox is complimentary for certified divers.", "Ya. Nitrox tersedia gratis untuk penyelam bersertifikat.")),
+            (L("What are the diving conditions like in Indonesia?", "Bagaimana kondisi diving di Indonesia?"),
+             L("Conditions vary depending on the destination, dive site and season. Our dive professionals "
+               "select sites and timing according to local conditions, tides and each guest's experience, with a "
+               "detailed briefing provided before each dive.",
+               "Kondisi bervariasi tergantung destinasi, titik penyelaman, dan musim. Dive profesional kami "
+               "memilih lokasi dan waktu sesuai kondisi setempat, pasang surut, dan pengalaman masing-masing "
+               "tamu, dengan briefing rinci sebelum setiap penyelaman.")),
+            (L("Can I go snorkelling while other guests are diving?",
+               "Bisakah saya snorkeling sementara tamu lain diving?"),
+             L("Yes, where conditions and the day's itinerary permit. Snorkelling can be arranged with support "
+               "from the dive professionals, while a tender remains nearby for guests' comfort and safety.",
+               "Bisa, selama kondisi dan itinerary hari itu memungkinkan. Snorkeling dapat diatur dengan dukungan "
+               "dive profesional, sementara satu tender tetap siaga di dekatnya demi kenyamanan dan keamanan "
+               "tamu.")),
+            (L("Is snorkelling equipment included?", "Apakah peralatan snorkeling termasuk?"),
+             L("Yes. Snorkelling equipment is included as part of the onboard water activities and equipment.",
+               "Ya. Peralatan snorkeling termasuk sebagai bagian dari aktivitas dan peralatan air di kapal.")),
+            (L("Can diving courses be arranged during the charter?", "Bisakah kursus diving diatur selama charter?"),
+             L("Yes. Diving courses may be arranged with advance planning. Any required online learning, "
+               "examinations or confined-water sessions must be completed before the charter begins.",
+               "Bisa. Kursus diving dapat diatur dengan perencanaan sebelumnya. Pembelajaran daring, ujian, atau "
+               "sesi confined-water yang diperlukan harus diselesaikan sebelum charter dimulai.")),
+            (L("What massage treatments are included?", "Perawatan pijat apa saja yang termasuk?"),
+             L("Guests enjoy three one-hour massage sessions each day, to be distributed among all passengers. "
+               "Signature Balinese and Swedish massages are available.",
+               "Tamu menikmati tiga sesi pijat satu jam setiap hari, dibagi di antara seluruh penumpang. "
+               "Tersedia pijat khas Bali dan Swedia.")),
+            (L("Can additional massage treatments be arranged?", "Bisakah perawatan pijat tambahan diatur?"),
+             L("Yes. Additional massage treatments and styles may be arranged upon request, subject to availability.",
+               "Bisa. Perawatan dan jenis pijat tambahan dapat diatur atas permintaan, tergantung ketersediaan.")),
+            (L("Where can I enjoy a massage?", "Di mana saya bisa menikmati pijat?"),
+             L("Massage treatments can be enjoyed in selected larger staterooms or in a peaceful setting on deck.",
+               "Perawatan pijat dapat dinikmati di beberapa kabin yang lebih luas atau di suasana tenang di dek "
+               "kapal.")),
+            (L("Is there a dedicated spa onboard?", "Apakah ada spa khusus di kapal?"),
+             L("Celestia does not have a dedicated spa room. Instead, treatments can be arranged in selected "
+               "staterooms or on deck, allowing guests to relax surrounded by the sea.",
+               "Celestia tidak memiliki ruang spa khusus. Sebagai gantinya, perawatan dapat diatur di "
+               "kabin-kabin tertentu atau di dek, sehingga tamu dapat bersantai dikelilingi lautan.")),
+            (L("What water activities are included?", "Aktivitas air apa saja yang termasuk?"),
+             L("Guests have complimentary use of Celestia's extensive collection of water toys and equipment, "
+               "including 2 kayaks (one regular and one transparent), 3 stand-up paddleboards, wakeboard, water "
+               "skis, a towable tube, inflatable toys, an underwater scooter, snorkelling and scuba diving "
+               "equipment, and fishing equipment. All activities are subject to weather, sea conditions and "
+               "local regulations.",
+               "Tamu dapat menggunakan secara gratis koleksi lengkap wahana dan peralatan air Celestia, termasuk "
+               "2 kayak (satu reguler dan satu transparan), 3 paddleboard, wakeboard, waterski, towable tube, "
+               "mainan tiup, underwater scooter, peralatan snorkeling dan scuba diving, serta peralatan "
+               "memancing. Seluruh aktivitas tergantung cuaca, kondisi laut, dan regulasi setempat.")),
+            (L("Are activities and excursions included?", "Apakah aktivitas dan ekskursi termasuk?"),
+             L("Yes. Activities and excursions planned as part of your itinerary are included in the charter.",
+               "Ya. Aktivitas dan ekskursi yang direncanakan sebagai bagian dari itinerary Anda sudah termasuk "
+               "dalam charter.")),
+            (L("Is fishing equipment available?", "Apakah peralatan memancing tersedia?"),
+             L("Yes. Fishing equipment is available onboard, including trolling rods, reels and a basic "
+               "assortment of fishing tackle.",
+               "Ya. Peralatan memancing tersedia di kapal, termasuk joran trolling, reel, dan perlengkapan "
+               "pancing dasar.")),
+            (L("Is there equipment for beach activities?", "Apakah ada perlengkapan untuk aktivitas pantai?"),
+             L("Yes. Celestia can arrange beach setups with umbrellas, games and BBQ equipment.",
+               "Ya. Celestia dapat mengatur beach setup lengkap dengan payung, permainan, dan peralatan BBQ.")),
+            (L("Are yoga mats available?", "Apakah matras yoga tersedia?"),
+             L("Yes. Yoga mats are available onboard.", "Ya. Matras yoga tersedia di kapal.")),
+            (L("Are board and card games available?", "Apakah board game dan kartu tersedia?"),
+             L("Yes. A selection of board and card games is available, including chess, Monopoly, Scrabble, "
+               "Poker, Uno and playing cards.",
+               "Ya. Tersedia pilihan board game dan permainan kartu, termasuk catur, Monopoli, Scrabble, Poker, "
+               "Uno, dan kartu remi.")),
+            (L("Are books available onboard?", "Apakah buku tersedia di kapal?"),
+             L("Yes. A selection of books is available in the saloon, including marine and fish identification books.",
+               "Ya. Tersedia pilihan buku di ruang saloon, termasuk buku identifikasi biota laut dan ikan.")),
+            (L("Is Wi-Fi available onboard?", "Apakah Wi-Fi tersedia di kapal?"),
+             L("Yes. Complimentary high-speed Wi-Fi powered by Starlink is available onboard. As Celestia sails "
+               "through remote areas, connection quality may occasionally vary depending on location and "
+               "weather conditions.",
+               "Ya. Wi-Fi berkecepatan tinggi bertenaga Starlink tersedia gratis di kapal. Karena Celestia "
+               "berlayar di area terpencil, kualitas koneksi dapat sesekali bervariasi tergantung lokasi dan "
+               "cuaca.")),
+            (L("Are international power sockets available?", "Apakah stop kontak internasional tersedia?"),
+             L("Yes. International power sockets and USB charging points are available in the staterooms.",
+               "Ya. Stop kontak internasional dan titik pengisian USB tersedia di setiap kabin.")),
+            (L("Is there a TV onboard?", "Apakah ada TV di kapal?"),
+             L("Yes. A 55-inch LED TV is available in the saloon.", "Ya. TV LED 55 inci tersedia di ruang saloon.")),
+            (L("Is a projector available?", "Apakah proyektor tersedia?"),
+             L("Yes. An onboard movie projector and screen are available in the saloon.",
+               "Ya. Proyektor film dan layar tersedia di ruang saloon.")),
+            (L("Can I connect my own device to a speaker?", "Bisakah saya menyambungkan perangkat saya ke speaker?"),
+             L("Yes. Portable JBL speakers are available in each stateroom and can be connected via Bluetooth.",
+               "Bisa. Speaker JBL portabel tersedia di setiap kabin dan dapat disambungkan melalui Bluetooth.")),
+            (L("Is karaoke available?", "Apakah karaoke tersedia?"),
+             L("Yes. Karaoke microphones are available for use with the onboard JBL PartyBox.",
+               "Ya. Mikrofon karaoke tersedia untuk digunakan bersama JBL PartyBox di kapal.")),
+            (L("Are films available onboard?", "Apakah film tersedia di kapal?"),
+             L("Yes. A selection of films is available for guests to enjoy.",
+               "Ya. Tersedia pilihan film untuk dinikmati para tamu.")),
+            (L("Is air conditioning available?", "Apakah AC tersedia?"),
+             L("Yes. All staterooms and the saloon are air-conditioned.", "Ya. Seluruh kabin dan ruang saloon dilengkapi AC.")),
+            (L("Is laundry service available?", "Apakah layanan laundry tersedia?"),
+             L("Yes. Complimentary personal laundry service is available throughout your voyage.",
+               "Ya. Layanan laundry pribadi gratis tersedia sepanjang perjalanan Anda.")),
+            (L("What amenities are provided in the staterooms?", "Perlengkapan apa saja yang disediakan di kabin?"),
+             L("Stateroom amenities include shower gel, shampoo, conditioner, hand soap, body lotion and "
+               "complimentary reef-safe sunscreen.",
+               "Perlengkapan kabin meliputi shower gel, sampo, kondisioner, sabun tangan, body lotion, dan tabir "
+               "surya ramah terumbu karang gratis.")),
+            (L("Are beach hats provided?", "Apakah topi pantai disediakan?"),
+             L("Yes. Each guest receives a Celestia baseball cap during the charter.",
+               "Ya. Setiap tamu menerima topi baseball Celestia selama charter.")),
+            (L("Is there an outdoor shower?", "Apakah ada shower outdoor?"),
+             L("Yes. An outdoor shower is available onboard.", "Ya. Shower outdoor tersedia di kapal.")),
+            (L("Are binoculars available?", "Apakah teropong tersedia?"),
+             L("Yes. Binoculars are available for wildlife and island viewing.",
+               "Ya. Teropong tersedia untuk mengamati satwa liar dan pemandangan pulau.")),
+            (L("How can I settle onboard extras?", "Bagaimana cara menyelesaikan biaya tambahan di kapal?"),
+             L("Any onboard extras may be settled before disembarkation by cash or card. Applicable card "
+               "processing fees may apply.",
+               "Biaya tambahan di kapal dapat diselesaikan sebelum turun kapal melalui tunai atau kartu. Biaya "
+               "proses kartu yang berlaku mungkin dikenakan.")),
+            (L("Can I make special requests for my journey?", "Bisakah saya membuat permintaan khusus untuk perjalanan saya?"),
+             L("Absolutely. From dining preferences and beverages to activities and special arrangements, our "
+               "team will be pleased to help personalise your experience. We recommend sharing special requests "
+               "as early as possible so we have time to prepare every detail.",
+               "Tentu saja. Mulai dari preferensi hidangan dan minuman hingga aktivitas dan pengaturan khusus, "
+               "tim kami dengan senang hati membantu mempersonalisasi pengalaman Anda. Kami menyarankan "
+               "menyampaikan permintaan khusus sedini mungkin agar kami punya waktu mempersiapkan setiap "
+               "detail.")),
+            (L("When should I share special requests?", "Kapan sebaiknya saya menyampaikan permintaan khusus?"),
+             L("We recommend sharing special food, beverage and activity requests six to eight weeks before "
+               "departure. This allows our team sufficient time to make the necessary arrangements and source "
+               "special items where possible.",
+               "Kami menyarankan menyampaikan permintaan khusus makanan, minuman, dan aktivitas enam hingga "
+               "delapan minggu sebelum keberangkatan. Ini memberi tim kami cukup waktu untuk mempersiapkan dan "
+               "mencari item khusus bila memungkinkan.")),
+            (L("Do diving guests require insurance?", "Apakah tamu yang diving memerlukan asuransi?"),
+             L("Yes. Guests participating in diving are required to hold valid diving insurance. Our team will "
+               "be pleased to assist if guidance is needed.",
+               "Ya. Tamu yang mengikuti diving wajib memiliki asuransi diving yang berlaku. Tim kami dengan "
+               "senang hati membantu bila diperlukan panduan.")),
+            (L("Are airport and hotel transfers included?", "Apakah transfer bandara dan hotel termasuk?"),
+             L("Yes. Return transfers to and from your hotel or airport are included in your charter.",
+               "Ya. Transfer pulang-pergi dari dan ke hotel atau bandara Anda sudah termasuk dalam charter.")),
+            (L("Are national park fees included?", "Apakah biaya taman nasional termasuk?"),
+             L("Yes. National park fees are included in your charter.",
+               "Ya. Biaya taman nasional sudah termasuk dalam charter Anda.")),
+            (L("Is an expedition leader included?", "Apakah expedition leader termasuk?"),
+             L("Yes. An expedition leader accompanies your journey as part of the Celestia experience.",
+               "Ya. Seorang expedition leader mendampingi perjalanan Anda sebagai bagian dari pengalaman "
+               "Celestia.")),
+        ],
+        "inclusions": [
+            L("Freshly prepared meals and snacks designed by a Michelin-trained chef",
+              "Hidangan dan camilan segar yang dirancang oleh chef terlatih Michelin"),
+            L("Fully crewed boat", "Kapal dengan kru lengkap"),
+            L("Use of all water toys aboard, including water skis, wakeboard, paddleboards, kayaks, snorkels, "
+              "scuba diving equipment, inflatable toys and an underwater scooter",
+              "Penggunaan seluruh wahana air di kapal, termasuk waterski, wakeboard, paddleboard, kayak, "
+              "snorkel, peralatan scuba diving, mainan tiup, dan underwater scooter"),
+            L("Free-flow / unlimited soft drinks, tea, coffee, house wine and local beer",
+              "Minuman ringan, teh, kopi, house wine, dan bir lokal tanpa batas"),
+            L("Activities and excursions planned on the schedule", "Aktivitas dan ekskursi sesuai jadwal"),
+            L("Dive equipment and a dive master aboard", "Peralatan diving dan dive master di kapal"),
+            L("Nitrox for certified divers", "Nitrox untuk penyelam bersertifikat"),
+            L("Return transfers from and to hotel/airport", "Transfer pulang-pergi dari/ke hotel-bandara"),
+            L("Wi-Fi powered by Starlink", "Wi-Fi bertenaga Starlink"),
+            L("3 sessions of 1-hour massage therapy per day, distributed among all passengers",
+              "3 sesi pijat 1 jam per hari, dibagi di antara seluruh penumpang"),
+            L("National park fees", "Biaya taman nasional"),
+            L("Expedition leader", "Expedition leader"),
+        ],
+        "exclusions": [
+            L("Alcoholic beverages other than free-flow house wine & local beer",
+              "Minuman beralkohol selain house wine dan bir lokal tanpa batas"),
+            L("Travel & dive insurance", "Asuransi perjalanan & diving"),
+            L("Gratuities for the crew (customarily 10-15% of total charter fee)",
+              "Gratuitas untuk kru (umumnya 10-15% dari total biaya charter)"),
+            L("Fuel surcharge when indicated", "Biaya tambahan bahan bakar bila diberlakukan"),
+            L("Accommodations before and after the cruise", "Akomodasi sebelum dan sesudah pelayaran"),
+            L("Dive certification", "Sertifikasi diving"),
+            L("Dive computer", "Dive computer"),
+            L("Additional massage therapy (USD 60 / hour)", "Pijat tambahan (USD 60 / jam)"),
+        ],
+        "gallery": ["vessel-exterior",
+                    "master-1", "master-2", "master-3", "master-4", "master-5",
+                    "owners-1", "owners-2", "owners-3", "owners-bath-1", "owners-bath-2", "owners-terrace",
+                    "deluxe-queen-1", "deluxe-queen-bath",
+                    "deluxe-twin-1", "deluxe-twin-2", "deluxe-twin-3", "deluxe-twin-4",
+                    "dive-briefing"],
     },
 }

@@ -196,6 +196,15 @@
     });
   });
 
+  /* Boat FAQ: reveal the rest of the questions on click instead of showing them all at once */
+  document.querySelectorAll(".faq-more-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var list = btn.previousElementSibling;
+      list.querySelectorAll(".boat-faq-item.more").forEach(function (el) { el.classList.remove("more"); });
+      btn.remove();
+    });
+  });
+
   /* Enquiry form */
   var form = document.getElementById("enquiry-form");
   if (form) {

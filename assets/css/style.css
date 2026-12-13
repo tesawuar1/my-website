@@ -313,7 +313,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .gallery-grid .gallery-item{aspect-ratio:4/3;border-radius:10px;background-size:cover;background-position:center}
 .gallery-grid .gallery-item.more{display:none}
-.gallery-more-btn{margin-top:20px;width:auto;padding-left:28px;padding-right:28px}
+.gallery-more-btn, .faq-more-btn{margin-top:20px;width:auto;padding-left:28px;padding-right:28px}
 
 /* ---------------- Boat charter page (dark, tabbed fact-sheet design) ---------------- */
 .boat-dark{background:var(--forest);color:rgba(244,240,227,.85)}
@@ -400,6 +400,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .cancel-block p{margin-top:18px;font-size:15.5px}
 
 .boat-faq{max-width:760px}
+.boat-faq-item.more{display:none}
 .boat-faq-item{border-top:1px solid var(--line-d);padding:22px 0}
 .boat-faq-item:last-child{border-bottom:1px solid var(--line-d)}
 .boat-faq-item summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:19px;color:var(--ivory);

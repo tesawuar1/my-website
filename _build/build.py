@@ -627,9 +627,11 @@ def boat_detail_sections(pg, slug, name, cat_name):
 
     specs_html = "".join(f'<div><dt>{esc(t(k))}</dt><dd>{esc(t(v))}</dd></div>' for k, v in det["specs"])
     lowest = min(det["seasons"], key=lambda r: r[2])
+    vat_suffix = f' ({esc(t(UI["plus_vat"]))})' if det.get("price_vat_note") else ""
     side_price_rows = "".join(
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
-        f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
+        f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))}'
+        f'{" · " + esc(t(UI["min_nights"]).format(n=nights)) if nights else ""}{vat_suffix}</span></dd></div>'
         for pname, when, price, nights in det["seasons"])
     side_price_rows += "".join(
         f'<div><dt>{esc(t(label))}</dt><dd>{esc(t(value))}</dd></div>'
@@ -641,11 +643,12 @@ def boat_detail_sections(pg, slug, name, cat_name):
             for name, price in det["shared_cabins"])
         shared_html = (f'<p class="label light boat-side-spec">{esc(t(UI["shared_cabin_title"]))}</p>'
                         f'<dl class="boat-side-prices">{shared_rows}</dl>')
+    price_note_html = f'<p class="boat-side-note">{esc(t(det["price_note"]))}</p>' if det.get("price_note") else ""
     side = (
         f'<aside class="boat-side"><p class="label light">{esc(t(UI["charter_price_title"]))}</p>'
         f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
-        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(UI["per_night"]))}</span></p>'
-        f'<dl class="boat-side-prices">{side_price_rows}</dl>{shared_html}'
+        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(UI["per_night"]))}{vat_suffix}</span></p>'
+        f'<dl class="boat-side-prices">{side_price_rows}</dl>{shared_html}{price_note_html}'
         f'<a class="btn btn-ivory" href="{enquiry}">{esc(t(UI["plan_now"]))}</a>'
         f'<a class="btn btn-line light" href="{wa}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a>'
         f'<p class="label light boat-side-spec">{esc(t(UI["technical_spec_title"]))}</p>'
@@ -680,11 +683,14 @@ def boat_detail_sections(pg, slug, name, cat_name):
                             f'<h2>{esc(t(UI["details_title"]))}</h2>{contract_html}'
                             f'</div></section>')
 
+    FAQ_PREVIEW = 8
     faq_html = "".join(
-        f'<details class="boat-faq-item"><summary>{esc(t(q))}</summary><p>{esc(t(ans))}</p></details>'
-        for q, ans in det["faq"])
+        f'<details class="boat-faq-item{"" if i < FAQ_PREVIEW else " more"}"><summary>{esc(t(q))}</summary><p>{esc(t(ans))}</p></details>'
+        for i, (q, ans) in enumerate(det["faq"]))
+    faq_more_btn = (f'<button class="btn btn-line faq-more-btn" type="button">{esc(t(UI["view_more_faq"]))}</button>'
+                    if len(det["faq"]) > FAQ_PREVIEW else "")
     faq_section = (f'<section id="faq" class="boat-full"><div class="wrap"><h2>{esc(t(UI["faq_heading"]))}</h2>'
-                    f'<div class="boat-faq">{faq_html}</div></div></section>')
+                    f'<div class="boat-faq">{faq_html}</div>{faq_more_btn}</div></section>')
 
     return (f'<div class="boat-dark">{infobar}{tabnav}{grid}{details_section}{faq_section}</div>')
 
