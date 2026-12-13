@@ -1206,4 +1206,154 @@ BOAT_DETAILS = {
         "gallery": ["vessel-paddleboard", "aerial-deck-yoga", "bow-lounge-wine", "bow-lounge", "bow-sunset",
                     "family", "dining-spread", "galley"],
     },
+    "mutiara-laut": {
+        "crew": "16-18",
+        "destination": L("Komodo, Raja Ampat & Spice Islands", "Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Mutiara Laut — \"Pearl of the Sea\" — is a 46-metre classic schooner yacht built in 2009, blending "
+            "the elegance of an 18th-century North Atlantic schooner with the heritage of Sulawesi's legendary "
+            "phinisi craftsmanship. Fully refitted in 2023, she carries up to 15 guests across seven thoughtfully "
+            "designed cabins, cared for by a crew of 16 to 18, and is available for exclusive private charter or "
+            "a shared cabin voyage — a graceful way to explore the Indonesian archipelago under full sail.",
+            "Mutiara Laut — \"Mutiara dari Laut\" — adalah kapal schooner klasik sepanjang 46 meter yang dibangun "
+            "pada tahun 2009, memadukan keanggunan schooner North Atlantic abad ke-18 dengan warisan pengerjaan "
+            "phinisi legendaris dari Sulawesi. Telah direfit penuh pada tahun 2023, kapal ini menampung hingga 15 "
+            "tamu di tujuh kabin yang dirancang dengan cermat, dirawat oleh kru berjumlah 16 hingga 18 orang, dan "
+            "tersedia untuk private charter eksklusif maupun shared cabin voyage — cara yang anggun untuk "
+            "menjelajahi kepulauan Indonesia dengan layar penuh."),
+        "facilities_short": L(
+            "Spacious indoor and outdoor lounges, dining areas on deck and in the saloon, and wide teak decks for "
+            "sunbathing or stargazing. Onboard extras include a dive compressor and Nitrox blender, a 6-metre RIB "
+            "tender, Wi-Fi and Starlink, an espresso machine, ice maker and movie projector, yoga mats, and "
+            "professional massage service — alongside a full range of water toys: diving, snorkelling, "
+            "kayaking, paddleboarding, waterskiing and wakeboarding.",
+            "Lounge indoor dan outdoor yang luas, area makan di dek dan di saloon, serta dek teak yang lega untuk "
+            "berjemur atau menikmati bintang malam. Fasilitas tambahan meliputi dive compressor dan Nitrox "
+            "blender, tender RIB 6 meter, Wi-Fi dan Starlink, mesin espresso, ice maker dan movie projector, "
+            "yoga mat, serta layanan pijat profesional — ditambah peralatan olahraga air lengkap: diving, "
+            "snorkeling, kayak, paddleboard, waterski, dan wakeboard."),
+        "cabins": [
+            {"photos": ["cabin-master-suite", "cabin-master-bed", "cabin-master-closeup", "cabin-bathroom"],
+             "name": L("Master Cabin", "Kabin Master"), "count": 1,
+             "features": [L("King Size Bed", "Ranjang King"),
+                          L("Main Deck", "Dek Utama"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Private Terrace", "Teras Pribadi"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-double-bed", "cabin-double-twin", "cabin-double-twin2"],
+             "name": L("Double Cabins", "Kabin Double"), "count": 4,
+             "features": [L("King Size Bed, Convertible to Twin Beds", "Ranjang King, Dapat Diubah Menjadi Twin"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-front-queen", "cabin-front-elegant", "cabin-front-desk"],
+             "name": L("Front Cabins", "Kabin Depan"), "count": 2,
+             "features": [L("Queen Size Bed", "Ranjang Queen"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Classic Schooner Sailing Yacht", "Kapal Layar Schooner Klasik")),
+            (L("Dimension", "Dimensi"), "46 m x 9.4 m"),
+            (L("Draft", "Draft"), "3.1 m"),
+            (L("Engine", "Mesin"), "Yanmar 6AY-ET"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "9 Knots"),
+            (L("Crew", "Kru"), "16-18"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter or Shared Voyage", "Private Charter atau Shared Voyage")),
+        ],
+        "seasons": [
+            (L("Private Charter", "Private Charter"), L("Whole Yacht", "Seluruh Kapal"), "USD 14,500", None),
+        ],
+        "shared_cabins": [
+            (L("Master Cabin (per person)", "Kabin Master (per orang)"), "USD 1,750"),
+            (L("Double Cabin (per person)", "Kabin Double (per orang)"), "USD 1,150"),
+            (L("Front Cabin (per person)", "Kabin Depan (per orang)"), "USD 950"),
+        ],
+        "vat_percent": 11,
+        "faq": [
+            (L("What type of yacht is Mutiara Laut?", "Apa jenis kapal Mutiara Laut?"),
+             L("Mutiara Laut is a 46-metre classic wooden schooner yacht inspired by an 18th-century North "
+               "Atlantic schooner, built in 2009 and thoughtfully refitted in 2023 with modern comfort and "
+               "Indonesian craftsmanship.",
+               "Mutiara Laut adalah kapal schooner kayu klasik sepanjang 46 meter yang terinspirasi dari "
+               "schooner North Atlantic abad ke-18, dibangun pada tahun 2009 dan direfit dengan cermat pada "
+               "2023 dengan kenyamanan modern dan pengerjaan khas Indonesia.")),
+            (L("How many guests can Mutiara Laut accommodate?", "Berapa jumlah tamu yang dapat ditampung Mutiara Laut?"),
+             L("Mutiara Laut welcomes up to 15 guests across 7 cabins — 1 Master Cabin, 4 Double Cabins and 2 "
+               "Front Cabins.",
+               "Mutiara Laut menampung hingga 15 tamu di 7 kabin — 1 Kabin Master, 4 Kabin Double, dan 2 Kabin "
+               "Depan.")),
+            (L("What is the cabin configuration?", "Bagaimana konfigurasi kabinnya?"),
+             L("The Master Cabin has a king bed, private terrace and en-suite bathroom on the main deck. The "
+               "Double Cabins have king beds convertible to twin beds, and the Front Cabins have queen beds — "
+               "both on the lower deck with en-suite bathrooms and air conditioning.",
+               "Kabin Master memiliki ranjang king, teras pribadi, dan kamar mandi en-suite di dek utama. Kabin "
+               "Double memiliki ranjang king yang dapat diubah menjadi twin, dan Kabin Depan memiliki ranjang "
+               "queen — keduanya di dek bawah dengan kamar mandi en-suite dan AC.")),
+            (L("Is Mutiara Laut available for private charter or shared voyages?", "Apakah Mutiara Laut tersedia untuk private charter atau shared voyage?"),
+             L("Both. Mutiara Laut can be chartered exclusively as a whole yacht, or booked by the cabin on a "
+               "shared voyage.",
+               "Keduanya. Mutiara Laut dapat dicarter secara eksklusif sebagai satu kapal penuh, atau dipesan "
+               "per kabin pada shared voyage.")),
+            (L("How fast and stable is the yacht under sail?", "Seberapa cepat dan stabil kapal ini saat berlayar?"),
+             L("With her seven-sail configuration, Mutiara Laut cruises gracefully at 8 to 10 knots under "
+               "favorable wind, offering a calm and steady ride even on longer crossings.",
+               "Dengan konfigurasi tujuh layarnya, Mutiara Laut melaju dengan anggun pada kecepatan 8 hingga 10 "
+               "knot saat angin mendukung, memberikan perjalanan yang tenang dan stabil bahkan pada pelayaran "
+               "jarak jauh.")),
+            (L("What activities and water toys are available on board?", "Aktivitas dan water toys apa saja yang tersedia di kapal?"),
+             L("Activities include snorkelling, diving, kayaking, paddleboarding, waterskiing, wakeboarding, "
+               "beach setups, cultural visits, trekking and birdwatching.",
+               "Aktivitas meliputi snorkeling, diving, kayak, paddleboard, waterski, wakeboard, beach setup, "
+               "kunjungan budaya, trekking, dan birdwatching.")),
+            (L("Are food, drinks and crew services included in the charter price?", "Apakah makanan, minuman, dan layanan kru termasuk dalam harga charter?"),
+             L("Yes — all meals, non-alcoholic beverages, daily activities and crew services are included. "
+               "Alcoholic beverages and crew gratuities are not included.",
+               "Ya — semua hidangan, minuman non-alkohol, aktivitas harian, dan layanan kru sudah termasuk. "
+               "Minuman beralkohol dan gratuitas kru tidak termasuk.")),
+            (L("Is Wi-Fi available on board?", "Apakah Wi-Fi tersedia di kapal?"),
+             L("Yes, Wi-Fi and Starlink are available onboard, though connection strength may vary depending on "
+               "location.",
+               "Ya, Wi-Fi dan Starlink tersedia di kapal, meskipun kekuatan sinyal dapat bervariasi tergantung "
+               "lokasi.")),
+            (L("Are massages available on board?", "Apakah layanan pijat tersedia di kapal?"),
+             L("Yes, guests can enjoy professional onboard massage services, including private beach massages "
+               "on selected itineraries.",
+               "Ya, tamu dapat menikmati layanan pijat profesional di kapal, termasuk pijat pantai pribadi pada "
+               "itinerary tertentu.")),
+            (L("Which destinations does Mutiara Laut visit?", "Destinasi apa saja yang disinggahi Mutiara Laut?"),
+             L("Mutiara Laut sails to Raja Ampat (November–April), Komodo National Park (April–September) and "
+               "the Spice Islands (April–May and October–November), alongside tailor-made signature expeditions.",
+               "Mutiara Laut berlayar ke Raja Ampat (November–April), Taman Nasional Komodo (April–September), "
+               "dan Kepulauan Rempah (April–Mei dan Oktober–November), serta ekspedisi signature yang "
+               "disesuaikan.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A professional crew of 16 to 18 is onboard, including an experienced Cruise Director.",
+               "Kru profesional berjumlah 16 hingga 18 orang berada di kapal, termasuk Cruise Director yang "
+               "berpengalaman.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "inclusions": [
+            L("Accommodation in your selected cabin(s)", "Akomodasi di kabin pilihan Anda"),
+            L("All meals and non-alcoholic beverages", "Semua hidangan dan minuman non-alkohol"),
+            L("Professional crew of 16-18, including an English-speaking Cruise Director",
+              "Kru profesional berjumlah 16-18 orang, termasuk Cruise Director berbahasa Inggris"),
+            L("Daily activities and use of onboard water sports equipment, including diving, snorkelling, "
+              "kayaking, paddleboarding, waterskiing and wakeboarding",
+              "Aktivitas harian dan penggunaan peralatan olahraga air di kapal, termasuk diving, snorkeling, "
+              "kayak, paddleboard, waterski, dan wakeboard"),
+        ],
+        "exclusions": [
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Crew gratuities", "Gratuitas kru"),
+            L("Anything not listed in the Inclusions mentioned above",
+              "Hal lain yang tidak tercantum dalam Termasuk di atas"),
+        ],
+        "gallery": ["vessel-hero", "aerial-vessel", "golden-hour", "anchored-komodo", "lounge-interior",
+                    "dining-lantern", "deck-sails", "activities-paddleboard", "massage-beach"],
+    },
 }
