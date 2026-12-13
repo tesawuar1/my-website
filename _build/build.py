@@ -189,8 +189,8 @@ def nav(pg):
     <button class="drawer-close" aria-label="{esc(t(UI["close"]))}">&times;</button></div>
   <div class="drawer-body">
     <details><summary>{esc(t(UI["nav_services"]))}<i class="chev" aria-hidden="true"></i></summary><div class="grp">{m_svc}</div></details>
-    <details><summary>{esc(t(UI["nav_packages"]))}<i class="chev" aria-hidden="true"></i></summary><div class="grp grp-cards">{pkg_links}</div></details>
-    <details><summary>{esc(t(UI["nav_destinations"]))}<i class="chev" aria-hidden="true"></i></summary><div class="grp grp-cards">{dest_links}</div></details>
+    <details><summary>{esc(t(UI["nav_packages"]))}<i class="chev" aria-hidden="true"></i></summary><div class="grp">{pkg_links}</div></details>
+    <details><summary>{esc(t(UI["nav_destinations"]))}<i class="chev" aria-hidden="true"></i></summary><div class="grp">{dest_links}</div></details>
     <a class="btn btn-ivory" href="{pg.link("enquiry.html")}">{esc(t(UI["nav_enquiry"]))}</a>
     {lang_switch(pg)}
   </div>
