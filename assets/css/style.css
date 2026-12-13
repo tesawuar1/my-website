@@ -596,6 +596,31 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .ed p{font-size:15px}
   .svc-card h3{font-size:21px}
   .fleet-info h3{font-size:19px}
+
+  /* Same tightening pass, for every other page's own heading/body classes */
+  .pkg h2,.prose h2{font-size:clamp(24px,7vw,30px)}
+  .legal h2{font-size:26px}
+  .enq-side h2{font-size:26px}
+  .options h3{font-size:24px}
+  .region-txt h3{font-size:22px}
+  .legal-doc .prose h3{font-size:22px}
+  .legal-doc .prose h4{font-size:16px}
+  .dd-cols .dd-links a.sub{font-size:19px}
+  .offer-text .lead,.svc-intro p,.about-body .txt p:first-child{font-size:clamp(20px,6vw,24px)}
+  .prose p,.legal p,.about-body .txt p,.offer-text p:not(.lead),.steps li,.ticks li{font-size:15.5px}
+  .days b{font-size:22px}
+  .days p{font-size:16px}
+  .facts dd.price{font-size:26px}
+  .facts-text{font-size:21px}
+  .boat-infobar-row p{font-size:17px}
+  .boat-tabs a{padding:16px 14px;font-size:13.5px}
+  .boat-side-prices dd{font-size:18px}
+  .drawer summary{font-size:24px}
+  .table-wrap thead th{font-size:18px}
+  .boat-grid h2,.boat-full h2{font-size:26px}
+  .footer{font-size:15px;padding:72px 0 28px}
+  .f-crest .brand-word{font-size:22px}
+  .f-bottom{margin-top:48px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
