@@ -1371,4 +1371,168 @@ BOAT_DETAILS = {
         "gallery": ["vessel-hero", "aerial-vessel", "golden-hour", "anchored-komodo", "lounge-interior",
                     "dining-lantern", "deck-sails", "activities-paddleboard", "massage-beach"],
     },
+    "aliikai-voyage": {
+        "crew": "12",
+        "destination": L("Komodo, Raja Ampat, Alor & Spice Islands", "Komodo, Raja Ampat, Alor & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Aliikai is a 40-metre phinisi meticulously crafted and refitted in 2020 by more than a dozen master "
+            "carpenters in the village of Bulukumba, South Sulawesi. Fusing centuries of authentic Indonesian "
+            "boat-building heritage with a modern luxury lifestyle, she carries up to 15 guests across seven "
+            "spacious cabins spread over three decks, cared for by a dedicated crew of 12 and an expedition "
+            "leader. Aliikai offers a limited number of voyages each year for small groups, couples and "
+            "honeymooners seeking a tailor-made expedition through Indonesia's wildest archipelago.",
+            "Aliikai adalah kapal phinisi sepanjang 40 meter yang dibangun dan direfit dengan cermat pada tahun "
+            "2020 oleh lebih dari selusin tukang kayu ahli di desa Bulukumba, Sulawesi Selatan. Memadukan warisan "
+            "pembuatan kapal Indonesia yang autentik dengan gaya hidup mewah modern, kapal ini menampung hingga "
+            "15 tamu di tujuh kabin luas yang tersebar di tiga dek, dirawat oleh kru berdedikasi berjumlah 12 "
+            "orang dan seorang expedition leader. Aliikai menawarkan jumlah voyage terbatas setiap tahunnya "
+            "untuk grup kecil, pasangan, dan pasangan bulan madu yang mencari ekspedisi tailor-made melintasi "
+            "kepulauan Indonesia yang paling liar."),
+        "facilities_short": L(
+            "An air-conditioned indoor lounge and dining room invites al fresco dinners under the stars, while "
+            "the spacious sky deck is made for morning yoga, sunbathing and movie nights with complimentary "
+            "popcorn. Aliikai is fully equipped for the most adventurous divers, with a dedicated dive center, "
+            "plus kayaks, stand-up paddleboards, and gear for snorkelling, trekking and birdwatching along the "
+            "way.",
+            "Lounge indoor ber-AC dan ruang makan mengundang makan malam al fresco di bawah bintang, sementara "
+            "sky deck yang luas cocok untuk yoga pagi, berjemur, dan malam nonton film dengan popcorn gratis. "
+            "Aliikai sepenuhnya dilengkapi untuk penyelam paling petualang, dengan dive center khusus, serta "
+            "kayak, stand-up paddleboard, dan peralatan untuk snorkeling, trekking, dan birdwatching."),
+        "cabins": [
+            {"photos": ["cabin-fam-1", "cabin-fam-2", "cabin-fam-3"],
+             "name": L("Fam Cabin", "Kabin Fam"), "count": 1,
+             "features": [L("Owner's Suite", "Suite Owner"),
+                          L("King Bed, Convertible to Twin Beds", "Ranjang King, Dapat Diubah Menjadi Twin"),
+                          L("Private Balcony", "Balkon Pribadi"),
+                          L("Main Deck", "Dek Utama"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-kei-1", "cabin-kei-2", "cabin-kei-3"],
+             "name": L("Kei Cabin", "Kabin Kei"), "count": 1,
+             "features": [L("Owner's Suite", "Suite Owner"),
+                          L("King Bed, Convertible to Twin Beds", "Ranjang King, Dapat Diubah Menjadi Twin"),
+                          L("Private Balcony", "Balkon Pribadi"),
+                          L("Upper Deck", "Dek Atas"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-koon-1", "cabin-koon-2", "cabin-koon-3"],
+             "name": L("Koon Cabin", "Kabin Koon"), "count": 1,
+             "features": [L("Deluxe Ocean View with Windows", "Deluxe Ocean View dengan Jendela"),
+                          L("Queen Bed, Convertible to Twin Beds", "Ranjang Queen, Dapat Diubah Menjadi Twin"),
+                          L("Upper Deck", "Dek Atas"),
+                          L("Extra Privacy", "Privasi Ekstra"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-savu-1", "cabin-savu-2", "cabin-savu-3"],
+             "name": L("Savu Cabin", "Kabin Savu"), "count": 1,
+             "features": [L("Deluxe Ocean View with Windows", "Deluxe Ocean View dengan Jendela"),
+                          L("Queen Bed, Convertible to Twin Beds", "Ranjang Queen, Dapat Diubah Menjadi Twin"),
+                          L("Upper Deck", "Dek Atas"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-porthole-1", "cabin-porthole-2", "cabin-porthole-3"],
+             "name": L("Dayak Cabin", "Kabin Dayak"), "count": 1,
+             "features": [L("Ocean View with Portholes", "Ocean View dengan Portholes"),
+                          L("Queen Bed", "Ranjang Queen"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-porthole-1", "cabin-porthole-2", "cabin-porthole-3"],
+             "name": L("Abui Cabin", "Kabin Abui"), "count": 1,
+             "features": [L("Ocean View with Portholes", "Ocean View dengan Portholes"),
+                          L("Queen Bed", "Ranjang Queen"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-porthole-1", "cabin-porthole-2", "cabin-porthole-3"],
+             "name": L("Asmat Cabin", "Kabin Asmat"), "count": 1,
+             "features": [L("Unique Bow Cabin, Ocean View with Portholes", "Kabin Haluan Unik, Ocean View dengan Portholes"),
+                          L("Queen Bed with Additional Sofa Bed", "Ranjang Queen dengan Sofa Bed Tambahan"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi Schooner Yacht", "Kapal Phinisi Schooner")),
+            (L("Dimension", "Dimensi"), "40 m"),
+            (L("Refit Year", "Tahun Refit"), "2020"),
+            (L("Crew", "Kru"), "12"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter or Shared Voyage", "Private Charter atau Shared Voyage")),
+        ],
+        "seasons": [
+            (L("Private Voyage", "Private Voyage"), "", "USD 10,500", None),
+            (L("2027", "2027"), "", "USD 10,900", None),
+        ],
+        "charter_notes": [
+            (L("Komodo", "Komodo"), L("Min. 3 Nights", "Min. 3 Malam")),
+            (L("Other Destinations", "Destinasi Lainnya"), L("Min. 7 Nights", "Min. 7 Malam")),
+        ],
+        "shared_cabins": [
+            (L("Owner Cabin (per person)", "Kabin Owner (per orang)"), "USD 1,090"),
+            (L("Oceanview with Windows (per person)", "Oceanview dengan Jendela (per orang)"), "USD 950"),
+            (L("Oceanview with Porthole (per person)", "Oceanview dengan Porthole (per orang)"), "USD 790"),
+        ],
+        "vat_percent": 11,
+        "price_note": L(
+            "Shared voyage rates are based on double occupancy; single supplement is 50% of the nightly rate.",
+            "Harga shared voyage berdasarkan okupansi ganda; tambahan untuk kamar single sebesar 50% dari harga "
+            "per malam."),
+        "faq": [
+            (L("What type of yacht is Aliikai?", "Apa jenis kapal Aliikai?"),
+             L("Aliikai is a 40-metre phinisi, meticulously crafted and refitted in 2020 by master carpenters in "
+               "Bulukumba, South Sulawesi, fusing authentic Indonesian boat-building heritage with modern "
+               "luxury.",
+               "Aliikai adalah kapal phinisi sepanjang 40 meter, dibangun dan direfit dengan cermat pada 2020 "
+               "oleh tukang kayu ahli di Bulukumba, Sulawesi Selatan, memadukan warisan pembuatan kapal "
+               "Indonesia yang autentik dengan kemewahan modern.")),
+            (L("How many guests can Aliikai accommodate?", "Berapa jumlah tamu yang dapat ditampung Aliikai?"),
+             L("Aliikai welcomes up to 15 guests across 7 cabins spread over three decks: Fam and Kei (Owner's "
+               "Suites), Koon and Savu (Deluxe Ocean View), and Dayak, Abui and Asmat (Ocean View with "
+               "Portholes).",
+               "Aliikai menampung hingga 15 tamu di 7 kabin yang tersebar di tiga dek: Fam dan Kei (Suite "
+               "Owner), Koon dan Savu (Deluxe Ocean View), serta Dayak, Abui, dan Asmat (Ocean View dengan "
+               "Portholes).")),
+            (L("Is Aliikai available for private charter or shared voyages?", "Apakah Aliikai tersedia untuk private charter atau shared voyage?"),
+             L("Both. Aliikai can be chartered exclusively as a whole yacht, or booked by the cabin on a shared "
+               "voyage.",
+               "Keduanya. Aliikai dapat dicarter secara eksklusif sebagai satu kapal penuh, atau dipesan per "
+               "kabin pada shared voyage.")),
+            (L("Is there a minimum number of nights for a charter?", "Apakah ada jumlah malam minimum untuk charter?"),
+             L("Yes — a minimum of 3 nights for Komodo voyages, and 7 nights for other destinations such as "
+               "Raja Ampat, Alor and the Spice Islands.",
+               "Ya — minimum 3 malam untuk voyage Komodo, dan 7 malam untuk destinasi lain seperti Raja Ampat, "
+               "Alor, dan Kepulauan Rempah.")),
+            (L("What destinations does Aliikai sail to?", "Destinasi apa saja yang disinggahi Aliikai?"),
+             L("Aliikai cruises Raja Ampat, Komodo Island, Alor and the Banda Sea, immersing guests in some of "
+               "Indonesia's most spectacular islands and marine life.",
+               "Aliikai berlayar ke Raja Ampat, Pulau Komodo, Alor, dan Laut Banda, membawa tamu menjelajahi "
+               "beberapa pulau dan kehidupan laut paling spektakuler di Indonesia.")),
+            (L("What activities are available on board?", "Aktivitas apa saja yang tersedia di kapal?"),
+             L("Guests can enjoy kayaking, stand-up paddleboarding, diving, snorkelling, trekking and "
+               "birdwatching, plus onboard massage and movie nights on the sky deck.",
+               "Tamu dapat menikmati kayak, stand-up paddleboard, diving, snorkeling, trekking, dan "
+               "birdwatching, serta pijat di kapal dan malam nonton film di sky deck.")),
+            (L("Is Aliikai equipped for diving?", "Apakah Aliikai dilengkapi untuk diving?"),
+             L("Yes, Aliikai has a dedicated dive center fully equipped for the most adventurous divers.",
+               "Ya, Aliikai memiliki dive center khusus yang sepenuhnya dilengkapi untuk penyelam paling "
+               "petualang.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A dedicated team of 12 experienced Indonesian crew members and an expedition leader are "
+               "onboard, showcasing flavorful dishes inspired by locally sourced Indonesian ingredients.",
+               "Tim berdedikasi berjumlah 12 kru Indonesia yang berpengalaman dan seorang expedition leader "
+               "berada di kapal, menyajikan hidangan lezat yang terinspirasi dari bahan-bahan lokal Indonesia.")),
+            (L("Are the cabins' beds convertible?", "Apakah ranjang di kabin dapat diubah?"),
+             L("Yes, the king and queen size beds in the Fam, Kei, Koon and Savu cabins can be converted into "
+               "twin beds on demand.",
+               "Ya, ranjang king dan queen di kabin Fam, Kei, Koon, dan Savu dapat diubah menjadi twin bed "
+               "sesuai permintaan.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": ["vessel-hero", "paddleboard-vessel", "aerial-sail", "beach-dinner-lanterns",
+                    "crew-service-sunset", "sunset-dining", "sky-lounge-night", "breakfast-spread",
+                    "dive-center", "padar-island"],
+    },
 }
