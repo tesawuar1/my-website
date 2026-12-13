@@ -115,7 +115,7 @@ UI = {
     "gallery_title": L("Gallery", "Galeri"),
     "view_more_photos": L("View More Photos", "Lihat Foto Lainnya"),
     "view_more_faq": L("View More Questions", "Lihat Pertanyaan Lainnya"),
-    "plus_vat": L("plus VAT", "plus PPN"),
+    "plus_vat": L("plus {pct}% VAT", "plus PPN {pct}%"),
     "about_title": L("About", "Tentang"),
     "facilities_title_short": L("Facilities", "Fasilitas"),
     "boat_class_label": L("Boat Class", "Kelas Kapal"),
