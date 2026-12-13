@@ -1662,4 +1662,126 @@ BOAT_DETAILS = {
                     "raja-ampat-islands", "komodo-dragon", "komodo-pink-beach", "diving",
                     "paddleboarding", "night-beach-dinner"],
     },
+    "seahorse": {
+        "crew": "16",
+        "destination": L("Komodo National Park & Raja Ampat", "Taman Nasional Komodo & Raja Ampat"),
+        "depart": L("Departs Labuan Bajo or Sorong", "Berangkat dari Labuan Bajo atau Sorong"),
+        "about": L(
+            "Built in 2005 and entirely refurbished in 2018, Seahorse is a spacious wooden phinisi built by "
+            "divers, for divers. She accommodates 16 guests across 5 twin and 3 double-bed cabins, attended by "
+            "a crew of 12 plus 4 dive masters. Seahorse runs dedicated scuba diving liveaboard cruises through "
+            "Komodo National Park and Raja Ampat, pairing traditional Indonesian craftsmanship with the comfort "
+            "and safety systems expected of one of Indonesia's best-regarded dive boats.",
+            "Dibangun pada 2005 dan direnovasi total pada 2018, Seahorse adalah kapal phinisi kayu yang luas, "
+            "dibangun oleh penyelam untuk penyelam. Kapal ini menampung 16 tamu di 5 kabin twin dan 3 kabin "
+            "double, dirawat oleh kru berjumlah 12 orang ditambah 4 dive master. Seahorse menjalankan cruise "
+            "liveaboard scuba diving khusus melintasi Taman Nasional Komodo dan Raja Ampat, memadukan kerajinan "
+            "tradisional Indonesia dengan sistem kenyamanan dan keamanan yang diharapkan dari salah satu kapal "
+            "diving terbaik di Indonesia."),
+        "facilities_short": L(
+            "Onboard, guests find an air-conditioned restaurant, a sun deck, an outdoor front sitting and "
+            "lounge area, and a spacious camera room for underwater photography gear. Two 22-foot custom-built "
+            "aluminum tender boats make getting in and out of the water easy, Nitrox is available, and towels "
+            "and toiletries are provided in every cabin.",
+            "Di kapal, tamu akan menemukan restoran ber-AC, sun deck, area duduk dan lounge outdoor di depan, "
+            "serta camera room yang luas untuk peralatan foto bawah air. Dua tender boat aluminium custom-built "
+            "sepanjang 22 kaki memudahkan naik-turun dari laut, Nitrox tersedia, dan handuk serta perlengkapan "
+            "mandi disediakan di setiap kabin."),
+        "cabins": [
+            {"photos": ["cabin-double-1", "cabin-double-2", "cabin-double-3"],
+             "name": L("Double Bed Cabin", "Kabin Double Bed"), "count": 3,
+             "features": [L("Sea View", "Pemandangan Laut"),
+                          L("Double Bed", "Ranjang Double"),
+                          L("Individually Controlled Air Conditioning", "AC yang Dapat Diatur Sendiri"),
+                          L("En-Suite Bathroom with Hot Water", "Kamar Mandi En-Suite dengan Air Panas"),
+                          L("Towels & Toiletries Provided", "Handuk & Perlengkapan Mandi Disediakan")]},
+            {"photos": ["cabin-twin-1", "cabin-twin-2", "cabin-twin-3"],
+             "name": L("Twin Bed Cabin", "Kabin Twin Bed"), "count": 5,
+             "features": [L("Lower Deck", "Dek Bawah"),
+                          L("Twin Beds", "Ranjang Twin"),
+                          L("Individually Controlled Air Conditioning", "AC yang Dapat Diatur Sendiri"),
+                          L("En-Suite Bathroom with Hot Water", "Kamar Mandi En-Suite dengan Air Panas"),
+                          L("Towels & Toiletries Provided", "Handuk & Perlengkapan Mandi Disediakan")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Wooden Phinisi", "Phinisi Kayu")),
+            (L("Dimension", "Dimensi"), "33 m x 8.5 m"),
+            (L("Draft", "Draft"), "3.5 m"),
+            (L("Launch Year", "Tahun Peluncuran"), L("2005 (refurbished 2018)", "2005 (direnovasi 2018)")),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("7-8 knots", "7-8 knot")),
+            (L("Crew", "Kru"), "16"),
+            (L("Charter Type", "Tipe Charter"), L("Shared Cabin or Private Charter", "Shared Cabin atau Private Charter")),
+        ],
+        "seasons": [
+            (L("Komodo National Park", "Taman Nasional Komodo"), "", "EUR 545", 9),
+            (L("Raja Ampat", "Raja Ampat"), "", "EUR 545", 11),
+        ],
+        "price_note": L(
+            "Rates are per guest, per night, in a shared twin or double cabin, converted from Wallacea Dive "
+            "Cruise's published per-trip pricing on fixed-itinerary departures. Full private charter of the "
+            "vessel is available on request, with group discounts from 8 guests; no solo supplement applies if "
+            "you agree to share a cabin.",
+            "Harga per tamu, per malam, dalam kabin twin atau double berbagi, dikonversi dari harga per-trip "
+            "yang dipublikasikan Wallacea Dive Cruise untuk keberangkatan dengan itinerary tetap. Private "
+            "charter penuh atas kapal tersedia berdasarkan permintaan, dengan diskon grup mulai dari 8 tamu; "
+            "tidak ada tambahan biaya solo jika bersedia berbagi kabin."),
+        "inclusions": [
+            L("Airport-boat transfers from/to the nearest airport", "Transfer bandara-kapal dari/ke bandara terdekat"),
+            L("Accommodation in a double cabin or shared twin cabin", "Akomodasi di kabin double atau kabin twin berbagi"),
+            L("All meals & snacks, drinking water, soft drinks and hot drinks",
+              "Semua makanan & snack, air minum, minuman ringan, dan minuman hangat"),
+            L("All guided dives (1 guide per 4 divers maximum)", "Semua dive dengan pemandu (maks. 1 pemandu per 4 penyelam)"),
+            L("Aluminum tanks (12 litres), weights and belts", "Tabung aluminium (12 liter), beban, dan sabuk"),
+            L("Nitrox", "Nitrox"),
+            L("Unlimited Starlink internet onboard", "Internet Starlink tanpa batas di kapal"),
+        ],
+        "exclusions": [
+            L("International and domestic flights", "Penerbangan internasional dan domestik"),
+            L("Alcoholic beverages (you may bring your own)", "Minuman beralkohol (boleh membawa sendiri)"),
+            L("Diving equipment rental", "Sewa peralatan diving"),
+            L("100 cf (15 litres) tank", "Tabung 100 cf (15 liter)"),
+            L("Park and port fees", "Biaya taman nasional dan pelabuhan"),
+            L("Crew gratuities", "Tip kru"),
+            L("Massage", "Pijat"),
+        ],
+        "faq": [
+            (L("What type of boat is Seahorse?", "Apa jenis kapal Seahorse?"),
+             L("Seahorse is a traditional 33-metre wooden phinisi, built in 2005 and entirely refurbished in "
+               "2018, built by divers for dedicated scuba diving liveaboard trips.",
+               "Seahorse adalah phinisi kayu tradisional sepanjang 33 meter, dibangun pada 2005 dan direnovasi "
+               "total pada 2018, dibangun oleh penyelam untuk perjalanan liveaboard scuba diving.")),
+            (L("How many guests and cabins does Seahorse have?", "Berapa jumlah tamu dan kabin di Seahorse?"),
+             L("Seahorse accommodates 16 guests in 8 cabins — 5 twin-bed cabins and 3 double-bed cabins — all "
+               "with individually controlled air conditioning and en-suite bathrooms with hot water.",
+               "Seahorse menampung 16 tamu di 8 kabin — 5 kabin twin dan 3 kabin double — semuanya dilengkapi "
+               "AC yang dapat diatur sendiri dan kamar mandi en-suite dengan air panas.")),
+            (L("Can I charter the whole boat privately?", "Bisakah saya mencarter seluruh kapal secara privat?"),
+             L("Yes, full private charter is possible for clubs, families or photography groups, with group "
+               "discounts available from 8 guests.",
+               "Ya, private charter penuh dimungkinkan untuk klub, keluarga, atau grup fotografi, dengan diskon "
+               "grup tersedia mulai dari 8 tamu.")),
+            (L("Do solo travelers pay a supplement?", "Apakah traveler solo dikenakan biaya tambahan?"),
+             L("No supplement applies if you agree to share a cabin; cabins are assigned based on gender.",
+               "Tidak ada biaya tambahan jika bersedia berbagi kabin; kabin ditentukan berdasarkan gender.")),
+            (L("What destinations does Seahorse cruise?", "Destinasi apa saja yang disinggahi Seahorse?"),
+             L("Seahorse runs liveaboard dive cruises through Komodo National Park (around 9 nights, departing "
+               "Labuan Bajo) and Raja Ampat (around 11-13 nights, departing Sorong).",
+               "Seahorse menjalankan cruise liveaboard diving melintasi Taman Nasional Komodo (sekitar 9 malam, "
+               "berangkat dari Labuan Bajo) dan Raja Ampat (sekitar 11-13 malam, berangkat dari Sorong).")),
+            (L("What is included in the diving?", "Apa saja yang termasuk dalam diving?"),
+             L("All guided dives are included, with a maximum of 1 guide per 4 divers, aluminum 12-litre tanks, "
+               "weights, belts and Nitrox for certified Nitrox divers.",
+               "Semua dive dengan pemandu sudah termasuk, dengan maksimal 1 pemandu per 4 penyelam, tabung "
+               "aluminium 12 liter, beban, sabuk, dan Nitrox untuk penyelam bersertifikat Nitrox.")),
+            (L("Is there a minimum age to join?", "Apakah ada batas usia minimum untuk ikut?"),
+             L("Guests under 16 years old are welcome on a case-by-case basis — contact us to discuss.",
+               "Tamu di bawah 16 tahun dapat bergabung berdasarkan persetujuan kasus per kasus — hubungi kami "
+               "untuk mendiskusikannya.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": ["vessel-aerial", "vessel-landscape", "sailing", "exterior-detail", "dive-deck",
+                    "restaurant", "sundeck", "dive-preparation", "kayaking", "night-at-seahorse"],
+    },
 }
