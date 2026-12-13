@@ -617,8 +617,13 @@ def boat_detail_sections(pg, slug, name, cat_name):
         f'<ul class="cabin-feat">{"".join(f"<li>{esc(t(x))}</li>" for x in c["features"])}</ul></div></div>'
         for c in det["cabins"])
 
+    GALLERY_PREVIEW = 8
     gallery_html = "".join(
-        f'<div class="gallery-item" style="{pic_style(pg, f"fleet/{slug}", photo, FLEET_PIC)}"></div>' for photo in det["gallery"])
+        f'<div class="gallery-item{"" if i < GALLERY_PREVIEW else " more"}" '
+        f'style="{pic_style(pg, f"fleet/{slug}", photo, FLEET_PIC)}"></div>'
+        for i, photo in enumerate(det["gallery"]))
+    gallery_more_btn = (f'<button class="btn btn-line gallery-more-btn" type="button">{esc(t(UI["view_more_photos"]))}</button>'
+                        if len(det["gallery"]) > GALLERY_PREVIEW else "")
 
     specs_html = "".join(f'<div><dt>{esc(t(k))}</dt><dd>{esc(t(v))}</dd></div>' for k, v in det["specs"])
     lowest = min(det["seasons"], key=lambda r: r[2])
@@ -646,7 +651,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
     main = (
         f'<section id="about"><h2>{esc(t(UI["about_title"]))} {esc(name)}</h2><p>{esc(t(det["about"]))}</p></section>'
         f'<section id="facilities"><h2>{esc(t(UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></section>'
-        f'<section id="gallery"><h2>{esc(t(UI["gallery_title"]))}</h2><div class="gallery-grid">{gallery_html}</div></section>'
+        f'<section id="gallery"><h2>{esc(t(UI["gallery_title"]))}</h2><div class="gallery-grid">{gallery_html}</div>{gallery_more_btn}</section>'
         f'<section id="cabin"><h2>{esc(t(UI["cabins_title"]))}</h2><div class="cabin-list">{cabins_html}</div></section>')
     grid = f'<div class="wrap"><div class="boat-grid"><div class="boat-main">{main}</div>{side}</div></div>'
 

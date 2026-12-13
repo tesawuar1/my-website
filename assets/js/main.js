@@ -187,6 +187,15 @@
     dots.forEach(function (d, j) { d.addEventListener("click", function () { show(j); }); });
   });
 
+  /* Boat gallery: reveal the rest of the photos on click instead of showing them all at once */
+  document.querySelectorAll(".gallery-more-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var grid = btn.previousElementSibling;
+      grid.querySelectorAll(".gallery-item.more").forEach(function (el) { el.classList.remove("more"); });
+      btn.remove();
+    });
+  });
+
   /* Enquiry form */
   var form = document.getElementById("enquiry-form");
   if (form) {

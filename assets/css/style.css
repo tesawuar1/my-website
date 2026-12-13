@@ -312,6 +312,8 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .gallery-grid .gallery-item{aspect-ratio:4/3;border-radius:10px;background-size:cover;background-position:center}
+.gallery-grid .gallery-item.more{display:none}
+.gallery-more-btn{margin-top:20px;width:auto;padding-left:28px;padding-right:28px}
 
 /* ---------------- Boat charter page (dark, tabbed fact-sheet design) ---------------- */
 .boat-dark{background:var(--forest);color:rgba(244,240,227,.85)}

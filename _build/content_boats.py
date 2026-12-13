@@ -249,6 +249,10 @@ BOAT_DETAILS = {
              "name": L("Suite – Kelimutu, Ijen, Misool & Tambora", "Suite – Kelimutu, Ijen, Misool & Tambora"), "count": 4,
              "features": [L("Convertible Double-to-King", "Ranjang Double-ke-King"), L("Private Balcony", "Balkon Pribadi"),
                           L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["maindeck-single", "maindeck-king"],
+             "name": L("Main Deck Cabin", "Kabin Dek Utama"), "count": 2,
+             "features": [L("1 Single Bed, 1 Convertible Double-to-King", "1 Ranjang Single, 1 Ranjang Double-ke-King"),
+                          L("Air-Conditioned", "Dilengkapi AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
         "specs": [
             (L("Model", "Model"), L("Motor Yacht", "Motor Yacht")),
@@ -328,6 +332,10 @@ BOAT_DETAILS = {
             L("Additional spa treatments", "Perawatan spa tambahan"),
         ],
         "gallery": ["master-lounge", "master-bed", "junior-lounge", "suite-twin-1", "master-bath-1", "junior-twin",
-                    "suite-twin-2", "junior-closet", "master-bath-2", "junior-bath", "suite-bath"],
+                    "suite-twin-2", "junior-closet", "master-bath-2", "junior-bath", "suite-bath",
+                    "maindeck-single", "maindeck-king", "sundeck-dining-day", "sundeck-dining-sunset", "spa-room",
+                    "bar-closeup", "lounge-bar-dining", "deck-lounge-view", "beach-dinner", "pool-aerial",
+                    "chess-lounge", "pool-aerial-jump", "jacuzzi-deck", "kayaking", "aerial-top-view",
+                    "exterior-side", "aerial-deck-pool"],
     },
 }
