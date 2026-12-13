@@ -1535,4 +1535,131 @@ BOAT_DETAILS = {
                     "crew-service-sunset", "sunset-dining", "sky-lounge-night", "breakfast-spread",
                     "dive-center", "padar-island"],
     },
+    "samsara-samudra": {
+        "crew": "16",
+        "destination": L("Komodo, Raja Ampat & Spice Islands", "Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Inspired by Indonesia's long seafaring heritage, Samsara Samudra is a custom-built phinisi crafted "
+            "from natural wood by local master boatbuilders, whose work reveals the intricacy of Indonesian "
+            "craftsmanship. Across three decks, generous spaces and an attentive crew of 16 carry up to 12 "
+            "guests through quiet anchorages and remote islands at an unhurried pace, offering a personal, "
+            "private-charter journey through the archipelago's secluded corners.",
+            "Terinspirasi oleh warisan bahari Indonesia yang panjang, Samsara Samudra adalah kapal phinisi "
+            "custom-built yang dibuat dari kayu alami oleh pengrajin kapal lokal, yang karyanya menampilkan "
+            "kerumitan kerajinan khas Indonesia. Di tiga dek, ruang yang luas dan kru berdedikasi berjumlah 16 "
+            "orang membawa hingga 12 tamu menyusuri tempat berlabuh yang tenang dan pulau-pulau terpencil dengan "
+            "ritme santai, menghadirkan perjalanan private charter yang personal melintasi sudut-sudut "
+            "tersembunyi kepulauan Nusantara."),
+        "facilities_short": L(
+            "Onboard, guests find an indoor and outdoor dining area, a bar and lounge, an indoor spa treatment "
+            "room, a karaoke facility, laundry service and daily housekeeping. For time in the water there are "
+            "sea kayaks, a wakeboard, paddle boards, water skis, diving and snorkelling equipment, and Nitrox "
+            "for certified divers.",
+            "Di kapal, tamu akan menemukan area makan indoor dan outdoor, bar dan lounge, ruang perawatan spa "
+            "indoor, fasilitas karaoke, layanan laundry, dan housekeeping harian. Untuk aktivitas air tersedia "
+            "sea kayak, wakeboard, paddle board, water ski, peralatan diving dan snorkeling, serta Nitrox untuk "
+            "penyelam bersertifikat."),
+        "cabins": [
+            {"photos": ["cabin-master-1", "cabin-master-2", "cabin-master-3"],
+             "name": L("Master Suite", "Kabin Master Suite"), "count": 1,
+             "features": [L("34.7 sqm, King Bed", "34.7 sqm, Ranjang King"),
+                          L("Upper Deck", "Dek Atas"),
+                          L("Freestanding Bathtub", "Bathtub Freestanding"),
+                          L("Private Balcony", "Balkon Pribadi"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-luxury-1", "cabin-luxury-2", "cabin-luxury-3"],
+             "name": L("Luxury Suite", "Kabin Luxury Suite"), "count": 1,
+             "features": [L("14.6 sqm, Sea View", "14.6 sqm, Pemandangan Laut"),
+                          L("Upper Deck", "Dek Atas"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-deluxe-1", "cabin-deluxe-2", "cabin-deluxe-3"],
+             "name": L("Deluxe Suite", "Kabin Deluxe Suite"), "count": 4,
+             "features": [L("13.2 sqm", "13.2 sqm"),
+                          L("Lower Deck", "Dek Bawah"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Air Conditioning", "AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi Schooner Yacht", "Kapal Phinisi Schooner")),
+            (L("Dimension", "Dimensi"), "42 m x 8.5 m"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("8 knots", "8 knot")),
+            (L("Crew", "Kru"), "16"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("Komodo", "Komodo"), L("April - September", "April - September"), "USD 11,000", 3),
+            (L("Raja Ampat", "Raja Ampat"), L("October - March", "Oktober - Maret"), "USD 11,000", 5),
+            (L("Spice Islands", "Kepulauan Rempah"), L("April - November", "April - November"), "USD 11,000", 5),
+        ],
+        "vat_percent": 11,
+        "inclusions": [
+            L("Crew services", "Layanan kru"),
+            L("Meals and snacks", "Makanan dan snack"),
+            L("Water, soft drinks, juices, tea and coffee", "Air, minuman ringan, jus, teh, dan kopi"),
+            L("Diving for certified divers", "Diving untuk penyelam bersertifikat"),
+            L("Use of water sports equipment", "Penggunaan peralatan watersports"),
+            L("Excursions", "Ekskursi"),
+            L("Harbour and national park fees", "Biaya pelabuhan dan taman nasional"),
+            L("Local airport transfers", "Transfer lokal bandara"),
+            L("Fuel", "Bahan bakar"),
+        ],
+        "exclusions": [
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Spa treatments", "Perawatan spa"),
+            L("Diving certification courses", "Kursus sertifikasi diving"),
+            L("Personal travel or diving insurance", "Asuransi perjalanan atau diving pribadi"),
+        ],
+        "faq": [
+            (L("What type of yacht is Samsara Samudra?", "Apa jenis kapal Samsara Samudra?"),
+             L("Samsara Samudra is a custom-built phinisi-style yacht, combining the heritage of traditional "
+               "Indonesian boatbuilding with contemporary comfort across three decks.",
+               "Samsara Samudra adalah kapal bergaya phinisi custom-built, memadukan warisan pembuatan kapal "
+               "tradisional Indonesia dengan kenyamanan kontemporer di tiga dek.")),
+            (L("How many cabins does Samsara Samudra have?", "Berapa jumlah kabin di Samsara Samudra?"),
+             L("Six spacious guest suites accommodating up to 12 guests: one Master Suite and one Luxury Suite "
+               "on the Upper Deck, and four Deluxe Suites on the Lower Deck.",
+               "Enam kabin tamu yang luas menampung hingga 12 tamu: satu Master Suite dan satu Luxury Suite di "
+               "Dek Atas, serta empat Deluxe Suite di Dek Bawah.")),
+            (L("Is Samsara Samudra suitable for families and children?", "Apakah Samsara Samudra cocok untuk keluarga dan anak-anak?"),
+             L("Yes. Samsara Samudra is designed for shared experiences with family and friends, with activities "
+               "such as swimming, snorkelling, kayaking, island excursions and cultural experiences.",
+               "Ya. Samsara Samudra dirancang untuk pengalaman bersama keluarga dan teman, dengan aktivitas "
+               "seperti berenang, snorkeling, kayak, ekskursi pulau, dan pengalaman budaya.")),
+            (L("Is Samsara Samudra available for private charter or shared cabins?", "Apakah Samsara Samudra tersedia untuk private charter atau shared cabin?"),
+             L("Samsara Samudra is available exclusively as a private charter, allowing guests to reserve the "
+               "entire yacht for their own group.",
+               "Samsara Samudra tersedia secara eksklusif sebagai private charter, memungkinkan tamu memesan "
+               "seluruh kapal untuk grup mereka sendiri.")),
+            (L("What activities and water toys are available on board?", "Aktivitas dan water toys apa saja yang tersedia di kapal?"),
+             L("Scuba diving, snorkelling, kayaking, stand-up paddleboarding, waterskiing and wakeboarding, plus "
+               "island excursions, trekking and birdwatching ashore.",
+               "Scuba diving, snorkeling, kayak, stand-up paddleboard, water ski, dan wakeboard, serta ekskursi "
+               "pulau, trekking, dan birdwatching di darat.")),
+            (L("Are food, drinks and crew services included in the charter price?", "Apakah makanan, minuman, dan layanan kru termasuk dalam harga charter?"),
+             L("Yes. The charter includes crew services, meals and snacks, water, soft drinks, juices, tea and "
+               "coffee, diving for certified divers, water sports equipment, excursions, harbour and national "
+               "park fees, local airport transfers, and fuel. Alcoholic beverages, spa treatments, diving "
+               "certification courses and personal insurance are excluded.",
+               "Ya. Harga charter termasuk layanan kru, makanan dan snack, air, minuman ringan, jus, teh, dan "
+               "kopi, diving untuk penyelam bersertifikat, peralatan watersports, ekskursi, biaya pelabuhan dan "
+               "taman nasional, transfer lokal bandara, dan bahan bakar. Minuman beralkohol, perawatan spa, "
+               "kursus sertifikasi diving, dan asuransi pribadi tidak termasuk.")),
+            (L("Is there a minimum number of nights for a charter?", "Apakah ada jumlah malam minimum untuk charter?"),
+             L("Yes — a minimum of 3 nights for Komodo voyages, and 5 nights for Raja Ampat or the Spice "
+               "Islands.",
+               "Ya — minimum 3 malam untuk voyage Komodo, dan 5 malam untuk Raja Ampat atau Kepulauan Rempah.")),
+            (L("What destinations does Samsara Samudra sail to?", "Destinasi apa saja yang disinggahi Samsara Samudra?"),
+             L("Samsara Samudra sails through Komodo National Park, Raja Ampat and the Spice Islands (Maluku), "
+               "from rugged island wilderness to karst lagoons and volcanic landscapes steeped in trade history.",
+               "Samsara Samudra berlayar melintasi Taman Nasional Komodo, Raja Ampat, dan Kepulauan Rempah "
+               "(Maluku), dari wilayah pulau yang liar hingga laguna karst dan lanskap vulkanik yang sarat "
+               "sejarah perdagangan.")),
+        ],
+        "gallery": ["bow-lounge-sunset", "deck-breakfast", "side-deck-golden-hour", "indoor-lounge",
+                    "raja-ampat-islands", "komodo-dragon", "komodo-pink-beach", "diving",
+                    "paddleboarding", "night-beach-dinner"],
+    },
 }
