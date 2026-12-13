@@ -677,4 +677,272 @@ BOAT_DETAILS = {
                     "deluxe-queen-1", "deluxe-queen-bath",
                     "deluxe-twin-1", "deluxe-twin-2", "deluxe-twin-3", "deluxe-twin-4"],
     },
+    "anne-bonny": {
+        "crew": "10",
+        "destination": L("Komodo, Raja Ampat & Spice Islands", "Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Anne Bonny is a 30-metre Phinisi yacht, hand-built in Sulawesi in 2015 and fully renovated in 2022, "
+            "designed for intimate voyages across Indonesia. Perfect for families, couples and small groups, she "
+            "offers three en-suite, air-conditioned cabins for up to 9 guests, open-air dining under the stars, "
+            "movie nights with a projector and sound system, and relaxed beach setups — cared for by a crew of "
+            "10, available exclusively for private charter.",
+            "Anne Bonny adalah kapal Phinisi sepanjang 30 meter, dibangun tangan di Sulawesi pada tahun 2015 dan "
+            "direnovasi penuh pada tahun 2022, dirancang untuk perjalanan yang intim menjelajahi Indonesia. Cocok "
+            "untuk keluarga, pasangan, dan kelompok kecil, Anne Bonny menawarkan tiga kabin en-suite ber-AC untuk "
+            "hingga 9 tamu, makan malam di bawah bintang, movie night dengan proyektor dan sound system, serta "
+            "beach setup yang santai — dirawat oleh kru berjumlah 10 orang, tersedia eksklusif untuk private "
+            "charter."),
+        "facilities_short": L(
+            "World-class diving with Nitrox, a dedicated dive station, camera station and two tenders, plus "
+            "kayaks, stand-up paddleboards, wakeboarding, inland excursions and beach setups. Open-air dining, "
+            "a projector and sound system for movie nights, high-speed Starlink Wi-Fi, charging stations "
+            "throughout, and a relaxed lounge and sun deck.",
+            "Diving kelas dunia dengan Nitrox, dive station dan camera station khusus, serta dua tender, "
+            "ditambah kayak, stand-up paddleboard, wakeboard, ekskursi darat, dan beach setup. Ruang makan "
+            "outdoor, proyektor dan sound system untuk movie night, Wi-Fi Starlink berkecepatan tinggi, charging "
+            "station di berbagai titik, serta lounge dan sun deck yang santai."),
+        "cabins": [
+            {"photos": ["master-cabin", "master-cabin-2", "bathroom"],
+             "name": L("Master Cabin", "Kabin Master"), "count": 1,
+             "features": [L("King Bed + 2 Bunk Beds", "Ranjang King + 2 Ranjang Bunk"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["double-cabin-2", "double-cabin-3", "double-cabins", "bathroom-2"],
+             "name": L("Family Cabin", "Kabin Family"), "count": 2,
+             "features": [L("King Bed + 1 Bunk Bed", "Ranjang King + 1 Ranjang Bunk"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Luxury Phinisi Yacht", "Kapal Phinisi Mewah")),
+            (L("Dimension", "Dimensi"), "30 m x 5.7 m"),
+            (L("Engine", "Mesin"), "Yanmar 260 HP"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "8 Knots"),
+            (L("Crew", "Kru"), "10"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("2026", "2026"), "Komodo", "USD 4,450", None),
+            (L("2026", "2026"), L("Raja Ampat", "Raja Ampat"), "USD 4,650", None),
+            (L("2027", "2027"), "Komodo", "USD 4,700", None),
+            (L("2027", "2027"), L("Raja Ampat", "Raja Ampat"), "USD 4,650", None),
+            (L("2028", "2028"), "Komodo", "USD 4,900", None),
+            (L("2028", "2028"), L("Raja Ampat", "Raja Ampat"), "USD 5,100", None),
+        ],
+        "faq": [
+            (L("What is Anne Bonny?", "Apa itu Anne Bonny?"),
+             L("Anne Bonny is a 30-metre Phinisi yacht, hand-built in Sulawesi and fully renovated in 2022. "
+               "Designed for intimate voyages, she combines traditional Indonesian craftsmanship with warm, "
+               "comfortable interiors and relaxed outdoor spaces.",
+               "Anne Bonny adalah kapal Phinisi sepanjang 30 meter, dibangun tangan di Sulawesi dan direnovasi "
+               "penuh pada tahun 2022. Dirancang untuk perjalanan yang intim, Anne Bonny memadukan kerajinan "
+               "tradisional Indonesia dengan interior yang hangat dan nyaman serta ruang luar yang santai.")),
+            (L("How many guests can Anne Bonny accommodate?", "Berapa jumlah tamu yang dapat ditampung Anne Bonny?"),
+             L("Anne Bonny welcomes up to 9 guests across three en-suite, air-conditioned cabins.",
+               "Anne Bonny menampung hingga 9 tamu di tiga kabin en-suite yang ber-AC.")),
+            (L("What is the cabin configuration?", "Bagaimana konfigurasi kabinnya?"),
+             L("Anne Bonny features one Master Cabin and two Family Cabins. All three cabins have en-suite "
+               "bathrooms, air conditioning and comfortable sleeping arrangements. The Master Cabin features a "
+               "king-size bed and two additional bunk beds, while each Family Cabin features a king-size bed and "
+               "one additional bunk bed.",
+               "Anne Bonny memiliki satu Kabin Master dan dua Kabin Family. Ketiga kabin dilengkapi kamar mandi "
+               "en-suite, AC, dan tempat tidur yang nyaman. Kabin Master memiliki ranjang king berukuran besar "
+               "dan dua ranjang bunk tambahan, sementara setiap Kabin Family memiliki ranjang king dan satu "
+               "ranjang bunk tambahan.")),
+            (L("Is Anne Bonny suitable for families?", "Apakah Anne Bonny cocok untuk keluarga?"),
+             L("Yes. Anne Bonny is particularly well suited to families, couples and small groups looking for a "
+               "more intimate way to explore Indonesia.",
+               "Ya. Anne Bonny sangat cocok untuk keluarga, pasangan, dan kelompok kecil yang mencari cara yang "
+               "lebih intim untuk menjelajahi Indonesia.")),
+            (L("Is Anne Bonny available for private charter?", "Apakah Anne Bonny tersedia untuk private charter?"),
+             L("Yes. Anne Bonny is available exclusively for private charter, giving your group the freedom to "
+               "shape the journey around your interests and preferred pace.",
+               "Ya. Anne Bonny hanya tersedia untuk private charter, memberi kelompok Anda kebebasan untuk "
+               "menyusun perjalanan sesuai minat dan ritme yang Anda inginkan.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A professional crew of 10 is onboard to provide attentive service throughout your journey.",
+               "Kru profesional berjumlah 10 orang siap memberikan pelayanan penuh perhatian sepanjang "
+               "perjalanan Anda.")),
+            (L("What is the atmosphere onboard?", "Bagaimana suasana di kapal?"),
+             L("Anne Bonny combines natural woods, soft nautical tones and open communal spaces with a warm, "
+               "residential feel. The atmosphere is refined yet unpretentious, designed for relaxed days at sea "
+               "and intimate moments together.",
+               "Anne Bonny memadukan material kayu alami, nuansa nautikal yang lembut, dan ruang bersama yang "
+               "terbuka dengan kesan hangat layaknya rumah. Suasananya elegan namun bersahaja, dirancang untuk "
+               "hari-hari santai di laut dan momen intim bersama.")),
+            (L("What kind of food is served onboard?", "Makanan seperti apa yang disajikan di kapal?"),
+             L("Anne Bonny serves a mix of Asian and international cuisine, with buffet breakfast and lunch, and "
+               "an à la carte or three-course dinner. Fresh snacks are also available throughout the day, with "
+               "dietary requirements accommodated with advance notice.",
+               "Anne Bonny menyajikan perpaduan hidangan Asia dan internasional, dengan sarapan dan makan siang "
+               "prasmanan, serta makan malam à la carte atau tiga hidangan. Camilan segar juga tersedia sepanjang "
+               "hari, dan kebutuhan diet khusus dapat diakomodasi dengan pemberitahuan sebelumnya.")),
+            (L("Can you accommodate dietary requirements?", "Apakah kebutuhan diet khusus dapat diakomodasi?"),
+             L("Yes. Dietary requirements can be accommodated with prior notice, so please let us know your "
+               "preferences before your voyage.",
+               "Ya. Kebutuhan diet khusus dapat diakomodasi dengan pemberitahuan sebelumnya, jadi silakan "
+               "sampaikan preferensi Anda sebelum perjalanan dimulai.")),
+            (L("Is alcohol available onboard, or do we need to bring our own?",
+               "Apakah alkohol tersedia di kapal, atau perlu membawa sendiri?"),
+             L("Anne Bonny is fully stocked onboard with wine, beer and spirits/cocktails, so you do not need to "
+               "bring your own.",
+               "Anne Bonny sudah menyediakan wine, bir, dan spirits/koktail di kapal, jadi Anda tidak perlu "
+               "membawa sendiri.")),
+            (L("Can we bring our own alcohol onboard?", "Bolehkah kami membawa alkohol sendiri ke kapal?"),
+             L("Yes. Guests are welcome to bring their own alcohol within reason, capped at one bottle per guest.",
+               "Ya. Tamu diperbolehkan membawa alkohol sendiri dalam batas wajar, maksimal satu botol per tamu.")),
+            (L("Is there a corkage fee?", "Apakah ada biaya corkage?"),
+             L("No, there is no corkage fee.", "Tidak, tidak ada biaya corkage.")),
+            (L("Can we go shopping for alcohol before departure if arriving on departure day?",
+               "Bisakah kami berbelanja alkohol sebelum keberangkatan jika tiba pada hari keberangkatan?"),
+             L("No. As the yacht is fully stocked, we recommend letting the team know your preferences in "
+               "advance.",
+               "Tidak bisa. Karena kapal sudah menyediakan stok lengkap, kami menyarankan agar Anda "
+               "menyampaikan preferensi kepada tim lebih awal.")),
+            (L("Is snorkelling and diving gear available and included in the charter price?",
+               "Apakah peralatan snorkeling dan diving tersedia dan termasuk dalam harga charter?"),
+             L("Yes. Snorkelling and diving equipment is available onboard and included in the charter price.",
+               "Ya. Peralatan snorkeling dan diving tersedia di kapal dan sudah termasuk dalam harga charter.")),
+            (L("Do you provide snorkelling masks?", "Apakah disediakan masker snorkeling?"),
+             L("Yes. Snorkelling masks are provided free of charge.",
+               "Ya. Masker snorkeling disediakan secara gratis.")),
+            (L("Is diving suitable for beginners?", "Apakah diving cocok untuk pemula?"),
+             L("Yes. Discover Scuba Diving courses are available for beginners, while experienced divers can "
+               "enjoy guided diving throughout the voyage.",
+               "Ya. Kursus Discover Scuba Diving tersedia untuk pemula, sementara penyelam berpengalaman dapat "
+               "menikmati guided diving sepanjang perjalanan.")),
+            (L("Is Nitrox available?", "Apakah Nitrox tersedia?"),
+             L("Yes. Anne Bonny is equipped for Nitrox diving.", "Ya. Anne Bonny dilengkapi untuk diving Nitrox.")),
+            (L("What other water activities are available?", "Aktivitas air apa lagi yang tersedia?"),
+             L("Beyond diving and snorkelling, guests can enjoy kayaking, stand-up paddleboarding and tubing, "
+               "depending on the itinerary and sea conditions.",
+               "Selain diving dan snorkeling, tamu dapat menikmati kayak, stand-up paddleboard, dan tubing, "
+               "tergantung itinerary dan kondisi laut.")),
+            (L("Are activities and excursions included in the experience?",
+               "Apakah aktivitas dan ekskursi termasuk dalam pengalaman di kapal?"),
+             L("The crew can arrange a range of experiences throughout the voyage, including diving, "
+               "snorkelling, water activities, trekking, local village visits and beach setups. Activities can "
+               "be tailored around your group and itinerary.",
+               "Kru dapat mengatur berbagai pengalaman sepanjang perjalanan, termasuk diving, snorkeling, "
+               "aktivitas air, trekking, kunjungan ke desa lokal, dan beach setup. Aktivitas dapat disesuaikan "
+               "dengan kelompok dan itinerary Anda.")),
+            (L("Can we go ashore during the voyage?", "Bisakah kami turun ke darat selama perjalanan?"),
+             L("Yes. Depending on your itinerary, experiences can include light trekking, local village visits, "
+               "beach setups and other land excursions.",
+               "Ya. Tergantung itinerary Anda, pengalaman dapat mencakup trekking ringan, kunjungan ke desa "
+               "lokal, beach setup, dan ekskursi darat lainnya.")),
+            (L("Are towels available onboard?", "Apakah handuk tersedia di kapal?"),
+             L("Yes, towels are provided onboard.", "Ya, handuk disediakan di kapal.")),
+            (L("Do you have charging points for devices?", "Apakah tersedia stop kontak untuk mengisi daya perangkat?"),
+             L("Yes. Charging points are available in every cabin and around the boat.",
+               "Ya. Stop kontak tersedia di setiap kabin dan di berbagai titik kapal.")),
+            (L("Is Wi-Fi available onboard?", "Apakah Wi-Fi tersedia di kapal?"),
+             L("Yes. Anne Bonny is equipped with Starlink Wi-Fi, helping you stay connected while at sea.",
+               "Ya. Anne Bonny dilengkapi Wi-Fi Starlink, membantu Anda tetap terhubung selama berada di laut.")),
+            (L("Is there air conditioning in the cabins?", "Apakah kabin dilengkapi AC?"),
+             L("Yes. All three guest cabins are air-conditioned and have en-suite bathrooms.",
+               "Ya. Ketiga kabin tamu dilengkapi AC dan kamar mandi en-suite.")),
+            (L("Is housekeeping provided?", "Apakah ada layanan housekeeping?"),
+             L("Yes. Daily housekeeping is provided throughout your stay.",
+               "Ya. Housekeeping harian disediakan sepanjang masa menginap Anda.")),
+            (L("What entertainment is available onboard?", "Hiburan apa yang tersedia di kapal?"),
+             L("Guests can enjoy an open-air cinema, entertainment systems and spacious areas for relaxing "
+               "together.",
+               "Tamu dapat menikmati bioskop terbuka, sistem hiburan, dan area luas untuk bersantai bersama.")),
+            (L("Is there a beach BBQ?", "Apakah ada BBQ di pantai?"),
+             L("Yes. A beach BBQ can be arranged as part of the voyage, offering a relaxed evening on the shore "
+               "with freshly grilled dishes and a bonfire.",
+               "Ya. BBQ di pantai dapat diatur sebagai bagian dari perjalanan, menawarkan malam santai di pantai "
+               "dengan hidangan panggang segar dan api unggun.")),
+            (L("Are park fees included in the trip price?", "Apakah biaya taman nasional termasuk dalam harga trip?"),
+             L("Yes. National park fees are included in the trip price.",
+               "Ya. Biaya taman nasional sudah termasuk dalam harga trip.")),
+            (L("What should we bring with us?", "Apa saja yang perlu kami bawa?"),
+             L("We recommend bringing comfortable, lightweight clothing, swimwear, sun protection, personal "
+               "toiletries and any personal medications you may need. A light layer is also useful for cooler "
+               "evenings or air-conditioned areas.",
+               "Kami menyarankan membawa pakaian yang nyaman dan ringan, baju renang, pelindung matahari, "
+               "perlengkapan mandi pribadi, dan obat-obatan pribadi yang Anda butuhkan. Pakaian lapis tipis juga "
+               "berguna untuk malam yang lebih sejuk atau area ber-AC.")),
+            (L("Do we need to bring our own snorkelling equipment?",
+               "Apakah kami perlu membawa peralatan snorkeling sendiri?"),
+             L("No. Snorkelling equipment is available onboard and included in the charter price.",
+               "Tidak perlu. Peralatan snorkeling tersedia di kapal dan sudah termasuk dalam harga charter.")),
+            (L("Can we request specific meals or dietary preferences?",
+               "Bisakah kami meminta menu atau preferensi diet tertentu?"),
+             L("Yes. Please share any dietary requirements or preferences with the team before departure so the "
+               "chef can prepare accordingly.",
+               "Ya. Silakan sampaikan kebutuhan atau preferensi diet Anda kepada tim sebelum keberangkatan agar "
+               "chef dapat menyiapkannya sesuai kebutuhan.")),
+            (L("Can the itinerary be tailored to our group?", "Bisakah itinerary disesuaikan dengan kelompok kami?"),
+             L("Yes. Anne Bonny offers tailor-made itineraries, allowing activities, excursions and experiences "
+               "to be shaped around your group and the destination.",
+               "Ya. Anne Bonny menawarkan itinerary yang dapat disesuaikan, sehingga aktivitas, ekskursi, dan "
+               "pengalaman dapat disusun sesuai kelompok dan destinasi Anda.")),
+            (L("Which destinations can we explore with Anne Bonny?",
+               "Destinasi apa saja yang dapat dijelajahi bersama Anne Bonny?"),
+             L("Anne Bonny sails through some of Indonesia's most remarkable destinations, including Komodo, "
+               "Raja Ampat and the Spice Islands, according to the appropriate sailing season.",
+               "Anne Bonny berlayar menjelajahi beberapa destinasi paling menakjubkan di Indonesia, termasuk "
+               "Komodo, Raja Ampat, dan Kepulauan Rempah, sesuai dengan musim pelayaran yang tepat.")),
+            (L("When is the best time to sail with Anne Bonny?", "Kapan waktu terbaik berlayar bersama Anne Bonny?"),
+             L("The ideal season depends on your chosen destination. Komodo, Raja Ampat and the Spice Islands "
+               "each have their own seasonal sailing windows, and our team can recommend the most suitable "
+               "itinerary for your travel dates.",
+               "Musim ideal tergantung pada destinasi yang Anda pilih. Komodo, Raja Ampat, dan Kepulauan Rempah "
+               "masing-masing memiliki jendela musim pelayaran tersendiri, dan tim kami dapat merekomendasikan "
+               "itinerary yang paling sesuai untuk tanggal perjalanan Anda.")),
+            (L("How long can we charter Anne Bonny for?", "Berapa lama kami dapat menyewa Anne Bonny?"),
+             L("Private charters can be arranged for different durations depending on the destination and "
+               "itinerary. Our team can help tailor the length of your voyage to your plans. The current website "
+               "lists private charters from two nights in Komodo and five nights in Raja Ampat.",
+               "Private charter dapat diatur dengan durasi yang berbeda tergantung destinasi dan itinerary. Tim "
+               "kami dapat membantu menyesuaikan lama perjalanan Anda dengan rencana Anda. Situs web saat ini "
+               "mencantumkan private charter mulai dari dua malam di Komodo dan lima malam di Raja Ampat.")),
+        ],
+        "inclusions": [
+            L("Marine park, harbour and community fees", "Biaya taman nasional, pelabuhan, dan komunitas"),
+            L("Full board with fusion food, including 3 meals per day, snacks, soft drinks & fresh juices, "
+              "coffee and tea",
+              "Full board dengan hidangan fusion, termasuk 3 kali makan per hari, camilan, minuman ringan & jus "
+              "segar, kopi, dan teh"),
+            L("Room and beach towels", "Handuk kamar dan pantai"),
+            L("Sustainable toiletries and amenities", "Perlengkapan mandi dan amenities yang berkelanjutan"),
+            L("Snorkelling excursions", "Ekskursi snorkeling"),
+            L("Shore excursions & island expeditions", "Ekskursi darat & ekspedisi pulau"),
+            L("Excursion dives for certified divers", "Dive ekskursi untuk penyelam bersertifikat"),
+            L("Snorkelling gear", "Peralatan snorkeling"),
+            L("Diving gear", "Peralatan diving"),
+            L("Land or sea transfers from/to Airport – Yacht – Airport or hotel if similar distance",
+              "Transfer darat atau laut dari/ke Bandara – Kapal – Bandara atau hotel jika jaraknya serupa"),
+            L("Starlink internet connection (if available)", "Koneksi internet Starlink (jika tersedia)"),
+        ],
+        "exclusions": [
+            L("International and domestic flights & airport tax if any",
+              "Penerbangan internasional dan domestik & pajak bandara jika ada"),
+            L("Dive insurance (mandatory for scuba divers)", "Asuransi diving (wajib untuk penyelam scuba)"),
+            L("Dive computers, torches and 15L tanks (available for rent onboard)",
+              "Dive computer, senter, dan tabung 15L (tersedia untuk disewa di kapal)"),
+            L("Nitrox: USD 15 / day / person", "Nitrox: USD 15 / hari / orang"),
+            L("Travel insurance (recommended)", "Asuransi perjalanan (disarankan)"),
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Massages – to be discussed and approved by Anne Bonny",
+              "Pijat – perlu didiskusikan dan disetujui oleh Anne Bonny"),
+            L("Crew gratuities at your discretion – Indonesian standards 10% of the total amount of the charter",
+              "Gratuitas kru sesuai keinginan Anda – standar Indonesia 10% dari total biaya charter"),
+            L("Dive courses and certifications – to be discussed and approved by Anne Bonny before the charter "
+              "starts",
+              "Kursus dan sertifikasi diving – perlu didiskusikan dan disetujui oleh Anne Bonny sebelum charter "
+              "dimulai"),
+            L("Procurement of goods outside of the standard menus and availabilities, including any special "
+              "foods (e.g. special diet food, special wines and spirits)",
+              "Pengadaan barang di luar menu dan ketersediaan standar, termasuk makanan khusus (misalnya makanan "
+              "diet khusus, wine dan spirits khusus)"),
+            L("Anything not listed in the Inclusions mentioned above",
+              "Hal lain yang tidak tercantum dalam Termasuk di atas"),
+        ],
+        "gallery": ["sailing", "friends", "deck", "dining-hammocks", "lounge-view", "hammock-view", "view",
+                    "speedboat", "movie-night", "beach-02", "beach-03", "rain", "dive-seahorse",
+                    "master-cabin", "master-cabin-2", "double-cabin-2", "double-cabin-3", "double-cabins",
+                    "bathroom", "bathroom-2"],
+    },
 }

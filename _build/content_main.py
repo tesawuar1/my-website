@@ -281,7 +281,7 @@ SERVICES = [
 FLEET = {
     "yacht-boat-phinisi/vvip": [
         ("kayra-phinisi", "Kayra Phinisi", "37", 4, 8),
-        ("anne-bonny", "Anne Bonny", "23", 3, 9),
+        ("anne-bonny", "Anne Bonny", "30", 3, 9),
         ("mutiara-laut", "Mutiara Laut", "46", 7, 15),
         ("kailana-premier", "Kailana Premier", "40", 8, 19),
         ("celestia", "Celestia", "45", 7, 14),
