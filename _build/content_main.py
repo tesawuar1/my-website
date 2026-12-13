@@ -755,7 +755,7 @@ HOME = {
         "Pulau Padar, Taman Nasional Komodo<br>Nusa Tenggara Timur, Indonesia",
     ),
     "dragon_len": L("up to 3 m long", "panjang hingga 3 m"),
-    "services_title": L("Concierge services", "Layanan concierge"),
+    "services_title": L("Concierge Service", "Layanan Concierge"),
     "services_p": L(
         "Everything you need for Komodo, arranged by one team.",
         "Semua yang Anda butuhkan untuk ke Komodo, diatur oleh satu tim.",

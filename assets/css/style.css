@@ -152,7 +152,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .sec.tight{padding-top:72px}
 .sec.paper{background:var(--paper)}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:64px}
-.sec-head h2{max-width:720px}
+.sec-head h2{max-width:720px;margin-bottom:16px}
 .sec-head p{color:var(--ink2);font-size:18px;max-width:420px}
 
 /* Concierge services: full-bleed photo cards, all in one scrollable line */
