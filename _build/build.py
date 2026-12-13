@@ -628,7 +628,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
     specs_html = "".join(f'<div><dt>{esc(t(k))}</dt><dd>{esc(t(v))}</dd></div>' for k, v in det["specs"])
     lowest = min(det["seasons"], key=lambda r: r[2])
     vat_pct = det.get("vat_percent")
-    vat_suffix = f' ({esc(t(UI["plus_vat"]).format(pct=vat_pct))})' if vat_pct else ""
+    vat_suffix = f' <strong class="vat-note">({esc(t(UI["plus_vat"]).format(pct=vat_pct))})</strong>' if vat_pct else ""
     side_price_rows = "".join(
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
         f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))}'

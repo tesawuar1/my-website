@@ -348,6 +348,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .boat-side-prices dt{font-size:14.5px;color:rgba(244,240,227,.7)}
 .boat-side-prices dd{font-family:var(--serif);font-size:20px;color:var(--ivory);text-align:right}
 .boat-side-prices dd span{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:rgba(244,240,227,.55);margin-top:2px}
+.vat-note{color:var(--brass-l);font-weight:700}
 .boat-side .btn{width:100%}
 .boat-side .btn+.btn{margin-top:12px}
 .boat-side-spec{margin-top:34px}
