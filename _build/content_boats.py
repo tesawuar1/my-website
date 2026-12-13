@@ -1784,4 +1784,130 @@ BOAT_DETAILS = {
         "gallery": ["vessel-aerial", "vessel-landscape", "sailing", "exterior-detail", "dive-deck",
                     "restaurant", "sundeck", "dive-preparation", "kayaking", "night-at-seahorse"],
     },
+    "ambai": {
+        "crew": "18",
+        "destination": L("Halmahera & Raja Ampat", "Halmahera & Raja Ampat"),
+        "depart": L("Departs Ternate or Sorong", "Berangkat dari Ternate atau Sorong"),
+        "about": L(
+            "In operation since July 2012, Ambai is a 32-metre liveaboard built specifically for diving from "
+            "ironwood and other tropical hardwood. She hosts 16 divers across 8 boutique cabins, attended by a "
+            "crew of 18 always on hand to load and unload heavy dive gear so guests can simply enjoy the dives. "
+            "A large dive deck at the rear of the main deck gives easy, direct access to the dive platform, "
+            "which can receive all three dive tenders at once, and a dedicated camera room looks after "
+            "photography and videography equipment.",
+            "Beroperasi sejak Juli 2012, Ambai adalah kapal liveaboard sepanjang 32 meter yang dibangun khusus "
+            "untuk diving dari kayu besi dan kayu keras tropis lainnya. Kapal ini menampung 16 penyelam di 8 "
+            "kabin butik, dirawat oleh kru berjumlah 18 orang yang selalu siap memuat dan membongkar peralatan "
+            "diving yang berat agar tamu cukup menikmati penyelaman. Dive deck besar di belakang main deck "
+            "memberikan akses langsung dan mudah ke dive platform, yang dapat menampung ketiga dive tender "
+            "sekaligus, dan camera room khusus menjaga peralatan fotografi dan videografi."),
+        "facilities_short": L(
+            "The air-conditioned restaurant on the main deck doubles as the dive-briefing room, with a large "
+            "flat screen for reviewing the day's photos and footage. An inside lounge, large shaded deck areas "
+            "and a sun deck complete the common areas, alongside 3 tender boats, Nitrox, and complimentary "
+            "towels and toiletries in every cabin.",
+            "Restoran ber-AC di main deck juga berfungsi sebagai ruang briefing sebelum menyelam, dilengkapi "
+            "layar lebar untuk menampilkan foto dan video hasil tangkapan hari itu. Lounge indoor, area dek "
+            "berteduh yang luas, dan sun deck melengkapi area bersama, bersama 3 tender boat, Nitrox, serta "
+            "handuk dan perlengkapan mandi gratis di setiap kabin."),
+        "cabins": [
+            {"photos": ["cabin-seaview-1", "cabin-seaview-2", "cabin-seaview-3"],
+             "name": L("Sea View Cabin", "Kabin Sea View"), "count": 2,
+             "features": [L("Upper Deck", "Dek Atas"),
+                          L("Double Bed", "Ranjang Double"),
+                          L("Individually Controlled Air Conditioning", "AC yang Dapat Diatur Sendiri"),
+                          L("En-Suite Bathroom with Hot Water", "Kamar Mandi En-Suite dengan Air Panas"),
+                          L("Towels & Toiletries Provided", "Handuk & Perlengkapan Mandi Disediakan")]},
+            {"photos": ["cabin-lowerdeck-1", "cabin-lowerdeck-2"],
+             "name": L("Lower Deck Cabin", "Kabin Lower Deck"), "count": 6,
+             "features": [L("Lower Deck", "Dek Bawah"),
+                          L("Double, Double + Single, or Twin Configuration", "Konfigurasi Double, Double + Single, atau Twin"),
+                          L("Individually Controlled Air Conditioning", "AC yang Dapat Diatur Sendiri"),
+                          L("En-Suite Bathroom with Hot Water", "Kamar Mandi En-Suite dengan Air Panas"),
+                          L("Towels & Toiletries Provided", "Handuk & Perlengkapan Mandi Disediakan")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Wooden Liveaboard", "Liveaboard Kayu")),
+            (L("Dimension", "Dimensi"), "32 m x 8 m"),
+            (L("Draft", "Draft"), "2.5 m"),
+            (L("Launch Year", "Tahun Peluncuran"), "2012"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("8 knots", "8 knot")),
+            (L("Crew", "Kru"), "18"),
+            (L("Charter Type", "Tipe Charter"), L("Shared Cabin or Private Charter", "Shared Cabin atau Private Charter")),
+        ],
+        "seasons": [
+            (L("Halmahera", "Halmahera"), "", "EUR 545", 9),
+            (L("Raja Ampat", "Raja Ampat"), "", "EUR 545", 12),
+        ],
+        "price_note": L(
+            "Rates are per guest, per night, in a shared double or twin cabin, converted from Wallacea Dive "
+            "Cruise's published per-trip pricing on fixed-itinerary departures. Full private charter of the "
+            "vessel is available on request, with group discounts from 8 guests; no solo supplement applies if "
+            "you agree to share a cabin.",
+            "Harga per tamu, per malam, dalam kabin double atau twin berbagi, dikonversi dari harga per-trip "
+            "yang dipublikasikan Wallacea Dive Cruise untuk keberangkatan dengan itinerary tetap. Private "
+            "charter penuh atas kapal tersedia berdasarkan permintaan, dengan diskon grup mulai dari 8 tamu; "
+            "tidak ada tambahan biaya solo jika bersedia berbagi kabin."),
+        "inclusions": [
+            L("Airport-boat transfers from/to the nearest airport", "Transfer bandara-kapal dari/ke bandara terdekat"),
+            L("Accommodation in a double cabin or shared twin cabin", "Akomodasi di kabin double atau kabin twin berbagi"),
+            L("All meals & snacks, drinking water, soft drinks and hot drinks",
+              "Semua makanan & snack, air minum, minuman ringan, dan minuman hangat"),
+            L("All guided dives (1 guide per 4 divers maximum)", "Semua dive dengan pemandu (maks. 1 pemandu per 4 penyelam)"),
+            L("Aluminum tanks (12 litres), weights and belts", "Tabung aluminium (12 liter), beban, dan sabuk"),
+            L("Nitrox", "Nitrox"),
+            L("Unlimited Starlink internet onboard", "Internet Starlink tanpa batas di kapal"),
+        ],
+        "exclusions": [
+            L("International and domestic flights", "Penerbangan internasional dan domestik"),
+            L("Alcoholic beverages (you may bring your own)", "Minuman beralkohol (boleh membawa sendiri)"),
+            L("Diving equipment rental", "Sewa peralatan diving"),
+            L("100 cf (15 litres) tank", "Tabung 100 cf (15 liter)"),
+            L("Park and port fees", "Biaya taman nasional dan pelabuhan"),
+            L("Crew gratuities", "Tip kru"),
+            L("Massage", "Pijat"),
+        ],
+        "faq": [
+            (L("What type of boat is Ambai?", "Apa jenis kapal Ambai?"),
+             L("Ambai is a 32-metre liveaboard built specifically for diving from ironwood and other tropical "
+               "hardwood, in operation since July 2012.",
+               "Ambai adalah kapal liveaboard sepanjang 32 meter yang dibangun khusus untuk diving dari kayu "
+               "besi dan kayu keras tropis lainnya, beroperasi sejak Juli 2012.")),
+            (L("How many guests and cabins does Ambai have?", "Berapa jumlah tamu dan kabin di Ambai?"),
+             L("Ambai accommodates 16 guests in 8 boutique cabins — 2 Sea View cabins on the upper deck and 6 "
+               "lower-deck cabins in double, double-plus-single or twin configuration — all with individually "
+               "controlled air conditioning and en-suite bathrooms with hot water.",
+               "Ambai menampung 16 tamu di 8 kabin butik — 2 kabin Sea View di dek atas dan 6 kabin dek bawah "
+               "dengan konfigurasi double, double-plus-single, atau twin — semuanya dilengkapi AC yang dapat "
+               "diatur sendiri dan kamar mandi en-suite dengan air panas.")),
+            (L("Can I charter the whole boat privately?", "Bisakah saya mencarter seluruh kapal secara privat?"),
+             L("Yes, full private charter is possible for clubs, families or photography groups, with group "
+               "discounts available from 8 guests.",
+               "Ya, private charter penuh dimungkinkan untuk klub, keluarga, atau grup fotografi, dengan diskon "
+               "grup tersedia mulai dari 8 tamu.")),
+            (L("Do solo travelers pay a supplement?", "Apakah traveler solo dikenakan biaya tambahan?"),
+             L("No supplement applies if you agree to share a cabin; cabins are assigned based on gender.",
+               "Tidak ada biaya tambahan jika bersedia berbagi kabin; kabin ditentukan berdasarkan gender.")),
+            (L("What destinations does Ambai cruise?", "Destinasi apa saja yang disinggahi Ambai?"),
+             L("Ambai runs liveaboard dive cruises through Halmahera (around 9 nights, departing Ternate) and "
+               "Raja Ampat (around 12 nights, departing Sorong).",
+               "Ambai menjalankan cruise liveaboard diving melintasi Halmahera (sekitar 9 malam, berangkat dari "
+               "Ternate) dan Raja Ampat (sekitar 12 malam, berangkat dari Sorong).")),
+            (L("What is included in the diving?", "Apa saja yang termasuk dalam diving?"),
+             L("All guided dives are included, with a maximum of 1 guide per 4 divers, aluminum 12-litre tanks, "
+               "weights, belts and Nitrox for certified Nitrox divers.",
+               "Semua dive dengan pemandu sudah termasuk, dengan maksimal 1 pemandu per 4 penyelam, tabung "
+               "aluminium 12 liter, beban, sabuk, dan Nitrox untuk penyelam bersertifikat Nitrox.")),
+            (L("Is there a minimum age to join?", "Apakah ada batas usia minimum untuk ikut?"),
+             L("Guests under 16 years old are welcome on a case-by-case basis — contact us to discuss.",
+               "Tamu di bawah 16 tahun dapat bergabung berdasarkan persetujuan kasus per kasus — hubungi kami "
+               "untuk mendiskusikannya.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": ["vessel-underway", "dinghy-archipelago", "landscape-view", "seascape-view",
+                    "dive-preparation", "restaurant", "outdoor-lounge", "kayaking", "the-chefs",
+                    "evening-beach"],
+    },
 }
