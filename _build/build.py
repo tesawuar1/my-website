@@ -402,7 +402,7 @@ def home(pg):
  <section class="sec" id="services">
   <div class="wrap"><div class="sec-head"><div><h2>{esc(t(H["services_title"]))}</h2><p>{esc(t(H["services_p"]))}</p></div>
    <div class="rail-ctl"><button type="button" data-rail="-1" aria-label="{esc(t(UI["prev"]))}">{CHEV_L}</button><button type="button" data-rail="1" aria-label="{esc(t(UI["next"]))}">{CHEV_R}</button></div></div></div>
-  <div class="rail" tabindex="0" aria-label="{esc(t(H["services_title"]))}">{services_index_block(pg)}</div>
+  <div class="rail rail-svc" tabindex="0" aria-label="{esc(t(H["services_title"]))}">{services_index_block(pg)}</div>
  </section>
 
  <section class="sec tight" id="packages">

@@ -554,7 +554,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .boat-reserve{margin-left:0;width:100%;text-align:center}
 }
 @media (max-width:600px){
-  body{font-size:15.5px}
+  body{font-size:14.5px}
   .wrap{width:calc(100% - 40px)}
   .grid.g2,.grid.g3,.grid.g4,.grid.pk{grid-template-columns:1fr}
   .grid{gap:48px}
@@ -566,9 +566,10 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .hero-copy .btns .btn{width:100%;max-width:320px}
   .page-hero{min-height:64vh}
   .enq-side{padding:34px 26px}
-  .rail{grid-auto-columns:64vw;gap:14px;padding:0 20px 8px;scroll-padding:0 20px}
-  .rail-ctl button{width:44px;height:44px}
-  .rail-ctl svg{width:16px;height:16px}
+  .rail{grid-auto-columns:56vw;gap:12px;padding:0 20px 8px;scroll-padding:0 20px}
+  .rail.rail-svc{grid-auto-columns:76vw}
+  .rail-ctl button{width:40px;height:40px}
+  .rail-ctl svg{width:15px;height:15px}
   .region summary{grid-template-columns:1fr auto;grid-template-areas:"pic chev" "txt txt";gap:14px 16px;padding:18px 20px}
   .region summary .bg{grid-area:pic;width:100%;height:120px}
   .region-txt{grid-area:txt}
@@ -577,50 +578,54 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .gallery-grid{grid-template-columns:repeat(2,1fr)}
   .cabin-row{grid-template-columns:1fr;gap:18px}
   .boat-infobar-row{flex-direction:column;align-items:flex-start;gap:18px}
-  .boat-side .boat-price-big{font-size:46px}
+  .boat-side .boat-price-big{font-size:40px}
 
   /* Smaller type scale: a phone screen is cramped at the desktop clamp minimums */
-  .sec,.why{padding:72px 0}
-  .sec-head{margin-bottom:40px}
-  h1,.hero-copy h1,.page-hero h1{font-size:clamp(32px,9vw,46px)}
-  html[lang="id"] .hero-copy h1{font-size:clamp(28px,8vw,38px)}
-  h2{font-size:clamp(26px,7vw,34px)}
-  h3{font-size:23px}
-  .hero-copy .tagline{font-size:16px;margin-top:20px}
-  .hero-copy .tagline-spaced{margin-top:32px}
-  .lead{font-size:16px}
-  .sec-head p{font-size:15.5px}
-  .why-grid h3{font-size:23px}
-  .item h3{font-size:26px}
-  .ed h3{font-size:21px}
-  .ed p{font-size:15px}
-  .svc-card h3{font-size:21px}
-  .fleet-info h3{font-size:19px}
+  .sec,.why{padding:56px 0}
+  .sec-head{margin-bottom:28px}
+  h1,.hero-copy h1,.page-hero h1{font-size:clamp(28px,9vw,40px)}
+  html[lang="id"] .hero-copy h1{font-size:clamp(25px,8vw,34px)}
+  h2{font-size:clamp(22px,7vw,28px)}
+  h3{font-size:20px}
+  .hero-copy .tagline{font-size:14.5px;margin-top:18px}
+  .hero-copy .tagline-spaced{margin-top:28px}
+  .lead{font-size:14.5px}
+  .sec-head p{font-size:14px}
+  .why-grid h3{font-size:19px}
+  .why-grid p{font-size:14px}
+  .item h3{font-size:22px}
+  .ed h3{font-size:19px}
+  .ed p{font-size:13.5px}
+  .fleet-info h3{font-size:17px}
+
+  /* Concierge services cards: bigger card, bolder title, tiny description (requested exception) */
+  .svc-card h3{font-size:26px;font-weight:700}
+  .svc-card p{font-size:12px}
 
   /* Same tightening pass, for every other page's own heading/body classes */
-  .pkg h2,.prose h2{font-size:clamp(24px,7vw,30px)}
-  .legal h2{font-size:26px}
-  .enq-side h2{font-size:26px}
-  .options h3{font-size:24px}
-  .region-txt h3{font-size:22px}
-  .legal-doc .prose h3{font-size:22px}
-  .legal-doc .prose h4{font-size:16px}
-  .dd-cols .dd-links a.sub{font-size:19px}
-  .offer-text .lead,.svc-intro p,.about-body .txt p:first-child{font-size:clamp(20px,6vw,24px)}
-  .prose p,.legal p,.about-body .txt p,.offer-text p:not(.lead),.steps li,.ticks li{font-size:15.5px}
-  .days b{font-size:22px}
-  .days p{font-size:16px}
-  .facts dd.price{font-size:26px}
-  .facts-text{font-size:21px}
-  .boat-infobar-row p{font-size:17px}
-  .boat-tabs a{padding:16px 14px;font-size:13.5px}
-  .boat-side-prices dd{font-size:18px}
-  .drawer summary{font-size:24px}
-  .table-wrap thead th{font-size:18px}
-  .boat-grid h2,.boat-full h2{font-size:26px}
-  .footer{font-size:15px;padding:72px 0 28px}
-  .f-crest .brand-word{font-size:22px}
-  .f-bottom{margin-top:48px}
+  .pkg h2,.prose h2{font-size:clamp(22px,7vw,26px)}
+  .legal h2{font-size:22px}
+  .enq-side h2{font-size:22px}
+  .options h3{font-size:20px}
+  .region-txt h3{font-size:19px}
+  .legal-doc .prose h3{font-size:19px}
+  .legal-doc .prose h4{font-size:15px}
+  .dd-cols .dd-links a.sub{font-size:17px}
+  .offer-text .lead,.svc-intro p,.about-body .txt p:first-child{font-size:clamp(18px,6vw,21px)}
+  .prose p,.legal p,.about-body .txt p,.offer-text p:not(.lead),.steps li,.ticks li{font-size:14px}
+  .days b{font-size:19px}
+  .days p{font-size:14.5px}
+  .facts dd.price{font-size:22px}
+  .facts-text{font-size:18px}
+  .boat-infobar-row p{font-size:15.5px}
+  .boat-tabs a{padding:13px 11px;font-size:12.5px}
+  .boat-side-prices dd{font-size:16px}
+  .drawer summary{font-size:21px}
+  .table-wrap thead th{font-size:16px}
+  .boat-grid h2,.boat-full h2{font-size:22px}
+  .footer{font-size:13.5px;padding:56px 0 22px}
+  .f-crest .brand-word{font-size:19px}
+  .f-bottom{margin-top:32px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
