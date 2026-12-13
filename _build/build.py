@@ -626,11 +626,18 @@ def boat_detail_sections(pg, slug, name, cat_name):
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
         f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))} · {esc(t(UI["min_nights"]).format(n=nights))}</span></dd></div>'
         for pname, when, price, nights in det["seasons"])
+    shared_html = ""
+    if det.get("shared_cabins"):
+        shared_rows = "".join(
+            f'<div><dt>{esc(t(name))}</dt><dd>{esc(price)}<span>{esc(t(UI["per_person_night"]))}</span></dd></div>'
+            for name, price in det["shared_cabins"])
+        shared_html = (f'<p class="label light boat-side-spec">{esc(t(UI["shared_cabin_title"]))}</p>'
+                        f'<dl class="boat-side-prices">{shared_rows}</dl>')
     side = (
         f'<aside class="boat-side"><p class="label light">{esc(t(UI["charter_price_title"]))}</p>'
         f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
         f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(UI["per_night"]))}</span></p>'
-        f'<dl class="boat-side-prices">{side_price_rows}</dl>'
+        f'<dl class="boat-side-prices">{side_price_rows}</dl>{shared_html}'
         f'<a class="btn btn-ivory" href="{enquiry}">{esc(t(UI["plan_now"]))}</a>'
         f'<a class="btn btn-line light" href="{wa}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a>'
         f'<p class="label light boat-side-spec">{esc(t(UI["technical_spec_title"]))}</p>'

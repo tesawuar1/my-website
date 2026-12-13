@@ -108,6 +108,8 @@ UI = {
     "fleet_up_to": L("Up to {n} guests", "Hingga {n} tamu"),
     "per_night": L("/ night", "/ malam"),
     "min_nights": L("min. {n} nights", "min. {n} malam"),
+    "shared_cabin_title": L("Shared Cabin Rates", "Tarif Kabin Berbagi"),
+    "per_person_night": L("/ person / night", "/ orang / malam"),
     "cabins_title": L("Cabins", "Kabin"),
     "facilities_title": L("Facilities & Toys", "Fasilitas & Wahana"),
     "gallery_title": L("Gallery", "Galeri"),

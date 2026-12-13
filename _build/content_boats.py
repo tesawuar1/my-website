@@ -51,6 +51,7 @@ BOAT_DETAILS = {
             (L("Dimension", "Dimensi"), "37 m x 8 m"),
             (L("Engine", "Mesin"), "Mitsubishi"),
             (L("Crew", "Kru"), "10"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter", "Private Charter")),
         ],
         "seasons": [
             (L("Peak Season", "Musim Puncak"), L("Jul – Aug", "Jul – Agu"), "USD 8,500", 4),
@@ -255,10 +256,14 @@ BOAT_DETAILS = {
             (L("Engine", "Mesin"), "2 x Caterpillar 1,300 Bhp"),
             (L("Cruising Speed", "Kecepatan Jelajah"), "10 Knots"),
             (L("Crew", "Kru"), "22"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter & Shared Cabins", "Private Charter & Shared Cabin")),
         ],
         "seasons": [
-            (L("2026 Rate", "Tarif 2026"), "", "USD 22,000", 7),
-            (L("2027 Rate", "Tarif 2027"), "", "USD 25,000", 7),
+            (L("Private Charter", "Private Charter"), "", "USD 25,000", 7),
+        ],
+        "shared_cabins": [
+            (L("Komodo National Park", "Taman Nasional Komodo"), "USD 1,300++"),
+            (L("Raja Ampat", "Raja Ampat"), "USD 1,400++"),
         ],
         "faq": [
             (L("What's included in the charter?", "Apa saja yang termasuk dalam charter?"),
@@ -280,10 +285,10 @@ BOAT_DETAILS = {
                "Ampat, dan Halmahera.")),
             (L("Can I book a single cabin instead of the whole yacht?",
                "Bisakah saya memesan satu kabin saja, bukan seluruh kapal?"),
-             L("Yes — shared cabins are sold per person on select sailings, from USD 1,300+ per person per night to "
-               "Komodo National Park or USD 1,400+ to Raja Ampat; contact us for current rates.",
-               "Bisa — kabin berbagi dijual per orang pada pelayaran tertentu, mulai USD 1.300+ per orang per malam "
-               "ke Taman Nasional Komodo atau USD 1.400+ ke Raja Ampat; hubungi kami untuk tarif terkini.")),
+             L("Yes — shared cabins are sold per person on select sailings to Komodo National Park and Raja Ampat; "
+               "see Shared Cabin Rates in the Charter Price card, or contact us for availability.",
+               "Bisa — kabin berbagi dijual per orang pada pelayaran tertentu ke Taman Nasional Komodo dan Raja "
+               "Ampat; lihat Tarif Kabin Berbagi di kartu Harga Charter, atau hubungi kami untuk ketersediaan.")),
             (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
              L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
                "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
