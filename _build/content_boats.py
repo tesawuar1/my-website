@@ -212,7 +212,7 @@ BOAT_DETAILS = {
                   "berdasarkan harga yang berlaku untuk tanggal baru, jika diperlukan."),
             ],
         },
-        "gallery": [f"{i:02d}" for i in range(1, 21)],
+        "gallery": [f"{i:02d}" for i in [1, 2, 3, 4, 5, 6, 12, 13, 14, 18, 19, 20]],
     },
     "kailana-premier": {
         "crew": "22",
@@ -334,12 +334,10 @@ BOAT_DETAILS = {
             L("Alcoholic drinks", "Minuman beralkohol"),
             L("Additional spa treatments", "Perawatan spa tambahan"),
         ],
-        "gallery": ["maindeck-single", "maindeck-king", "sundeck-dining-day", "sundeck-dining-sunset", "spa-room",
+        "gallery": ["sundeck-dining-day", "sundeck-dining-sunset", "spa-room",
                     "bar-closeup", "lounge-bar-dining", "deck-lounge-view", "beach-dinner", "pool-aerial",
                     "chess-lounge", "pool-aerial-jump", "jacuzzi-deck", "kayaking", "aerial-top-view",
-                    "exterior-side", "aerial-deck-pool",
-                    "master-lounge", "master-bed", "junior-lounge", "suite-twin-1", "master-bath-1", "junior-twin",
-                    "suite-twin-2", "junior-closet", "master-bath-2", "junior-bath", "suite-bath"],
+                    "exterior-side", "aerial-deck-pool"],
     },
     "celestia": {
         "crew": "17",
@@ -671,11 +669,7 @@ BOAT_DETAILS = {
         "gallery": ["vessel-1", "vessel-2", "exterior-1", "exterior-2", "exterior-3", "exterior-4",
                     "lifestyle-sunbathe", "lifestyle-bowsprit", "sundeck-lounge", "beach-umbrella",
                     "beach-ceremony", "beach-dinner", "beach-massage", "snorkel-jellyfish",
-                    "activities-paddleboard", "dive-briefing",
-                    "master-1", "master-2", "master-3", "master-4", "master-5",
-                    "owners-1", "owners-2", "owners-3", "owners-bath-1", "owners-bath-2", "owners-terrace",
-                    "deluxe-queen-1", "deluxe-queen-bath",
-                    "deluxe-twin-1", "deluxe-twin-2", "deluxe-twin-3", "deluxe-twin-4"],
+                    "activities-paddleboard", "dive-briefing"],
     },
     "anne-bonny": {
         "crew": "10",
@@ -941,8 +935,148 @@ BOAT_DETAILS = {
               "Hal lain yang tidak tercantum dalam Termasuk di atas"),
         ],
         "gallery": ["sailing", "friends", "deck", "dining-hammocks", "lounge-view", "hammock-view", "view",
-                    "speedboat", "movie-night", "beach-02", "beach-03", "rain", "dive-seahorse",
-                    "master-cabin", "master-cabin-2", "double-cabin-2", "double-cabin-3", "double-cabins",
-                    "bathroom", "bathroom-2"],
+                    "speedboat", "movie-night", "beach-02", "beach-03", "rain", "dive-seahorse"],
+    },
+    "the-oracle": {
+        "crew": "10",
+        "destination": L("Komodo National Park & Raja Ampat", "Taman Nasional Komodo & Raja Ampat"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "The Oracle is a custom-built 35-metre Phinisi yacht launched in 2019 and carefully designed by her "
+            "Blue Karma hotelier owners, evoking Indonesian heritage through locally sourced wood and traditional "
+            "boatbuilding methods. Suited for a maximum of 6 guests across three en-suite, air-conditioned cabins "
+            "and cared for by a crew of 10, she is available exclusively for private charter — an intimate choice "
+            "for families, couples or a close group of friends.",
+            "The Oracle adalah kapal Phinisi custom sepanjang 35 meter yang diluncurkan pada tahun 2019 dan "
+            "dirancang dengan cermat oleh pemiliknya yang juga hotelier Blue Karma, menghadirkan warisan Indonesia "
+            "lewat kayu yang bersumber lokal dan metode pembuatan kapal tradisional. Cocok untuk maksimal 6 tamu "
+            "di tiga kabin en-suite ber-AC, dirawat oleh kru berjumlah 10 orang, dan tersedia eksklusif untuk "
+            "private charter — pilihan yang intim untuk keluarga, pasangan, atau kelompok kecil teman."),
+        "facilities_short": L(
+            "An indoor lounge with entertainment system, spacious outdoor decks with sunbeds, indoor and alfresco "
+            "dining spaces, panoramic ocean-view windows, an onboard projector and sound system, spa and massage "
+            "services, a 6-metre speedboat for transfers and excursions, and a full range of water sports "
+            "equipment — diving, snorkelling, kayaking and paddleboarding — plus Wi-Fi when in range.",
+            "Lounge indoor dengan sistem hiburan, dek outdoor yang luas dengan sunbed, ruang makan indoor dan "
+            "alfresco, jendela panorama menghadap laut, proyektor dan sound system di kapal, layanan spa dan "
+            "pijat, speedboat 6 meter untuk transfer dan ekskursi, serta peralatan olahraga air lengkap — diving, "
+            "snorkeling, kayak, dan paddleboard — ditambah Wi-Fi ketika berada dalam jangkauan."),
+        "cabins": [
+            {"photos": ["luxe-bed", "luxe-shower"],
+             "name": L("Luxe Cabin", "Kabin Luxe"), "count": 1,
+             "features": [L("King Bed with Premium Swiss Bedding", "Ranjang King dengan Linen Swiss Premium"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Air-Conditioned", "Dilengkapi AC"),
+                          L("Eco-Friendly Amenities", "Amenities Ramah Lingkungan")]},
+            {"photos": ["master-bed", "master-bath-1", "master-bath-2"],
+             "name": L("Master Cabin", "Kabin Master"), "count": 2,
+             "features": [L("King Bed with Premium Latex Mattress", "Ranjang King dengan Kasur Latex Premium"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Air-Conditioned", "Dilengkapi AC"),
+                          L("Eco-Friendly Amenities", "Amenities Ramah Lingkungan")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Luxury Phinisi Yacht", "Kapal Phinisi Mewah")),
+            (L("Dimension", "Dimensi"), "35 m x 7.5 m"),
+            (L("Draft", "Draft"), "3.5 m"),
+            (L("Engine", "Mesin"), "Yuchai 420 HP"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "12 Knots"),
+            (L("Crew", "Kru"), "10"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("Komodo", "Komodo"), "", "USD 6,250", None),
+            (L("Raja Ampat & Other Destinations", "Raja Ampat & Destinasi Lainnya"), "", "USD 6,850", None),
+        ],
+        "vat_percent": 11,
+        "faq": [
+            (L("What is The Oracle?", "Apa itu The Oracle?"),
+             L("The Oracle is a custom-built 35-metre Phinisi yacht launched in 2019 by her Blue Karma hotelier "
+               "owners, blending traditional Indonesian boatbuilding with a refined, sustainable design "
+               "philosophy.",
+               "The Oracle adalah kapal Phinisi custom sepanjang 35 meter yang diluncurkan pada tahun 2019 oleh "
+               "pemiliknya yang juga hotelier Blue Karma, memadukan pembuatan kapal tradisional Indonesia dengan "
+               "filosofi desain yang elegan dan berkelanjutan.")),
+            (L("How many guests can The Oracle accommodate?", "Berapa jumlah tamu yang dapat ditampung The Oracle?"),
+             L("The Oracle welcomes up to 6 guests across three en-suite, air-conditioned cabins — 2 Master "
+               "Cabins and 1 Luxe Cabin.",
+               "The Oracle menampung hingga 6 tamu di tiga kabin en-suite yang ber-AC — 2 Kabin Master dan 1 "
+               "Kabin Luxe.")),
+            (L("What is the cabin configuration?", "Bagaimana konfigurasi kabinnya?"),
+             L("The Oracle features 2 Master Cabins with king-size beds on premium latex mattresses, and 1 Luxe "
+               "Cabin with a king-size bed and premium Swiss bedding. All three cabins have private en-suite "
+               "bathrooms, air conditioning and eco-friendly amenities.",
+               "The Oracle memiliki 2 Kabin Master dengan ranjang king berkasur latex premium, dan 1 Kabin Luxe "
+               "dengan ranjang king berlinen Swiss premium. Ketiga kabin memiliki kamar mandi en-suite pribadi, "
+               "AC, dan amenities ramah lingkungan.")),
+            (L("Who is The Oracle best suited for?", "The Oracle paling cocok untuk siapa?"),
+             L("The Oracle is ideal for families, couples and close groups of friends seeking a private and "
+               "refined space at sea.",
+               "The Oracle ideal untuk keluarga, pasangan, dan kelompok kecil teman yang mencari ruang pribadi "
+               "dan elegan di laut.")),
+            (L("Is The Oracle available for shared trips?", "Apakah The Oracle tersedia untuk perjalanan berbagi (shared trip)?"),
+             L("No. The Oracle is available only for private charter.",
+               "Tidak. The Oracle hanya tersedia untuk private charter.")),
+            (L("Which destinations does The Oracle visit?", "Destinasi apa saja yang disinggahi The Oracle?"),
+             L("The Oracle cruises Komodo National Park and Raja Ampat.",
+               "The Oracle berlayar ke Taman Nasional Komodo dan Raja Ampat.")),
+            (L("How many crew members are onboard?", "Berapa jumlah kru di kapal?"),
+             L("A professional crew of 10 is onboard, including a Cruise Director, Captain, Executive Chef, Spa "
+               "Therapist, Service Crew and Engineers.",
+               "Kru profesional berjumlah 10 orang berada di kapal, termasuk Cruise Director, Kapten, Executive "
+               "Chef, Terapis Spa, Service Crew, dan Engineer.")),
+            (L("What water activities are available?", "Aktivitas air apa saja yang tersedia?"),
+             L("Guests can enjoy scuba diving (for certified divers), snorkelling, stand-up paddleboarding and "
+               "sea kayaking, plus speedboat rides, using The Oracle's 6-metre, 150 HP speedboat.",
+               "Tamu dapat menikmati scuba diving (untuk penyelam bersertifikat), snorkeling, stand-up "
+               "paddleboard, dan sea kayak, serta speedboat rides, menggunakan speedboat The Oracle berukuran 6 "
+               "meter dan 150 HP.")),
+            (L("Is massage or spa treatment available?", "Apakah perawatan pijat atau spa tersedia?"),
+             L("Yes. Up to two massage sessions per day can be proposed by the onboard spa therapist.",
+               "Ya. Hingga dua sesi pijat per hari dapat diusulkan oleh terapis spa di kapal.")),
+            (L("Is Wi-Fi available onboard?", "Apakah Wi-Fi tersedia di kapal?"),
+             L("Yes, Wi-Fi is available when in range.", "Ya, Wi-Fi tersedia ketika berada dalam jangkauan.")),
+            (L("Are national park fees included?", "Apakah biaya taman nasional termasuk?"),
+             L("Yes. National park fees are included in the charter price.",
+               "Ya. Biaya taman nasional sudah termasuk dalam harga charter.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "inclusions": [
+            L("Luxury accommodation for 4–6 guests", "Akomodasi mewah untuk 4–6 tamu"),
+            L("All gourmet meals, refreshments and non-alcoholic beverages",
+              "Semua hidangan gourmet, refreshment, dan minuman non-alkohol"),
+            L("Land transfers to and from port", "Transfer darat dari dan ke pelabuhan"),
+            L("National Park fees", "Biaya Taman Nasional"),
+            (L("Professional crew of 10", "Kru profesional berjumlah 10 orang"),
+             [L("Cruise Director", "Cruise Director"), L("Captain", "Kapten"), L("Executive Chef", "Executive Chef"),
+              L("Spa Therapist", "Terapis Spa"), L("Service Crew", "Service Crew"), L("Engineers", "Engineer")]),
+            L("Activities and use of all water sports equipment, including scuba diving, snorkelling, stand-up "
+              "paddleboards, sea kayaks and speedboat rides",
+              "Aktivitas dan penggunaan seluruh peralatan olahraga air, termasuk scuba diving, snorkeling, "
+              "stand-up paddleboard, sea kayak, dan speedboat rides"),
+            L("All land excursions, including community visits, national park tours, trekking, island hopping "
+              "and beach picnic setups",
+              "Semua ekskursi darat, termasuk kunjungan komunitas, tur taman nasional, trekking, island hopping, "
+              "dan beach picnic setup"),
+            L("Diving for certified divers", "Diving untuk penyelam bersertifikat"),
+            L("Massage treatment (up to 2 per day, proposed by the therapist)",
+              "Perawatan pijat (hingga 2 kali per hari, diusulkan oleh terapis)"),
+        ],
+        "exclusions": [
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("PADI dive certification courses", "Kursus sertifikasi diving PADI"),
+            L("Travel and dive insurance", "Asuransi perjalanan dan diving"),
+            L("Repositioning fees, where applicable (one-way trips or trips starting away from the seasonal home "
+              "port)",
+              "Biaya repositioning, bila berlaku (trip satu arah atau trip yang dimulai jauh dari home port "
+              "musiman)"),
+            L("Crew gratuities", "Gratuitas kru"),
+            L("Anything not listed in the Inclusions mentioned above",
+              "Hal lain yang tidak tercantum dalam Termasuk di atas"),
+        ],
+        "gallery": ["aerial-vessel", "exterior-deck", "lounge-bar", "dining-aerial", "dining-closeup", "family",
+                    "yoga", "wakeboard", "kayaking", "massage"],
     },
 }
