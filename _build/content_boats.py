@@ -213,4 +213,116 @@ BOAT_DETAILS = {
         },
         "gallery": [f"{i:02d}" for i in range(1, 21)],
     },
+    "kailana-premier": {
+        "crew": "22",
+        "destination": L("Komodo & Raja Ampat", "Komodo & Raja Ampat"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Kailana Premier is a 40-metre luxury expedition yacht, rebuilt over three years from a rugged "
+            "ex-oil-and-gas vessel into a refined sanctuary spanning four decks. Spacious, hotel-inspired interiors "
+            "blend Indonesian craft with modern comfort, with room for up to 19 guests and 2 children across 8 "
+            "private-balcony suites plus 2 bonus main-deck cabins, cared for by a crew of 22.",
+            "Kailana Premier adalah kapal ekspedisi mewah sepanjang 40 meter, dibangun ulang selama tiga tahun dari "
+            "kapal eks migas yang tangguh menjadi tempat berlindung yang elegan di empat dek. Interior yang luas "
+            "bergaya hotel memadukan kerajinan Indonesia dengan kenyamanan modern, menampung hingga 19 tamu dan 2 "
+            "anak di 8 suite berbalkon pribadi ditambah 2 kabin bonus di dek utama, dirawat oleh 22 kru."),
+        "facilities_short": L(
+            "A dedicated spa, jacuzzi, floating sea pool and cardio room, a karaoke setup and a camera room/library, "
+            "plus high-speed Starlink Wi-Fi throughout. Days on the water come with 3 tenders, dive equipment and "
+            "Nitrox, kayaks, paddleboards, wakeboards and fishing gear, with a beach club and BBQ setup at selected "
+            "locations.",
+            "Spa khusus, jacuzzi, floating sea pool, dan ruang kardio, perangkat karaoke serta camera room/library, "
+            "ditambah Starlink Wi-Fi berkecepatan tinggi di seluruh kapal. Hari-hari di laut dilengkapi 3 tender, "
+            "peralatan diving dan Nitrox, kayak, paddleboard, wakeboard, dan alat pancing, serta beach club dan "
+            "BBQ setup di lokasi-lokasi terpilih."),
+        "cabins": [
+            {"photos": ["master-lounge", "master-bed", "master-bath-1", "master-bath-2"],
+             "name": L("Master Suite – Rinjani & Banda Api", "Master Suite – Rinjani & Banda Api"), "count": 2,
+             "features": [L("King Bed", "Ranjang King"), L("Private Balcony", "Balkon Pribadi"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Panoramic View", "Pemandangan Panorama")]},
+            {"photos": ["junior-lounge", "junior-twin", "junior-closet", "junior-bath"],
+             "name": L("Junior Suite – Gamala & Agung Junior", "Junior Suite – Gamala & Agung Junior"), "count": 2,
+             "features": [L("King Bed + Daybed", "Ranjang King + Daybed"), L("Private Balcony", "Balkon Pribadi"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["suite-twin-1", "suite-twin-2", "suite-bath"],
+             "name": L("Suite – Kelimutu, Ijen, Misool & Tambora", "Suite – Kelimutu, Ijen, Misool & Tambora"), "count": 4,
+             "features": [L("Convertible Double-to-King", "Ranjang Double-ke-King"), L("Private Balcony", "Balkon Pribadi"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Motor Yacht", "Motor Yacht")),
+            (L("Dimension", "Dimensi"), "40 m x 11.5 m"),
+            (L("Engine", "Mesin"), "2 x Caterpillar 1,300 Bhp"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "10 Knots"),
+            (L("Crew", "Kru"), "22"),
+        ],
+        "seasons": [
+            (L("2026 Rate", "Tarif 2026"), "", "USD 22,000", 7),
+            (L("2027 Rate", "Tarif 2027"), "", "USD 25,000", 7),
+        ],
+        "faq": [
+            (L("What's included in the charter?", "Apa saja yang termasuk dalam charter?"),
+             L("Full crew, all-inclusive dining and drinks (including local beer), use of all 3 tenders and water "
+               "toys, diving and snorkelling with Nitrox, 4 hours of massage per day, and all national park fees "
+               "and vessel permits.",
+               "Kru lengkap, semua hidangan dan minuman (termasuk bir lokal), penggunaan 3 tender dan wahana air, "
+               "diving dan snorkeling dengan Nitrox, 4 jam pijat per hari, serta semua biaya taman nasional dan "
+               "izin kapal.")),
+            (L("How many guests can Kailana accommodate?", "Berapa jumlah tamu yang dapat ditampung Kailana?"),
+             L("Up to 19 guests and 2 children across 8 private-balcony suites, plus 2 bonus main-deck cabins.",
+               "Hingga 19 tamu dan 2 anak di 8 suite berbalkon pribadi, ditambah 2 kabin bonus di dek utama.")),
+            (L("Are the cabins air-conditioned?", "Apakah kabin dilengkapi AC?"),
+             L("Yes, all cabins are fully air-conditioned.", "Ya, semua kabin sudah dilengkapi AC.")),
+            (L("What destinations does Kailana visit?", "Destinasi apa saja yang disinggahi Kailana?"),
+             L("Komodo National Park and the Lesser Sunda Islands, with extended voyages to the Banda Sea, Raja "
+               "Ampat and Halmahera.",
+               "Taman Nasional Komodo dan Kepulauan Nusa Tenggara, dengan pelayaran lanjutan ke Laut Banda, Raja "
+               "Ampat, dan Halmahera.")),
+            (L("Can I book a single cabin instead of the whole yacht?",
+               "Bisakah saya memesan satu kabin saja, bukan seluruh kapal?"),
+             L("Yes — shared cabins are sold per person on select sailings, from USD 1,300+ per person per night to "
+               "Komodo National Park or USD 1,400+ to Raja Ampat; contact us for current rates.",
+               "Bisa — kabin berbagi dijual per orang pada pelayaran tertentu, mulai USD 1.300+ per orang per malam "
+               "ke Taman Nasional Komodo atau USD 1.400+ ke Raja Ampat; hubungi kami untuk tarif terkini.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "inclusions": [
+            L("Pick up and transfers to and from the airport/hotel", "Penjemputan dan transfer dari/ke bandara-hotel"),
+            L("Full charter of the vessel, including all supporting equipment, facilities, and crew",
+              "Charter penuh kapal, termasuk seluruh peralatan pendukung, fasilitas, dan kru"),
+            L("Accommodation for up to 19 guests and 2 children in 8 spacious en-suite cabins, plus 2 bonus cabins",
+              "Akomodasi untuk hingga 19 tamu dan 2 anak di 8 kabin en-suite yang luas, ditambah 2 kabin bonus"),
+            L("All-inclusive dining, snacks, beverages, and local beer (Bintang)",
+              "Hidangan, camilan, minuman, dan bir lokal (Bintang) all-inclusive"),
+            L("Use of all 3 tender boats/skiffs", "Penggunaan ketiga tender/skiff"),
+            (L("Use of all available water sports equipment and toys on board, within permitted areas/zones",
+               "Penggunaan seluruh peralatan dan wahana olahraga air yang tersedia, dalam area/zona yang diizinkan"),
+             [L("Wakeboards", "Wakeboard"), L("Stand-up paddleboards", "Stand-up paddleboard"),
+              L("Sea kayaks", "Sea kayak"), L("Floating platforms and more", "Floating platform dan lainnya")]),
+            L("Diving and snorkelling, including related equipment, air fills, and Nitrox fills",
+              "Diving dan snorkeling, termasuk peralatan terkait, isi ulang udara, dan isi ulang Nitrox"),
+            L("Gym equipment on board, including cardio machines and yoga mats",
+              "Peralatan gym di kapal, termasuk mesin kardio dan matras yoga"),
+            L("Dive guides/instructors", "Pemandu/instruktur diving"),
+            L("Starlink Internet and Wi-Fi", "Internet dan Wi-Fi Starlink"),
+            L("4 hours of massage per day", "4 jam pijat per hari"),
+            L("All national park entry fees, vessel permits and clearances",
+              "Semua biaya masuk taman nasional, izin, dan clearance kapal"),
+        ],
+        "exclusions": [
+            L("12% Government VAT tax", "Pajak PPN Pemerintah 12%"),
+            L("Crew gratuities, entirely at the guest's discretion (customary gratuity is 10% of the trip charter rate)",
+              "Gratuitas kru, sepenuhnya atas kebijakan tamu (gratuitas yang umum adalah 10% dari tarif charter)"),
+            L("Any costs arising from situations beyond our control, including flight cancellations or delays",
+              "Biaya apa pun akibat situasi di luar kendali kami, termasuk pembatalan atau keterlambatan penerbangan"),
+            L("Personal travel insurance and dive insurance (required for divers)",
+              "Asuransi perjalanan pribadi dan asuransi diving (wajib untuk penyelam)"),
+            L("Alcoholic drinks", "Minuman beralkohol"),
+            L("Additional spa treatments", "Perawatan spa tambahan"),
+        ],
+        "gallery": ["master-lounge", "master-bed", "junior-lounge", "suite-twin-1", "master-bath-1", "junior-twin",
+                    "suite-twin-2", "junior-closet", "master-bath-2", "junior-bath", "suite-bath"],
+    },
 }
