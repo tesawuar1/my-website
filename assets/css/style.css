@@ -381,6 +381,12 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .boat-full:last-child{border-bottom:0}
 .boat-full h2{font-size:clamp(28px,2.4vw,36px);margin-bottom:36px}
 
+.contract-toggle{display:inline-flex;gap:2px;margin-bottom:36px;border:1px solid var(--line-d);border-radius:999px;padding:4px}
+.contract-toggle-btn{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+  padding:11px 24px;border-radius:999px;background:none;border:none;color:rgba(244,240,227,.6);cursor:pointer;transition:background .2s,color .2s}
+.contract-toggle-btn:hover{color:var(--ivory)}
+.contract-toggle-btn.on{background:var(--brass-l);color:var(--forest)}
+.contract-panel[hidden]{display:none}
 .contract-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px 80px}
 .contract-grid>div{padding-top:24px;border-top:1px solid var(--line-d)}
 .contract-grid h3{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-l);margin-bottom:24px}

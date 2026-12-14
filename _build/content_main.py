@@ -132,6 +132,8 @@ UI = {
     "details_title": L("Details", "Detail"),
     "inclusions_title": L("Inclusions", "Termasuk"),
     "exclusions_title": L("Exclusions", "Tidak Termasuk"),
+    "contract_private_tab": L("Private Charter", "Charter Pribadi"),
+    "contract_sharing_tab": L("Sharing Voyage", "Sharing Voyage"),
     "equipment_title": L("Onboard Equipment & Amenities", "Peralatan & Fasilitas di Kapal"),
     "cancellation_title": L("Cancellation Conditions", "Ketentuan Pembatalan"),
 }

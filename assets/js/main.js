@@ -171,6 +171,19 @@
     document.querySelectorAll(".boat-dark section[id]").forEach(function (s) { bio.observe(s); });
   }
 
+  /* Boat charter page: Private/Sharing inclusion-exclusion toggle */
+  document.querySelectorAll(".contract-toggle").forEach(function (toggle) {
+    var btns = Array.prototype.slice.call(toggle.querySelectorAll(".contract-toggle-btn"));
+    var panels = Array.prototype.slice.call(toggle.parentNode.querySelectorAll(".contract-panel"));
+    btns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var key = btn.getAttribute("data-contract");
+        btns.forEach(function (b) { b.classList.toggle("on", b === btn); });
+        panels.forEach(function (p) { p.hidden = p.getAttribute("data-contract-panel") !== key; });
+      });
+    });
+  });
+
   /* Cabin photo sliders */
   document.querySelectorAll(".cabin-slider").forEach(function (slider) {
     var slides = Array.prototype.slice.call(slider.querySelectorAll(".cabin-slide"));

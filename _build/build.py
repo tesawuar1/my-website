@@ -675,12 +675,27 @@ def boat_detail_sections(pg, slug, name, cat_name):
         return "".join(parts)
 
     details_section = ""
-    if det.get("inclusions") or det.get("exclusions"):
-        contract_html = (
-            f'<div class="contract-grid">'
-            f'<div><h3>{esc(t(UI["inclusions_title"]))}</h3><ol class="contract-list">{contract_items(det.get("inclusions", []))}</ol></div>'
-            f'<div><h3>{esc(t(UI["exclusions_title"]))}</h3><ol class="contract-list">{contract_items(det.get("exclusions", []))}</ol></div>'
-            f'</div>')
+    if det.get("inclusions") or det.get("exclusions") or det.get("exclusions_private") or det.get("exclusions_sharing"):
+        inclusions_html = (f'<div><h3>{esc(t(UI["inclusions_title"]))}</h3>'
+                            f'<ol class="contract-list">{contract_items(det.get("inclusions", []))}</ol></div>')
+        if det.get("exclusions_private") or det.get("exclusions_sharing"):
+            toggle_html = (
+                f'<div class="contract-toggle" role="tablist">'
+                f'<button type="button" class="contract-toggle-btn on" data-contract="private">{esc(t(UI["contract_private_tab"]))}</button>'
+                f'<button type="button" class="contract-toggle-btn" data-contract="sharing">{esc(t(UI["contract_sharing_tab"]))}</button>'
+                f'</div>')
+            panels_html = "".join(
+                f'<div class="contract-panel" data-contract-panel="{key}"{"" if key == "private" else " hidden"}>'
+                f'<div class="contract-grid">{inclusions_html}'
+                f'<div><h3>{esc(t(UI["exclusions_title"]))}</h3>'
+                f'<ol class="contract-list">{contract_items(det.get(f"exclusions_{key}", []))}</ol></div></div></div>'
+                for key in ("private", "sharing"))
+            contract_html = toggle_html + panels_html
+        else:
+            contract_html = (
+                f'<div class="contract-grid">{inclusions_html}'
+                f'<div><h3>{esc(t(UI["exclusions_title"]))}</h3><ol class="contract-list">{contract_items(det.get("exclusions", []))}</ol></div>'
+                f'</div>')
         details_section = (f'<section id="details" class="boat-full"><div class="wrap">'
                             f'<h2>{esc(t(UI["details_title"]))}</h2>{contract_html}'
                             f'</div></section>')
