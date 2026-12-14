@@ -2337,4 +2337,171 @@ BOAT_DETAILS = {
         "gallery": ["vessel-sailing", "vessel-hull", "sun-deck", "dining-bow", "dining-indoor",
                     "komodo-dragon", "sea-turtle", "kalong-sunset"],
     },
+    "malca": {
+        "destination": L("Komodo National Park", "Taman Nasional Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Malca is a 30-metre VIP-class phinisi built from iron wood and teak, owned outright and crewed by "
+            "Komodo Luxury, an operator founded in Labuan Bajo in 2015 and part of Juara Holding Group. She has "
+            "seven en-suite cabins across six cabin types for up to 21 guests, and can be booked either by the "
+            "cabin on fixed 3D2N shared departures or as a private charter of the whole boat for 2D1N to 7D6N "
+            "on your own dates.",
+            "Malca adalah phinisi kelas VIP sepanjang 30 meter yang dibangun dari kayu besi dan jati, dimiliki "
+            "dan dikru sepenuhnya oleh Komodo Luxury, operator yang didirikan di Labuan Bajo pada tahun 2015 dan "
+            "bagian dari Juara Holding Group. Ia memiliki tujuh kabin en-suite dalam enam tipe kabin untuk "
+            "hingga 21 tamu, dan dapat dipesan per kabin pada keberangkatan bersama 3D2N terjadwal, atau sebagai "
+            "charter pribadi seluruh kapal selama 2D1N hingga 7D6N sesuai tanggal Anda sendiri."),
+        "facilities_short": L(
+            "Between anchorages, guests find a jacuzzi open to the ocean on the upper deck, a sunroof deck "
+            "looking out over the bow, a shaded relax area, and an indoor lounge with panoramic windows for "
+            "dining on windy afternoons. Every booking includes raw drone and camera documentation of the trip.",
+            "Di antara titik labuh, tamu menikmati jacuzzi yang menghadap langsung ke laut di dek atas, dek "
+            "sunroof yang menghadap haluan, area relaksasi teduh, dan lounge dalam dengan jendela panorama "
+            "untuk bersantap di sore yang berangin. Setiap pemesanan sudah termasuk dokumentasi drone dan "
+            "kamera mentah dari perjalanan."),
+        "cabins": [
+            {"photos": ["cabin-master-1"],
+             "name": L("Master Ocean View", "Master Ocean View"), "count": 1,
+             "features": [L("Double Bed", "Kasur Double"), L("Private Balcony", "Balkon Pribadi"),
+                          L("Sleeps up to 4", "Hingga 4 Orang"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-deluxe-1"],
+             "name": L("Deluxe Ocean View", "Deluxe Ocean View"), "count": 1,
+             "features": [L("Double Bed", "Kasur Double"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-superior-1"],
+             "name": L("Superior Ocean View", "Superior Ocean View"), "count": 1,
+             "features": [L("Double Bed", "Kasur Double"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-double-1"],
+             "name": L("Double Room", "Double Room"), "count": 2,
+             "features": [L("Double Bed", "Kasur Double"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-quad-1"],
+             "name": L("Quad Room Ocean View", "Quad Room Ocean View"), "count": 1,
+             "features": [L("Double Bunk Bed", "Kasur Susun Double"), L("Sleeps up to 4", "Hingga 4 Orang"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-triple-1"],
+             "name": L("Triple Room", "Triple Room"), "count": 1,
+             "features": [L("Single Bunk Beds", "Kasur Susun Single"), L("Sleeps up to 3", "Hingga 3 Orang"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
+            (L("Dimension", "Dimensi"), "30 m x 5,1 m"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("15 to 16 knots", "15 hingga 16 knot")),
+            (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
+            (L("Home Port", "Pelabuhan Asal"), L("Labuan Bajo, Flores", "Labuan Bajo, Flores")),
+        ],
+        "seasons": [
+            (L("Private Charter, Whole Boat (2D1N), 1-12 Guests", "Charter Pribadi, Seluruh Kapal (2D1N), 1-12 Tamu"),
+             "", "USD 5,300", 1),
+        ],
+        "charter_notes": [
+            (L("Private Charter (2D1N), 13-18 Guests", "Charter Pribadi (2D1N), 13-18 Tamu"), "USD 6,000"),
+            (L("Private Charter (3D2N), 1-12 Guests", "Charter Pribadi (3D2N), 1-12 Tamu"), "USD 6,000"),
+            (L("Private Charter (3D2N), 13-18 Guests", "Charter Pribadi (3D2N), 13-18 Tamu"), "USD 6,700"),
+            (L("Private Charter (4D3N), 1-12 Guests", "Charter Pribadi (4D3N), 1-12 Tamu"), "USD 9,000"),
+            (L("Private Charter (4D3N), 13-18 Guests", "Charter Pribadi (4D3N), 13-18 Tamu"), "USD 10,050"),
+            (L("Open Trip, Triple Room, per Person (3D2N)", "Open Trip, Triple Room, per Orang (3D2N)"),
+             "USD 300"),
+            (L("Open Trip, Quad Room Ocean View, per Person (3D2N)",
+               "Open Trip, Quad Room Ocean View, per Orang (3D2N)"), "USD 330"),
+            (L("Open Trip, Double Room, per Person (3D2N)", "Open Trip, Double Room, per Orang (3D2N)"),
+             "USD 400"),
+            (L("Open Trip, Superior Ocean View, per Person (3D2N)",
+               "Open Trip, Superior Ocean View, per Orang (3D2N)"), "USD 450"),
+            (L("Open Trip, Deluxe Ocean View, per Person (3D2N)",
+               "Open Trip, Deluxe Ocean View, per Orang (3D2N)"), "USD 500"),
+            (L("Open Trip, Master Ocean View, per Person (3D2N)",
+               "Open Trip, Master Ocean View, per Orang (3D2N)"), "USD 580"),
+        ],
+        "price_note": L(
+            "Private Charter rates shown are the total package price for the whole boat, excluding Komodo "
+            "National Park fees; groups above 18 guests add a per-guest surcharge that varies by voyage length, "
+            "and 5D4N to 7D6N rates are available on request. Open Trip rates are the headline per-person fare "
+            "for each cabin type on the published 3D2N shared departure (Friday to Sunday, or Monday to "
+            "Wednesday); the exact per-person rate depends on how many guests share the cabin, so confirm the "
+            "final figure with the booking desk. A deposit secures every booking and the balance is due 30 days "
+            "before departure.",
+            "Tarif Charter Pribadi yang ditampilkan adalah harga paket total untuk seluruh kapal, belum termasuk "
+            "biaya Taman Nasional Komodo; grup di atas 18 tamu dikenakan biaya tambahan per tamu yang bervariasi "
+            "menurut lama perjalanan, dan tarif 5D4N hingga 7D6N tersedia atas permintaan. Tarif Open Trip adalah "
+            "tarif per orang utama untuk setiap tipe kabin pada keberangkatan bersama 3D2N yang terjadwal (Jumat "
+            "ke Minggu, atau Senin ke Rabu); tarif per orang yang pasti tergantung jumlah tamu yang berbagi "
+            "kabin, jadi konfirmasikan angka akhirnya dengan booking desk. Deposit diperlukan untuk setiap "
+            "pemesanan dan pelunasan jatuh tempo 30 hari sebelum keberangkatan."),
+        "inclusions": [
+            L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
+            L("Meals During the Trip", "Hidangan Selama Perjalanan"),
+            L("Mineral Water, Coffee and Tea", "Air Mineral, Kopi dan Teh"),
+            L("Guide", "Pemandu"),
+            L("Snorkeling Gear", "Peralatan Snorkeling"),
+            L("Life Vest", "Life Vest"),
+            L("Raw Drone and Camera Footage", "Rekaman Drone dan Kamera Mentah"),
+            L("Pick-Up and Drop-Off (Hotel/Airport to Meeting Point, Labuan Bajo Mainland Area)",
+              "Pick-Up dan Drop-Off (Hotel/Bandara ke Titik Temu, Area Daratan Labuan Bajo)"),
+        ],
+        "exclusions": [
+            L("Flight Ticket", "Tiket Pesawat"),
+            L("Alcoholic and Non-Alcoholic Drinks", "Minuman Beralkohol dan Non-Alkohol"),
+            L("Personal Snacks", "Camilan Pribadi"),
+            L("Crew Gratuities", "Gratifikasi Kru"),
+            L("Komodo National Park Fee", "Biaya Taman Nasional Komodo"),
+            L("Park Drone Permit (Not Mandatory, Request 7 Days Before Trip; Estimated USD 135)",
+              "Izin Drone Taman Nasional (Tidak Wajib, Ajukan 7 Hari Sebelum Perjalanan; Estimasi USD 135)"),
+        ],
+        "faq": [
+            (L("What type of yacht is Malca?", "Apa jenis yacht Malca?"),
+             L("Malca is a 30-metre VIP-class phinisi built from iron wood and teak, with seven en-suite cabins "
+               "for up to 21 guests.",
+               "Malca adalah phinisi kelas VIP sepanjang 30 meter yang dibangun dari kayu besi dan jati, dengan "
+               "tujuh kabin en-suite untuk hingga 21 tamu.")),
+            (L("Who owns and runs Malca?", "Siapa pemilik dan operator Malca?"),
+             L("Komodo Luxury, an operator founded in Labuan Bajo in 2015 and part of Juara Holding Group. It "
+               "owns the phinisi outright and runs it with its own crew and maintenance team.",
+               "Komodo Luxury, operator yang didirikan di Labuan Bajo pada tahun 2015 dan bagian dari Juara "
+               "Holding Group. Mereka memiliki phinisi ini sepenuhnya dan mengoperasikannya dengan kru dan tim "
+               "perawatan sendiri.")),
+            (L("What is the difference between Open Trip and Private Charter?",
+               "Apa perbedaan Open Trip dan Private Charter?"),
+             L("Open Trip is booked per cabin on fixed 3D2N shared departures. Private Charter books the whole "
+               "boat for your own group, on your own dates, from 2D1N up to 7D6N.",
+               "Open Trip dipesan per kabin pada keberangkatan bersama 3D2N yang terjadwal. Private Charter "
+               "memesan seluruh kapal untuk grup Anda sendiri, pada tanggal Anda sendiri, dari 2D1N hingga "
+               "7D6N.")),
+            (L("What does a private charter cost?", "Berapa biaya charter pribadi?"),
+             L("From USD 5,300 to USD 20,100 for the whole vessel, depending on voyage length and party size. A "
+               "higher tier applies from 13 guests, with a further per-guest surcharge above 18.",
+               "Mulai USD 5,300 hingga USD 20,100 untuk seluruh kapal, tergantung lama perjalanan dan jumlah "
+               "tamu. Tarif lebih tinggi berlaku mulai 13 tamu, dengan biaya tambahan per tamu di atas 18 "
+               "orang.")),
+            (L("Can I book a single cabin?", "Bisakah saya memesan satu kabin saja?"),
+             L("Yes, on the 3D2N shared departure only, from USD 300 per person in the Triple Room up to USD "
+               "580 in the Master Ocean View.",
+               "Bisa, hanya pada keberangkatan bersama 3D2N, mulai USD 300 per orang di Triple Room hingga USD "
+               "580 di Master Ocean View.")),
+            (L("What's included in the price?", "Apa saja yang termasuk dalam harga?"),
+             L("The price includes your cabin, meals, mineral water, coffee and tea, a guide, snorkeling gear, "
+               "life vests, raw drone and camera footage, and transfer from a Labuan Bajo hotel or the airport.",
+               "Harga sudah termasuk kabin, hidangan, air mineral, kopi dan teh, pemandu, peralatan snorkeling, "
+               "life vest, rekaman drone dan kamera mentah, serta transfer dari hotel atau bandara Labuan Bajo.")),
+            (L("Are Komodo National Park fees included?", "Apakah biaya Taman Nasional Komodo termasuk?"),
+             L("No, the park fee is billed separately, along with crew gratuities, flights, drinks, personal "
+               "snacks, and an optional drone permit that needs seven days' notice.",
+               "Tidak, biaya taman nasional ditagih terpisah, bersama gratifikasi kru, tiket pesawat, minuman, "
+               "camilan pribadi, dan izin drone opsional yang memerlukan pemberitahuan tujuh hari sebelumnya.")),
+            (L("How do I get there and book?", "Bagaimana cara sampai ke sana dan memesan?"),
+             L("Fly into Labuan Bajo, where pick-up runs between 8 and 9 a.m. on day one. Send your dates, cabin "
+               "or charter type, and guest count to the Komodo Luxury booking desk by WhatsApp or email; a "
+               "deposit secures the booking and the balance is due 30 days before departure.",
+               "Terbang ke Labuan Bajo, penjemputan berlangsung antara pukul 8 dan 9 pagi pada hari pertama. "
+               "Kirim tanggal, tipe kabin atau charter, dan jumlah tamu ke booking desk Komodo Luxury lewat "
+               "WhatsApp atau email; deposit mengamankan pemesanan dan pelunasan jatuh tempo 30 hari sebelum "
+               "keberangkatan.")),
+        ],
+        "gallery": ["vessel-aerial-top", "vessel-islands", "bow-jacuzzi", "bow-view", "shaded-lounge",
+                    "indoor-lounge"],
+    },
 }
