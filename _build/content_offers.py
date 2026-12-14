@@ -16,7 +16,7 @@ SEE_TITLE = L("You may also like", "Anda mungkin juga suka")
 OFFERS = {
     # ------------------------------------------------------------------ Yacht
     "yacht-boat-phinisi/vvip": {
-        "img": ("fleet", "kayra-phinisi"),
+        "img": ("fleet", "mutiara-laut"),
         "lead": L("Our most exclusive way to see Komodo: a flagship phinisi, entirely yours.",
                   "Cara paling eksklusif menikmati Komodo: phinisi terbaik, sepenuhnya untuk Anda."),
         "paras": [
@@ -35,7 +35,7 @@ OFFERS = {
         "see": ["packages/komodo-tour.html", "packages/honeymoon.html"],
     },
     "yacht-boat-phinisi/vip": {
-        "img": ("fleet", "catnazse"),
+        "img": ("fleet", "naturalia"),
         "lead": L("Elegant phinisi with private cabins and attentive service.",
                   "Phinisi elegan dengan kabin pribadi dan pelayanan yang penuh perhatian."),
         "paras": [

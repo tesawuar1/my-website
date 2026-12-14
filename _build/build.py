@@ -451,6 +451,15 @@ def service_page(pg, s):
         items = "".join(f'<article class="item" id="{a}"><div class="num">{i}</div><h3>{esc(t(n))}</h3><p>{esc(t(d))}</p></article>'
                         for i, (a, n, d) in enumerate(s["items"], 1))
         grid = f'<div class="items">{items}</div>'
+    elif has_offers and s["slug"] == "yacht-boat-phinisi":
+        # yacht classes: full-bleed photo cards with the title/description over a
+        # dark gradient, like the homepage service rail
+        cards = "".join(
+            f'<a class="svc-card" href="{sub_href(pg, s, a)}"><div class="bg" style="{offer_pic(pg, s, a)}"></div>'
+            f'<h3>{esc(t(n))}</h3><p>{esc(t(d))}</p>'
+            f'<span class="svc-cta">{esc(t(UI["discover"]))}<i>{ARROW_UR}</i></span></a>'
+            for a, n, d in s["items"])
+        grid = f'<div class="grid g3 offers">{cards}</div>'
     elif has_offers:
         # every offer has its own page: show them as picture cards
         cards = "".join(
