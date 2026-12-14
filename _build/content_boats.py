@@ -2244,9 +2244,9 @@ BOAT_DETAILS = {
             (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 5,900", 0),
         ],
         "charter_notes": [
-            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 430", "Mulai USD 430")),
+            (L("Sharing Voyage (2026), min. 3D2N", "Sharing Voyage (2026), min. 3D2N"), L("From USD 430", "Mulai USD 430")),
             (L("Private Charter (2027), 2D1N", "Charter Pribadi (2027), 2D1N"), L("From USD 6,400", "Mulai USD 6,400")),
-            (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 460", "Mulai USD 460")),
+            (L("Sharing Voyage (2027), min. 3D2N", "Sharing Voyage (2027), min. 3D2N"), L("From USD 460", "Mulai USD 460")),
         ],
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
@@ -2384,7 +2384,9 @@ BOAT_DETAILS = {
             (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 5,300", 0),
         ],
         "charter_notes": [
-            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 300", "Mulai USD 300")),
+            (L("Sharing Voyage (2026), min. 3D2N", "Sharing Voyage (2026), min. 3D2N"), L("From USD 300", "Mulai USD 300")),
+            (L("Private Charter (2027), 2D1N", "Charter Pribadi (2027), 2D1N"), L("From USD 5,300", "Mulai USD 5,300")),
+            (L("Sharing Voyage (2027), min. 3D2N", "Sharing Voyage (2027), min. 3D2N"), L("From USD 300", "Mulai USD 300")),
         ],
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
@@ -2530,7 +2532,9 @@ BOAT_DETAILS = {
             (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 7,400", 0),
         ],
         "charter_notes": [
-            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 400", "Mulai USD 400")),
+            (L("Sharing Voyage (2026), min. 3D2N", "Sharing Voyage (2026), min. 3D2N"), L("From USD 400", "Mulai USD 400")),
+            (L("Private Charter (2027), 2D1N", "Charter Pribadi (2027), 2D1N"), L("From USD 7,600", "Mulai USD 7,600")),
+            (L("Sharing Voyage (2027), min. 3D2N", "Sharing Voyage (2027), min. 3D2N"), L("From USD 450", "Mulai USD 450")),
         ],
         "inclusions": [
             L("Sail with Phinisi Boat", "Berlayar dengan Kapal Phinisi"),
@@ -2670,7 +2674,7 @@ BOAT_DETAILS = {
             (L("Private Charter (2027)", "Charter Pribadi (2027)"), "2D1N", "USD 5,500", 0),
         ],
         "charter_notes": [
-            (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 450", "Mulai USD 450")),
+            (L("Sharing Voyage (2027), min. 3D2N", "Sharing Voyage (2027), min. 3D2N"), L("From USD 450", "Mulai USD 450")),
         ],
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
