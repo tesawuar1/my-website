@@ -2916,6 +2916,6 @@ BOAT_DETAILS = {
             L("Travel insurance", "Asuransi perjalanan"),
             L("Items of a personal nature", "Barang-barang bersifat pribadi"),
         ],
-        "gallery": ["01", "02", "03", "04"],
+        "gallery": ["exterior-front", "exterior-side", "cabin-overview", "cabin-seats", "cabin-doorway"],
     },
 }
