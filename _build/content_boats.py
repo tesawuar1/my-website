@@ -2689,4 +2689,163 @@ BOAT_DETAILS = {
         "gallery": ["vessel-sailing", "balcony-sunset", "bow-sundeck", "dining-bow", "dining-indoor",
                     "snorkeling", "paddleboard"],
     },
+    "ayvara": {
+        "destination": L("Komodo National Park", "Taman Nasional Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Ayvara Cruise is a VIP-class traditional wooden phinisi sailing Komodo National Park from Labuan "
+            "Bajo, Flores, in service since 1 August 2025 and owned and operated by Komodo Luxury, part of "
+            "Juara Holding Group. All seven cabins are above deck and sea-view, for up to 15 guests, a layout "
+            "suited to private family cruising. Guests sail either on a scheduled 3D2N open trip, priced per "
+            "person by cabin type, or on a private charter of the whole boat for 2D1N up to 7D6N.",
+            "Ayvara Cruise adalah phinisi kayu tradisional kelas VIP yang berlayar di Taman Nasional Komodo dari "
+            "Labuan Bajo, Flores, beroperasi sejak 1 Agustus 2025 dan dimiliki serta dioperasikan oleh Komodo "
+            "Luxury, bagian dari Juara Holding Group. Ketujuh kabinnya berada di atas dek dengan pemandangan "
+            "laut, untuk hingga 15 tamu, cocok untuk cruising keluarga pribadi. Tamu dapat berlayar dengan open "
+            "trip 3D2N terjadwal, dihargai per orang sesuai tipe kabin, atau charter pribadi seluruh kapal "
+            "selama 2D1N hingga 7D6N."),
+        "facilities_short": L(
+            "Guests have a 360-degree rooftop deck for open-sky views and stargazing, an expansive shaded "
+            "sundeck for sailing legs out of the sun, and a fully equipped indoor dining area. Starlink "
+            "high-speed internet runs on board throughout the trip, useful once the boat is away from mobile "
+            "signal among the islands.",
+            "Tamu memiliki rooftop deck 360 derajat untuk pemandangan terbuka dan melihat bintang, sundeck "
+            "teduh yang luas untuk perjalanan berlayar di luar terik matahari, dan area makan dalam yang "
+            "lengkap. Internet cepat Starlink berjalan di kapal sepanjang perjalanan, berguna begitu kapal jauh "
+            "dari sinyal seluler di antara pulau-pulau."),
+        "cabins": [
+            {"photos": ["cabin-master-1", "cabin-master-2", "cabin-master-3"],
+             "name": L("Master Cabin", "Master Cabin"), "count": 1,
+             "features": [L("Queen Bed 160 x 200 cm + 1 Extra Bed", "Kasur Queen 160 x 200 cm + 1 Kasur Tambahan"),
+                          L("Sleeps 3", "Hingga 3 Orang"), L("Private Balcony", "Balkon Pribadi"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-deluxe-1", "cabin-deluxe-2", "cabin-deluxe-3"],
+             "name": L("Deluxe Cabin", "Deluxe Cabin"), "count": 2,
+             "features": [L("Queen Bed 160 x 200 cm", "Kasur Queen 160 x 200 cm"), L("Sleeps 2", "Hingga 2 Orang"),
+                          L("Private Balcony", "Balkon Pribadi"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-superior-1", "cabin-superior-2", "cabin-superior-3"],
+             "name": L("Superior Cabin", "Superior Cabin"), "count": 4,
+             "features": [L("Queen Bed 160 x 200 cm", "Kasur Queen 160 x 200 cm"), L("Sleeps 2", "Hingga 2 Orang"),
+                          L("Large Panoramic Windows", "Jendela Panorama Besar"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
+            (L("In Service Since", "Beroperasi Sejak"), L("1 August 2025", "1 Agustus 2025")),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("9 to 10 knots", "9 hingga 10 knot")),
+            (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D14, 160 PK"),
+            (L("Electricity", "Listrik"), "20 KVA + 20 KVA"),
+            (L("Fresh Water", "Air Tawar"), "6,000 L"),
+            (L("Navigation", "Navigasi"), L("Radio, VHF, GPS", "Radio, VHF, GPS")),
+            (L("Internet", "Internet"), L("Starlink High-Speed Internet", "Internet Cepat Starlink")),
+        ],
+        "seasons": [
+            (L("Private Charter, Whole Boat (2D1N), 1-8 Guests",
+               "Charter Pribadi, Seluruh Kapal (2D1N), 1-8 Tamu"), "", "USD 5,500", 1),
+        ],
+        "charter_notes": [
+            (L("Private Charter (2D1N), 9-15 Guests", "Charter Pribadi (2D1N), 9-15 Tamu"), "USD 6,200"),
+            (L("Private Charter (3D2N), 1-8 Guests", "Charter Pribadi (3D2N), 1-8 Tamu"), "USD 6,200"),
+            (L("Private Charter (3D2N), 9-15 Guests", "Charter Pribadi (3D2N), 9-15 Tamu"), "USD 7,000"),
+            (L("Private Charter (4D3N), 1-8 Guests", "Charter Pribadi (4D3N), 1-8 Tamu"), "USD 9,300"),
+            (L("Private Charter (4D3N), 9-15 Guests", "Charter Pribadi (4D3N), 9-15 Tamu"), "USD 10,500"),
+            (L("Private Charter (5D4N), 1-8 Guests", "Charter Pribadi (5D4N), 1-8 Tamu"), "USD 12,400"),
+            (L("Private Charter (5D4N), 9-15 Guests", "Charter Pribadi (5D4N), 9-15 Tamu"), "USD 14,000"),
+            (L("Private Charter (6D5N), 1-8 Guests", "Charter Pribadi (6D5N), 1-8 Tamu"), "USD 15,500"),
+            (L("Private Charter (6D5N), 9-15 Guests", "Charter Pribadi (6D5N), 9-15 Tamu"), "USD 17,500"),
+            (L("Private Charter (7D6N), 1-8 Guests", "Charter Pribadi (7D6N), 1-8 Tamu"), "USD 18,600"),
+            (L("Private Charter (7D6N), 9-15 Guests", "Charter Pribadi (7D6N), 9-15 Tamu"), "USD 21,000"),
+            (L("Open Trip, Superior Cabin, per Person (3D2N)", "Open Trip, Superior Cabin, per Orang (3D2N)"),
+             "USD 450"),
+            (L("Open Trip, Deluxe Cabin, per Person (3D2N)", "Open Trip, Deluxe Cabin, per Orang (3D2N)"),
+             "USD 530"),
+            (L("Open Trip, Master Cabin, per Person (3D2N)", "Open Trip, Master Cabin, per Orang (3D2N)"),
+             "USD 570"),
+            (L("Open Trip, Additional Guest, per Person (3D2N)",
+               "Open Trip, Tamu Tambahan, per Orang (3D2N)"), "USD 330"),
+        ],
+        "price_note": L(
+            "Rates are 2027 publish rates, rate sheet dated 11 September 2026, shown here in US dollars (also "
+            "published in Indonesian rupiah). Private Charter rates are the total package price for the whole "
+            "boat, excluding Komodo National Park fees, crew gratuities and flights. A 50% deposit (non-"
+            "refundable) secures the booking, with the balance due 30 days before departure; children aged 3 "
+            "and above are charged the full rate.",
+            "Tarif adalah tarif publikasi 2027, rate sheet tertanggal 11 September 2026, ditampilkan di sini "
+            "dalam dolar AS (juga dipublikasikan dalam rupiah). Tarif Charter Pribadi adalah harga paket total "
+            "untuk seluruh kapal, belum termasuk biaya Taman Nasional Komodo, gratifikasi kru dan tiket "
+            "pesawat. Deposit 50% (tidak dapat dikembalikan) mengamankan pemesanan, dengan pelunasan jatuh "
+            "tempo 30 hari sebelum keberangkatan; anak usia 3 tahun ke atas dikenakan tarif penuh."),
+        "inclusions": [
+            L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
+            L("Meals During the Trip", "Hidangan Selama Perjalanan"),
+            L("Mineral Water, Coffee and Tea", "Air Mineral, Kopi dan Teh"),
+            L("Guide", "Pemandu"),
+            L("Snorkeling Gear", "Peralatan Snorkeling"),
+            L("Life Vest", "Life Vest"),
+            L("Premium Documentation with Drone, GoPro and Mirrorless (Raw Footage Only)",
+              "Dokumentasi Premium dengan Drone, GoPro dan Mirrorless (Rekaman Mentah)"),
+            L("Pick-Up and Drop-Off (Labuan Bajo Mainland Area, 8-9 AM)",
+              "Pick-Up dan Drop-Off (Area Daratan Labuan Bajo, 08.00-09.00)"),
+        ],
+        "exclusions": [
+            L("Crew Gratuities", "Gratifikasi Kru"),
+            L("Flight Tickets", "Tiket Pesawat"),
+            L("Personal Expenses", "Pengeluaran Pribadi"),
+            L("Alcoholic and Non-Alcoholic Drinks", "Minuman Beralkohol dan Non-Alkohol"),
+            L("Personal Snacks", "Camilan Pribadi"),
+            L("Komodo National Park Fee", "Biaya Taman Nasional Komodo"),
+            L("Park Drone Permit (Optional, Request 7 Days Before Trip)",
+              "Izin Drone Taman Nasional (Opsional, Ajukan 7 Hari Sebelum Perjalanan)"),
+        ],
+        "faq": [
+            (L("What is Ayvara Cruise?", "Apa itu Ayvara Cruise?"),
+             L("Ayvara Cruise is a VIP-class traditional wooden phinisi with seven above-deck, sea-view cabins "
+               "for up to 15 guests, sailing Komodo National Park from Labuan Bajo since 1 August 2025.",
+               "Ayvara Cruise adalah phinisi kayu tradisional kelas VIP dengan tujuh kabin di atas dek "
+               "berpemandangan laut untuk hingga 15 tamu, berlayar di Taman Nasional Komodo dari Labuan Bajo "
+               "sejak 1 Agustus 2025.")),
+            (L("How many guests and cabins does Ayvara have?", "Berapa jumlah tamu dan kabin di Ayvara?"),
+             L("Ayvara has seven sea-view cabins for up to 15 guests: one Master Cabin (sleeps 3), two Deluxe "
+               "Cabins and four Superior Cabins (each sleeps 2).",
+               "Ayvara memiliki tujuh kabin berpemandangan laut untuk hingga 15 tamu: satu Master Cabin "
+               "(hingga 3 orang), dua Deluxe Cabin dan empat Superior Cabin (masing-masing hingga 2 orang).")),
+            (L("How much is the Ayvara open trip per person?", "Berapa harga open trip Ayvara per orang?"),
+             L("The 3D2N open trip starts from USD 450 per person in a Superior Cabin, USD 530 in a Deluxe "
+               "Cabin, and USD 570 in the Master Cabin, at 2027 publish rates.",
+               "Open trip 3D2N mulai dari USD 450 per orang di Superior Cabin, USD 530 di Deluxe Cabin, dan "
+               "USD 570 di Master Cabin, pada tarif publikasi 2027.")),
+            (L("How much does a private charter of Ayvara cost?",
+               "Berapa biaya charter pribadi Ayvara?"),
+             L("A private charter starts from USD 5,500 for a 2D1N trip with 1-8 guests, rising with both "
+               "voyage length (up to 7D6N) and guest count (9-15 guests pays a higher tier).",
+               "Charter pribadi mulai dari USD 5,500 untuk perjalanan 2D1N dengan 1-8 tamu, meningkat sesuai "
+               "lama perjalanan (hingga 7D6N) dan jumlah tamu (9-15 tamu dikenakan tarif lebih tinggi).")),
+            (L("How is Ayvara Cruise booked, and who operates her?",
+               "Bagaimana cara memesan Ayvara Cruise, dan siapa operatornya?"),
+             L("Ayvara is owned and operated by Komodo Luxury, part of Juara Holding Group, with in-house crew "
+               "and maintenance. Availability, cabin allocation and payment are handled by the Komodo Luxury "
+               "reservations desk on WhatsApp or by email.",
+               "Ayvara dimiliki dan dioperasikan oleh Komodo Luxury, bagian dari Juara Holding Group, dengan "
+               "kru dan tim perawatan sendiri. Ketersediaan, alokasi kabin dan pembayaran ditangani oleh "
+               "booking desk Komodo Luxury lewat WhatsApp atau email.")),
+            (L("What is included in the price?", "Apa saja yang termasuk dalam harga?"),
+             L("The price includes staying on the boat, meals, mineral water, coffee and tea, a guide, "
+               "snorkeling gear, life vests, and premium raw-footage documentation by drone, GoPro and "
+               "mirrorless camera, plus pick-up and drop-off in the Labuan Bajo mainland area.",
+               "Harga sudah termasuk menginap di kapal, hidangan, air mineral, kopi dan teh, pemandu, "
+               "peralatan snorkeling, life vest, dan dokumentasi premium rekaman mentah dengan drone, GoPro "
+               "dan mirrorless, serta pick-up dan drop-off di area daratan Labuan Bajo.")),
+            (L("Are Komodo National Park fees included?", "Apakah biaya Taman Nasional Komodo termasuk?"),
+             L("No, park fees are set by government regulation and are not included, along with crew "
+               "gratuities, flights, drinks and an optional drone permit that needs seven days' notice.",
+               "Tidak, biaya taman nasional ditetapkan oleh peraturan pemerintah dan tidak termasuk, bersama "
+               "gratifikasi kru, tiket pesawat, minuman, dan izin drone opsional yang memerlukan "
+               "pemberitahuan tujuh hari sebelumnya.")),
+        ],
+        "gallery": ["vessel-golden", "vessel-dusk", "rooftop-deck", "shaded-sundeck", "indoor-dining",
+                    "snorkeling"],
+    },
 }
