@@ -2033,4 +2033,151 @@ BOAT_DETAILS = {
         "gallery": ["vessel-anchor-sunset", "vessel-aerial-deck", "lounge-dining", "sun-deck",
                     "remote-island", "padar-island", "kayaking", "snorkeling", "sunset"],
     },
+    "ikan-kayu": {
+        "crew": "9",
+        "destination": L("Komodo National Park & East Sumbawa", "Taman Nasional Komodo & Sumbawa Timur"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "A traditional phinisi-style yacht hand-built in Indonesia, Ikan Kayu carries up to 12 guests across "
+            "five guest cabins plus one additional cabin, each with ocean views, air-conditioning and a private "
+            "en-suite bathroom. She cruises around the magnificent Komodo National Park and East Sumbawa's "
+            "tropical shores, including the deserted island of Gili Banta, where pristine beaches and vibrant "
+            "coral reefs await on a private charter with friends and family.",
+            "Phinisi tradisional yang dibuat secara handmade di Indonesia, Ikan Kayu membawa hingga 12 tamu di "
+            "lima kabin tamu ditambah satu kabin tambahan, masing-masing dengan pemandangan laut, AC, dan kamar "
+            "mandi en-suite pribadi. Kapal ini berlayar mengelilingi Taman Nasional Komodo dan pesisir tropis "
+            "Sumbawa Timur yang megah, termasuk pulau terpencil Gili Banta, tempat pantai yang masih asli dan "
+            "terumbu karang yang hidup menanti dalam private charter bersama teman dan keluarga."),
+        "facilities_short": L(
+            "Onboard, guests find a cinema, music equipment on request, and a dedicated grass-lawn sundeck at "
+            "the bow with panoramic island views. Water toys include paddleboards, kayaks, a banana boat and a "
+            "wakeboard, alongside a 5.5m speedboat tender (85hp), snorkeling equipment and diving equipment "
+            "available on request. Free WiFi is available throughout the cruise.",
+            "Di kapal, tamu akan menemukan bioskop, peralatan musik atas permintaan, dan sundeck rumput di "
+            "haluan dengan pemandangan pulau yang panoramik. Wahana air termasuk paddleboard, kayak, banana "
+            "boat dan wakeboard, bersama speedboat tender 5.5m (85hp), peralatan snorkeling, dan peralatan "
+            "diving atas permintaan. WiFi gratis tersedia sepanjang pelayaran."),
+        "cabins": [
+            {"photos": ["cabin-double-upper-1", "cabin-double-upper-2", "cabin-double-upper-3"],
+             "name": L("Double Cabin (Upper Deck)", "Kabin Double (Upper Deck)"), "count": 1,
+             "features": [L("Double Bed", "Ranjang Double"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Hair Dryer", "Hair Dryer")]},
+            {"photos": ["cabin-master-1", "cabin-master-2"],
+             "name": L("Master Cabin (Main Deck)", "Kabin Master (Main Deck)"), "count": 1,
+             "features": [L("Double Bed", "Ranjang Double"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Hair Dryer", "Hair Dryer")]},
+            {"photos": ["cabin-double-main-1", "cabin-double-main-2", "cabin-double-main-3"],
+             "name": L("Double Cabins (Main Deck)", "Kabin Double (Main Deck)"), "count": 3,
+             "features": [L("Double Bed", "Ranjang Double"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Hair Dryer", "Hair Dryer")]},
+            {"photos": ["cabin-twin-1"],
+             "name": L("Twin Cabin (Lower Deck)", "Kabin Twin (Lower Deck)"), "count": 1,
+             "features": [L("Twin Beds", "Ranjang Twin"),
+                          L("Air Conditioning", "AC"),
+                          L("Private En-Suite Bathroom", "Kamar Mandi En-Suite Pribadi"),
+                          L("Hair Dryer", "Hair Dryer")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Phinisi-Style Yacht", "Yacht Bergaya Phinisi")),
+            (L("Dimension", "Dimensi"), "32 m"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("7 knots", "7 knot")),
+            (L("Maximum Speed", "Kecepatan Maksimum"), L("10 knots", "10 knot")),
+            (L("Tender", "Tender"), L("5.5 m Speedboat (85 HP)", "Speedboat 5.5 m (85 HP)")),
+            (L("WiFi", "WiFi"), L("Available for Free", "Tersedia Gratis")),
+        ],
+        "seasons": [
+            (L("Komodo National Park & East Sumbawa", "Taman Nasional Komodo & Sumbawa Timur"), "", "USD 4,450", 3),
+        ],
+        "charter_notes": [
+            (L("Charter Capacity", "Kapasitas Charter"),
+             L("Up to 12 Guests (10 Base + 2 Additional)", "Hingga 12 Tamu (10 Dasar + 2 Tambahan)")),
+            (L("Additional Guests", "Tamu Tambahan"), "USD 300 / night / person"),
+            (L("Check-In", "Check-In"), L("From 10:00 AM", "Mulai 10:00")),
+            (L("Check-Out", "Check-Out"), L("Latest at 12:00 PM", "Paling Lambat 12:00")),
+        ],
+        "price_note": L(
+            "Rates are per night for a Private Charter of the whole vessel, for a base capacity of 10 guests "
+            "across all cabins, with a 3-night minimum stay and a personalized itinerary. Up to 2 additional "
+            "guests may be added at USD 300 per night per person, for a maximum of 12 guests.",
+            "Harga berlaku per malam untuk Private Charter seluruh kapal, untuk kapasitas dasar 10 tamu di "
+            "seluruh kabin, dengan menginap minimum 3 malam dan itinerary yang dipersonalisasi. Hingga 2 tamu "
+            "tambahan dapat ditambahkan dengan USD 300 per malam per orang, hingga maksimum 12 tamu."),
+        "inclusions": [
+            L("Accommodation in Five Guest Cabins Plus One Additional Cabin for up to 12 Guests",
+              "Akomodasi di Lima Kabin Tamu Ditambah Satu Kabin Tambahan untuk hingga 12 Tamu"),
+            L("All Meals & Snacks", "Semua Hidangan & Camilan"),
+            L("Non-Alcoholic Beverages, Tea and Coffee", "Minuman Non-Alkohol, Teh dan Kopi"),
+            L("Use of Snorkeling Equipment, Paddleboards and Water Toys",
+              "Penggunaan Peralatan Snorkeling, Paddleboard dan Wahana Air"),
+            L("Diving Package: Guide and Tank", "Paket Diving: Pemandu dan Tabung"),
+            L("Return Airport/Hotel Transfers", "Transfer Bandara/Hotel Pulang-Pergi"),
+            L("Fuel for Cruising and Activities", "Bahan Bakar untuk Berlayar dan Aktivitas"),
+        ],
+        "exclusions": [
+            L("Flights and Accommodation Before and After the Cruise",
+              "Penerbangan dan Akomodasi Sebelum dan Sesudah Pelayaran"),
+            L("Travel Insurance", "Asuransi Perjalanan"),
+            L("Alcoholic Beverages", "Minuman Beralkohol"),
+            L("Diving Equipment (BCD, Regulator and Wetsuit)", "Peralatan Diving (BCD, Regulator dan Wetsuit)"),
+            L("National Park Fees and Excursions (USD 30 per Person, per Day)",
+              "Biaya Taman Nasional dan Ekskursi (USD 30 per Orang, per Hari)"),
+            L("Crew Gratuities (Customary Around 10% of the Charter Fee, at Guest's Discretion)",
+              "Gratifikasi Kru (Umumnya Sekitar 10% dari Biaya Charter, atas Kebijakan Tamu)"),
+        ],
+        "faq": [
+            (L("What type of yacht is Ikan Kayu?", "Apa jenis yacht Ikan Kayu?"),
+             L("Ikan Kayu is a 32-metre traditional phinisi-style yacht, hand-built with five guest cabins plus "
+               "one additional cabin.",
+               "Ikan Kayu adalah yacht tradisional bergaya phinisi sepanjang 32 meter, dibuat secara handmade "
+               "dengan lima kabin tamu ditambah satu kabin tambahan.")),
+            (L("How many guests and cabins does Ikan Kayu have?", "Berapa jumlah tamu dan kabin di Ikan Kayu?"),
+             L("Ikan Kayu has 5 cabins plus 1 additional cabin (1 Double Cabin upper deck, 4 Double Cabins main "
+               "deck, 1 Twin Cabin lower deck), accommodating a base of 10 guests and up to 12 with additional "
+               "guests.",
+               "Ikan Kayu memiliki 5 kabin ditambah 1 kabin tambahan (1 Kabin Double upper deck, 4 Kabin Double "
+               "main deck, 1 Kabin Twin lower deck), menampung dasar 10 tamu dan hingga 12 tamu dengan tamu "
+               "tambahan.")),
+            (L("Where does Ikan Kayu cruise?", "Ke mana Ikan Kayu berlayar?"),
+             L("Ikan Kayu cruises around Komodo National Park and East Sumbawa, visiting highlights such as "
+               "Padar Island, Manta Point, Pink Beach, Komodo Island, Gili Lawa Darat and the deserted island "
+               "of Gili Banta.",
+               "Ikan Kayu berlayar mengelilingi Taman Nasional Komodo dan Sumbawa Timur, mengunjungi destinasi "
+               "unggulan seperti Padar Island, Manta Point, Pink Beach, Komodo Island, Gili Lawa Darat, dan "
+               "pulau terpencil Gili Banta.")),
+            (L("What is the minimum charter duration?", "Berapa minimum durasi charter?"),
+             L("Ikan Kayu requires a minimum stay of 3 nights for a Private Charter.",
+               "Ikan Kayu mensyaratkan menginap minimum 3 malam untuk Private Charter.")),
+            (L("What's included in the charter price?", "Apa saja yang termasuk dalam harga charter?"),
+             L("The charter price includes all meals and snacks, non-alcoholic beverages, use of snorkeling "
+               "equipment and water toys, a diving guide and tank, return airport/hotel transfers, and fuel for "
+               "cruising and activities.",
+               "Harga charter termasuk semua hidangan dan camilan, minuman non-alkohol, penggunaan peralatan "
+               "snorkeling dan wahana air, pemandu dan tabung diving, transfer bandara/hotel pulang-pergi, dan "
+               "bahan bakar untuk berlayar dan aktivitas.")),
+            (L("Is diving available onboard?", "Apakah diving tersedia di kapal?"),
+             L("Yes, a diving guide and tank are included; diving equipment (BCD, regulator and wetsuit) can be "
+               "arranged on request and is charged separately.",
+               "Ya, pemandu dan tabung diving sudah termasuk; peralatan diving (BCD, regulator dan wetsuit) "
+               "dapat diatur atas permintaan dan dikenakan biaya terpisah.")),
+            (L("What water toys and equipment are available?", "Wahana dan peralatan apa yang tersedia?"),
+             L("Ikan Kayu carries paddleboards, kayaks, a banana boat, a wakeboard, a 5.5m speedboat tender "
+               "(85hp), snorkeling equipment, a cinema and fishing gear.",
+               "Ikan Kayu membawa paddleboard, kayak, banana boat, wakeboard, speedboat tender 5.5m (85hp), "
+               "peralatan snorkeling, bioskop dan peralatan memancing.")),
+            (L("What are the check-in and check-out times?", "Jam berapa check-in dan check-out?"),
+             L("Check-in starts from 10:00 AM and check-out is latest at 12:00 PM.",
+               "Check-in mulai pukul 10:00 dan check-out paling lambat pukul 12:00.")),
+        ],
+        "gallery": ["vessel-aerial-solo", "vessel-aerial-bay", "deck-dining", "bow-lounge",
+                    "blue-lounge", "grass-deck", "corridor"],
+    },
 }
