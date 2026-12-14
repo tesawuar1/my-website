@@ -2019,9 +2019,7 @@ BOAT_DETAILS = {
         "specs": [
             (L("Model", "Model"), L("Two-Masted Schooner", "Schooner Bertiang Dua")),
             (L("Dimension", "Dimensi"), "30 m x 7.5 m"),
-            (L("Construction", "Konstruksi"), L("Tanah Beru, South Sulawesi (2015-2017)", "Tanah Beru, Sulawesi Selatan (2015-2017)")),
             (L("Cruising Speed", "Kecepatan Jelajah"), L("6 to 8 knots", "6 hingga 8 knot")),
-            (L("Max Sail Area", "Luas Layar Maksimum"), "500 m²"),
             (L("Crew", "Kru"), "13"),
             (L("Charter Type", "Tipe Charter"), L("Private Charter or Shared Voyage", "Private Charter atau Shared Voyage")),
         ],
