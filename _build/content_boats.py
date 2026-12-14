@@ -2245,24 +2245,26 @@ BOAT_DETAILS = {
             (L("Day Trip (1D), 1-12 Guests", "Day Trip (1D), 1-12 Tamu"), "", "USD 5,200", 0),
         ],
         "charter_notes": [
-            (L("Day Trip (1D), 13-18 Guests", "Day Trip (1D), 13-18 Tamu"), "USD 6,100"),
-            (L("2D1N Charter, 1-12 Guests", "Charter 2D1N, 1-12 Tamu"), "USD 5,900"),
-            (L("2D1N Charter, 13-18 Guests", "Charter 2D1N, 13-18 Tamu"), "USD 6,800"),
-            (L("3D2N Charter, 1-12 Guests", "Charter 3D2N, 1-12 Tamu"), "USD 7,100"),
-            (L("3D2N Charter, 13-18 Guests", "Charter 3D2N, 13-18 Tamu"), "USD 8,000"),
-            (L("4D3N Charter, 1-12 Guests", "Charter 4D3N, 1-12 Tamu"), "USD 10,600"),
-            (L("Open Trip Cabin, per Person (3D2N)", "Kabin Open Trip, per Orang (3D2N)"),
-             L("From USD 430", "Mulai USD 430")),
+            (L("Private Charter, Whole Boat, 2026 Season (Day Trip to 12D11N)",
+               "Charter Pribadi, Seluruh Kapal, Musim 2026 (Day Trip hingga 12D11N)"), "USD 5,200 - 43,900"),
+            (L("Private Charter, Whole Boat, 2027 Season (Day Trip to 12D11N)",
+               "Charter Pribadi, Seluruh Kapal, Musim 2027 (Day Trip hingga 12D11N)"), "USD 5,600 - 48,100"),
+            (L("Open Trip, per Person per Cabin, 2026 (3D2N)",
+               "Open Trip, per Orang per Kabin, 2026 (3D2N)"), "USD 430 - 680"),
+            (L("Open Trip, per Person per Cabin, 2027 (3D2N)",
+               "Open Trip, per Orang per Kabin, 2027 (3D2N)"), "USD 460 - 770"),
         ],
         "price_note": L(
-            "Private Charter rates shown are the total package price for the whole boat, 2026 season, excluding "
-            "Komodo National Park fees which are billed separately at the rate in force on your travel dates. "
-            "Longer durations up to 12D11N and 2027 pricing are available on request. The Open Trip rate is per "
-            "person, per cabin, for the published 3D2N shared departure.",
-            "Harga Private Charter yang ditampilkan adalah harga paket total untuk seluruh kapal, musim 2026, "
-            "belum termasuk biaya Taman Nasional Komodo yang ditagih terpisah sesuai tarif yang berlaku pada "
-            "tanggal perjalanan Anda. Durasi lebih panjang hingga 12D11N dan harga 2027 tersedia atas permintaan. "
-            "Harga Open Trip berlaku per orang, per kabin, untuk keberangkatan bersama 3D2N yang terjadwal."),
+            "Open Trip is priced per person, per cabin, on the published 3D2N shared departures: USD 430 to 680 "
+            "in 2026, USD 460 to 770 in 2027, depending which cabin you take. Private Charter is priced per boat, "
+            "whatever the group size within the band: in 2026 from USD 5,200 for a day trip up to USD 43,900 for "
+            "12D11N; in 2027 from USD 5,600 up to USD 48,100. Komodo National Park fees are billed separately at "
+            "the rate in force on your travel dates.",
+            "Open Trip dihargai per orang, per kabin, pada keberangkatan bersama 3D2N yang terjadwal: USD 430 "
+            "hingga 680 pada 2026, USD 460 hingga 770 pada 2027, tergantung kabin yang dipilih. Private Charter "
+            "dihargai per kapal, berapa pun jumlah tamu dalam band tersebut: pada 2026 mulai USD 5,200 untuk day "
+            "trip hingga USD 43,900 untuk 12D11N; pada 2027 mulai USD 5,600 hingga USD 48,100. Biaya Taman "
+            "Nasional Komodo ditagih terpisah sesuai tarif yang berlaku pada tanggal perjalanan Anda."),
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
             L("Meals During the Trip", "Hidangan Selama Perjalanan"),
