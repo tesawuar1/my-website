@@ -117,9 +117,10 @@ def service_own_page(s):
 
 def offer_own_page(s, a):
     """services/<slug>/<item>.html normally, but services/<slug>/<item>/index.html when
-    the item has named boats of its own — otherwise that file would collide with the
-    services/<slug>/<item>/ folder those boat pages live in, once URLs drop the .html."""
-    if FLEET.get(f"{s['slug']}/{a}"):
+    the item has named boats or helicopters of its own — otherwise that file would
+    collide with the services/<slug>/<item>/ folder those pages live in, once URLs
+    drop the .html."""
+    if FLEET.get(f"{s['slug']}/{a}") or HELICOPTER_FLEET.get(f"{s['slug']}/{a}"):
         return f"services/{s['slug']}/{a}/index.html"
     return f"services/{s['slug']}/{a}.html"
 
@@ -516,7 +517,7 @@ def offer_fleet_section(pg, s, a):
         n = len(boats)
     elif heli:
         cards = "".join(fleet_card(pg, slug, name, [aircraft, t(UI["fleet_up_to"]).format(n=guests)],
-                                    [(t(UI["fleet_enquire"]), pg.link("enquiry.html"))])
+                                    [(t(UI["fleet_learn"]), boat_href(pg, s, a, slug)), (t(UI["fleet_enquire"]), pg.link("enquiry.html"))])
                          for slug, name, aircraft, guests in heli)
         n = len(heli)
     else:
@@ -562,7 +563,7 @@ def offer_page(pg, s, item):
     # Fleet pages (yacht categories) lead straight into the "Our fleet" grid: the
     # generic intro paragraphs/points/facts sidebar would just repeat what the
     # fleet cards already show.
-    if FLEET.get(f"{s['slug']}/{a}"):
+    if FLEET.get(f"{s['slug']}/{a}") or HELICOPTER_FLEET.get(f"{s['slug']}/{a}"):
         intro = ""
     else:
         paras = "".join(f'<p class="{"lead" if i == 0 else ""}">{esc(t(x))}</p>' for i, x in enumerate(o["paras"]))
@@ -583,20 +584,24 @@ def offer_page(pg, s, item):
     return layout(pg, f"{name} | {sname} | Komodo and Ko", t(o["lead"]), body)
 
 
-def boat_detail_sections(pg, slug, name, cat_name):
-    """Fact-sheet content for a boat with a BOAT_DETAILS entry, styled as one
-    dark charter page: an info bar (class, status, destination, reserve),
-    a sticky tab nav (About/Facilities/Cabin/Gallery/Price/FAQ), an About +
+def boat_detail_sections(pg, slug, name, cat_name, kind="boat"):
+    """Fact-sheet content for a boat or helicopter with a BOAT_DETAILS entry, styled
+    as one dark charter page: an info bar (class, status, destination, reserve),
+    a sticky tab nav (About/Facilities/Cabin or Routes/Gallery/Price/FAQ), an About +
     Facilities + Gallery + Cabin block next to a sticky Charter Price /
-    Technical Specification sidebar, then full-width Price and FAQ sections."""
+    Technical Specification sidebar, then full-width Price and FAQ sections.
+    kind="heli" swaps a few labels (Cabins -> Routes, Charter Price -> Flight Price, etc.)
+    for the helicopter fact sheet, which reuses this same renderer."""
     t = pg.t
     det = BOAT_DETAILS[slug]
     enquiry = pg.link("enquiry.html")
     wa = f'https://wa.me/{CONTACT["whatsapp_intl"]}'
+    is_heli = kind == "heli"
+    cabin_label = UI["routes_title"] if is_heli else UI["cabins_title"]
 
     infobar = (
         f'<div class="boat-infobar"><div class="wrap"><div class="boat-infobar-row">'
-        f'<div><span class="label light">{esc(t(UI["boat_class_label"]))}</span><p>{esc(cat_name)}</p></div>'
+        f'<div><span class="label light">{esc(t(UI["heli_class_label"] if is_heli else UI["boat_class_label"]))}</span><p>{esc(cat_name)}</p></div>'
         f'<div><span class="label light">{esc(t(UI["status_label"]))}</span><p>{esc(t(UI["status_available"]))}</p></div>'
         f'<div><span class="label light">{esc(t(UI["destination_label"]))}</span><p>{esc(t(det["destination"]))}</p>'
         f'<span class="boat-depart">{esc(t(det["depart"]))}</span></div>'
@@ -604,7 +609,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
         f'</div></div></div>')
 
     tabs = ("#about", UI["about_title"]), ("#facilities", UI["facilities_title_short"]), \
-           ("#cabin", UI["cabins_title"]), ("#gallery", UI["gallery_title"]), \
+           ("#cabin", cabin_label), ("#gallery", UI["gallery_title"]), \
            ("#details", UI["details_title"]), ("#faq", UI["faq_title"])
     tabnav = ('<nav class="boat-tabs"><div class="wrap"><div class="boat-tabs-row">'
               + "".join(f'<a href="{href}">{esc(t(label))}</a>' for href, label in tabs)
@@ -623,9 +628,12 @@ def boat_detail_sections(pg, slug, name, cat_name):
                 f'<button class="cabin-arrow next" aria-label="Next photo">{CHEV_R}</button>'
                 f'<div class="cabin-dots">{dots}</div></div>')
 
+    def cabin_badge(c):
+        return esc(t(c["badge"])) if "badge" in c else f'{c["count"]} {esc(t(UI["cabins_title"]))}'
+
     cabins_html = "".join(
         f'<div class="cabin-row">{cabin_media(c)}'
-        f'<div><h3>{esc(t(c["name"]))}</h3><span class="cabin-count">{c["count"]} {esc(t(UI["cabins_title"]))}</span>'
+        f'<div><h3>{esc(t(c["name"]))}</h3><span class="cabin-count">{cabin_badge(c)}</span>'
         f'<ul class="cabin-feat">{"".join(f"<li>{esc(t(x))}</li>" for x in c["features"])}</ul></div></div>'
         for c in det["cabins"])
 
@@ -638,13 +646,15 @@ def boat_detail_sections(pg, slug, name, cat_name):
                         if len(det["gallery"]) > GALLERY_PREVIEW else "")
 
     specs_html = "".join(f'<div><dt>{esc(t(k))}</dt><dd>{esc(t(v))}</dd></div>' for k, v in det["specs"])
-    lowest = min(det["seasons"], key=lambda r: r[2])
+    on_request = det.get("price_unit") == "request"
+    lowest = det["seasons"][0] if on_request else min(det["seasons"], key=lambda r: r[2])
     vat_pct = det.get("vat_percent")
     vat_suffix = f' <strong class="vat-note">({esc(t(UI["plus_vat"]).format(pct=vat_pct))})</strong>' if vat_pct else ""
-    price_unit = UI["per_package"] if det.get("price_unit") == "package" else UI["per_night"]
+    price_unit = ({"en": "", "id": ""} if on_request
+                  else UI["per_package"] if det.get("price_unit") == "package" else UI["per_night"])
     side_price_rows = "".join(
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
-        f'<dd>{esc(price)}<span>{esc(t(price_unit))}'
+        f'<dd>{esc(t(price))}<span>{esc(t(price_unit))}'
         f'{" · " + esc(t(UI["min_nights"]).format(n=nights)) if nights else ""}{vat_suffix}</span></dd></div>'
         for pname, when, price, nights in det["seasons"])
     side_price_rows += "".join(
@@ -658,10 +668,11 @@ def boat_detail_sections(pg, slug, name, cat_name):
         shared_html = (f'<p class="label light boat-side-spec">{esc(t(UI["shared_cabin_title"]))}</p>'
                         f'<dl class="boat-side-prices">{shared_rows}</dl>')
     price_note_html = f'<p class="boat-side-note">{esc(t(det["price_note"]))}</p>' if det.get("price_note") else ""
+    start_note = "" if on_request else f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
     side = (
-        f'<aside class="boat-side"><p class="label light">{esc(t(UI["charter_price_title"]))}</p>'
-        f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
-        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(price_unit))}{vat_suffix}</span></p>'
+        f'<aside class="boat-side"><p class="label light">{esc(t(UI["flight_price_title"] if is_heli else UI["charter_price_title"]))}</p>'
+        f'{start_note}'
+        f'<p class="boat-price-big">{esc(t(lowest[2]))}<span>{esc(t(price_unit))}{vat_suffix}</span></p>'
         f'<dl class="boat-side-prices">{side_price_rows}</dl>{shared_html}{price_note_html}'
         f'<a class="btn btn-ivory" href="{enquiry}">{esc(t(UI["plan_now"]))}</a>'
         f'<a class="btn btn-line light" href="{wa}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a>'
@@ -670,9 +681,9 @@ def boat_detail_sections(pg, slug, name, cat_name):
 
     main = (
         f'<section id="about"><h2>{esc(t(UI["about_title"]))} {esc(name)}</h2><p>{esc(t(det["about"]))}</p></section>'
-        f'<section id="facilities"><h2>{esc(t(UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></section>'
+        f'<section id="facilities"><h2>{esc(t(UI["heli_facilities_title"] if is_heli else UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></section>'
         f'<section id="gallery"><h2>{esc(t(UI["gallery_title"]))}</h2><div class="gallery-grid">{gallery_html}</div>{gallery_more_btn}</section>'
-        f'<section id="cabin"><h2>{esc(t(UI["cabins_title"]))}</h2><div class="cabin-list">{cabins_html}</div></section>')
+        f'<section id="cabin"><h2>{esc(t(cabin_label))}</h2><div class="cabin-list">{cabins_html}</div></section>')
     grid = f'<div class="wrap"><div class="boat-grid"><div class="boat-main">{main}</div>{side}</div></div>'
 
     def contract_items(items):
@@ -757,6 +768,32 @@ def boat_page(pg, s, item, boat):
                f'<a class="link" href="{sub_href(pg, s, a)}">{esc(t(UI["view_all"]))}</a></div>'
                f'<div class="grid g4">{more}</div></div></section>' if more else "")
             + cta_band(pg))
+    return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
+
+
+def heli_page(pg, s, item, heli):
+    """One page per named aircraft in HELICOPTER_FLEET, linked from its category's
+    'Our fleet' grid — the helicopter counterpart of boat_page."""
+    t = pg.t
+    a, n, d = item
+    slug, name, aircraft, guests = heli
+    cat_name, sname = t(n), t(s["name"])
+    specs = f'{aircraft} · {t(UI["fleet_up_to"]).format(n=guests)}'
+    hero = page_hero(pg, name, specs,
+                     [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))),
+                      (cat_name, sub_href(pg, s, a)), (name, None)],
+                     pic_style(pg, "fleet", slug, FLEET_PIC))
+    det = BOAT_DETAILS.get(slug)
+    if det:
+        body = hero + boat_detail_sections(pg, slug, name, cat_name, kind="heli") + cta_band(pg)
+        return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
+
+    o = OFFERS.get(f"{s['slug']}/{a}")
+    lead = f'<div class="block offer-text"><p class="lead">{esc(t(o["lead"]))}</p></div>' if o else ""
+    side = f"""<aside class="facts"><p class="facts-name">{esc(name)}</p><p class="facts-text">{esc(specs)}</p>
+      <a class="btn btn-solid" href="{pg.link("enquiry.html")}">{esc(t(UI["plan_now"]))}</a>
+      <a class="btn btn-line" href="https://wa.me/{CONTACT["whatsapp_intl"]}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a></aside>"""
+    body = hero + f'<div class="wrap"><div class="pkg"><div>{lead}</div>{side}</div></div>' + cta_band(pg)
     return layout(pg, f"{name} | {cat_name} | {sname} | Komodo and Ko", specs, body)
 
 
@@ -1153,6 +1190,9 @@ def build():
                 for boat in FLEET.get(f"{s['slug']}/{it[0]}", []):
                     pages[f"services/{s['slug']}/{it[0]}/{boat[0]}.html"] = (
                         lambda s, it, boat: lambda pg: boat_page(pg, s, it, boat))(s, it, boat)
+                for heli in HELICOPTER_FLEET.get(f"{s['slug']}/{it[0]}", []):
+                    pages[f"services/{s['slug']}/{it[0]}/{heli[0]}.html"] = (
+                        lambda s, it, heli: lambda pg: heli_page(pg, s, it, heli))(s, it, heli)
         for p in PACKAGES:
             if p.get("variants"):
                 pages[package_own_page(p)] = (lambda p: lambda pg: package_category_page(pg, p))(p)

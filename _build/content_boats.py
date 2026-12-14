@@ -2832,4 +2832,90 @@ BOAT_DETAILS = {
         "gallery": ["vessel-golden", "vessel-dusk", "rooftop-deck", "shaded-sundeck", "indoor-dining",
                     "snorkeling"],
     },
+
+    # ---------------------------------------------------------------- Helicopter
+    # Reuses the same fact-sheet renderer as the boats above (see boat_detail_sections
+    # in build.py, kind="heli"): "cabins" below becomes the scenic-route list, and
+    # each route's "badge" replaces the cabin count.
+    "sumba-air": {
+        "destination": L("Sumba, Indonesia", "Sumba, Indonesia"),
+        "depart": L("Departs from the Sumba Air Pad", "Berangkat dari Sumba Air Pad"),
+        "about": L(
+            "Sumba Air operates private scenic helicopter flights over Sumba, pairing a Bell 407 helicopter "
+            "with a set of routes built around the island's beaches, waterfalls, hills and coastline. Every "
+            "flight is a private charter for your group, with a pilot and aircraft dedicated to you alone.",
+            "Sumba Air mengoperasikan penerbangan helikopter wisata pribadi di atas Sumba, menggunakan "
+            "helikopter Bell 407 dengan serangkaian rute yang dirancang mengelilingi pantai, air terjun, "
+            "perbukitan, dan garis pantai pulau ini. Setiap penerbangan adalah charter pribadi untuk "
+            "rombongan Anda, dengan pilot dan pesawat yang khusus untuk Anda."),
+        "facilities_short": L(
+            "A pilot briefing before take-off, a route chosen to match the time you have, and a private "
+            "cabin for up to 6 guests. Six routes are available, from a 15-minute introduction to Sumba's "
+            "landscapes to a 70-minute flight out to remote Salura Island.",
+            "Briefing pilot sebelum lepas landas, rute yang dipilih sesuai waktu yang Anda miliki, dan kabin "
+            "pribadi untuk hingga 6 tamu. Tersedia enam rute, mulai dari pengenalan 15 menit terhadap "
+            "lanskap Sumba hingga penerbangan 70 menit menuju Pulau Salura yang terpencil."),
+        "cabins": [
+            {"photos": ["route-glimpse"], "name": L("A Glimpse of Sumba", "Sekilas Sumba"), "badge": L("15 mins", "15 menit"),
+             "features": [L("Beaches, cliffs and rolling highlands", "Pantai, tebing, dan perbukitan"),
+                          L("Sculpted rice terraces", "Sawah berundak"),
+                          L("A short, scenic first flight", "Penerbangan singkat pertama yang indah")]},
+            {"photos": ["route-sunset"], "name": L("Sunset Over Sumba", "Sunset di Atas Sumba"), "badge": L("20 mins", "20 menit"),
+             "features": [L("Coastline, hills and ocean in golden light", "Garis pantai, bukit, dan laut di cahaya keemasan"),
+                          L("Timed for sunset", "Diatur waktunya saat matahari terbenam"),
+                          L("An atmospheric way to end the day", "Cara berkesan mengakhiri hari")]},
+            {"photos": ["route-valleys"], "name": L("Valleys & Waterfalls", "Lembah & Air Terjun"), "badge": L("30 mins", "30 menit"),
+             "features": [L("Wanukaka's green valleys", "Lembah hijau Wanukaka"),
+                          L("Lapopu Waterfall from above", "Air Terjun Lapopu dari udara"),
+                          L("Forested hills and winding rivers", "Bukit berhutan dan sungai berkelok")]},
+            {"photos": ["route-southwest"], "name": L("The Untamed Southwest", "Barat Daya yang Liar"), "badge": L("35 mins", "35 menit"),
+             "features": [L("Secluded beaches and rugged headlands", "Pantai tersembunyi dan tanjung berbatu"),
+                          L("Traditional villages below", "Desa tradisional di bawah"),
+                          L("Sweeping southwestern coastline", "Garis pantai barat daya yang luas")]},
+            {"photos": ["route-hills"], "name": L("The Painted Hills", "Bukit Berwarna"), "badge": L("50 mins", "50 menit"),
+             "features": [L("Tanarara and Hiliwuku hills", "Bukit Tanarara dan Hiliwuku"),
+                          L("Colour-shifting landscape", "Lanskap yang berubah warna"),
+                          L("A longer, scenic inland route", "Rute darat yang lebih panjang dan indah")]},
+            {"photos": ["route-southern"], "name": L("Southern Shores", "Pesisir Selatan"), "badge": L("1 hr 10 mins", "1 jam 10 menit"),
+             "features": [L("Remote Salura Island", "Pulau Salura yang terpencil"),
+                          L("Deep blue water and untouched coastline", "Air biru pekat dan garis pantai alami"),
+                          L("The longest route on offer", "Rute terpanjang yang tersedia")]},
+        ],
+        "specs": [
+            (L("Aircraft", "Pesawat"), "Bell 407 Helicopter"),
+            (L("Capacity", "Kapasitas"), L("Up to 6 guests", "Hingga 6 tamu")),
+            (L("Base", "Basis"), L("Sumba Air Pad, Sumba", "Sumba Air Pad, Sumba")),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter", "Private Charter")),
+        ],
+        "price_unit": "request",
+        "seasons": [
+            (L("Scenic Flight Charter", "Charter Penerbangan Wisata"), "", L("On request", "Sesuai permintaan"), None),
+        ],
+        "faq": [
+            (L("How many guests can fly at once?", "Berapa jumlah tamu yang bisa terbang sekaligus?"),
+             L("Up to 6 guests per flight aboard the Bell 407.", "Hingga 6 tamu per penerbangan dengan Bell 407.")),
+            (L("Can I choose any route and time?", "Bisakah saya memilih rute dan waktu bebas?"),
+             L("Yes, every flight is a private charter — we help you choose a route and time that fits your schedule.",
+               "Ya, setiap penerbangan adalah charter pribadi — kami membantu Anda memilih rute dan waktu sesuai jadwal Anda.")),
+            (L("How much does a flight cost?", "Berapa biaya penerbangannya?"),
+             L("Pricing depends on the route and schedule — message us on WhatsApp or the enquiry form and we'll confirm a quote.",
+               "Harga tergantung rute dan jadwal — hubungi kami lewat WhatsApp atau formulir enquiry dan kami akan konfirmasi harganya.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "inclusions": [
+            L("Private charter for your group", "Charter pribadi untuk rombongan Anda"),
+            L("Pilot and aircraft for your chosen route", "Pilot dan pesawat untuk rute pilihan Anda"),
+            L("Pre-flight safety briefing", "Briefing keselamatan sebelum terbang"),
+            L("Pick-up at the helipad nearest your hotel, on request", "Penjemputan di helipad terdekat dari hotel Anda, sesuai permintaan"),
+        ],
+        "exclusions": [
+            L("Hotel or villa transfers to and from the helipad", "Transfer hotel atau villa menuju dan dari helipad"),
+            L("Photography or videography service", "Layanan foto atau video"),
+            L("Travel insurance", "Asuransi perjalanan"),
+            L("Items of a personal nature", "Barang-barang bersifat pribadi"),
+        ],
+        "gallery": ["01", "02", "03", "04"],
+    },
 }
