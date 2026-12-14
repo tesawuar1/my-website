@@ -333,22 +333,23 @@ def services_index_block(pg):
 
 
 def package_card(pg, p, dropdown=False):
-    """A package card. Categories with several durations (Komodo Tour, Raja Ampat
-    Tour) get a dropdown of their variants when dropdown=True, so picking one goes
-    straight to that variant's page; otherwise it is a plain link to its own page."""
+    """A package card: a photo with a brass duration tag overlapping its top edge,
+    and a footer that is either a round "go" button, or (for categories with
+    several durations, like Komodo Tour and Raja Ampat Tour) a duration picker
+    that jumps straight to that variant's page."""
     t = pg.t
     cat_href = pg.link(package_own_page(p))
     style = pic_style(pg, "packages", p["slug"], p["pic"])
     if dropdown and p.get("variants"):
-        opts = []
-        for v in p["variants"]:
-            opts.append(f'<option value="{variant_href(pg, p, v)}">{esc(t(v["name"]))}</option>')
-        opts = "".join(opts)
-        return (f'<div class="ed cat"><a class="pic" href="{cat_href}"><div class="bg" style="{style}"></div></a>'
-                f'<div class="txt"><span class="meta">{esc(t(p["duration"]))}</span><h3>{esc(t(p["name"]))}</h3>'
-                f'<select data-nav aria-label="{esc(t(p["name"]))}">'
-                f'<option value="{cat_href}" selected>{esc(t(UI["choose_duration"]))}</option>{opts}</select></div></div>')
-    return ed_card(cat_href, t(p["name"]), style, meta=t(p["duration"]), link_label=t(UI["view_package"]))
+        opts = "".join(f'<option value="{variant_href(pg, p, v)}">{esc(t(v["name"]))}</option>' for v in p["variants"])
+        footer = (f'<select class="pk-select" data-nav aria-label="{esc(t(p["name"]))}">'
+                  f'<option value="{cat_href}" selected>{esc(t(UI["choose_duration"]))}</option>{opts}</select>')
+    else:
+        footer = f'<a class="pk-go" href="{cat_href}" aria-label="{esc(t(UI["view_package"]))}">{ARROW_UR}</a>'
+    return (f'<div class="pk-card"><a class="pk-pic" href="{cat_href}">'
+            f'<div class="pk-img"><div class="bg" style="{style}"></div></div>'
+            f'<span class="pk-tag">{esc(t(p["duration"]))}</span></a>'
+            f'<div class="pk-body"><h3>{esc(t(p["name"]))}</h3>{footer}</div></div>')
 
 
 def package_grid(pg, cls="g3", exclude=None, dropdown=False):

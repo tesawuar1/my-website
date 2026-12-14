@@ -214,6 +214,27 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .fleet-actions .fleet-btn+.fleet-btn{border-left:1px solid var(--line-d)}
 .fleet-btn:hover{background:rgba(244,240,227,.08)}
 
+/* Package cards: a photo with a brass duration tag overlapping its top edge,
+   and a footer that is a round "go" button or a duration picker */
+.pk-card{position:relative;background:var(--paper);border-radius:20px;overflow:hidden;
+  box-shadow:0 22px 44px -26px rgba(20,32,19,.35)}
+.pk-pic{position:relative;display:block}
+.pk-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--forest)}
+.pk-img .bg{position:absolute;inset:0;background-repeat:no-repeat;transition:transform 1.6s var(--ease)}
+.pk-card:hover .pk-img .bg{transform:scale(1.06)}
+.pk-tag{position:absolute;top:16px;left:16px;z-index:2;background:var(--ivory);color:var(--forest);
+  font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.02em;line-height:1;
+  padding:9px 14px;border-radius:999px;box-shadow:0 10px 20px -8px rgba(20,32,19,.5)}
+.pk-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:22px 22px 24px}
+.pk-body h3{font-size:clamp(20px,1.7vw,24px)}
+.pk-go{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;
+  border:1.5px solid var(--forest);color:var(--forest);transition:background .25s var(--ease),color .25s var(--ease)}
+.pk-go svg{width:16px;height:16px}
+.pk-select{width:100%;font:inherit;font-size:14px;color:var(--forest);border:1px solid var(--line);
+  border-radius:999px;padding:11px 16px;background:var(--paper);cursor:pointer;transition:border-color .25s}
+.pk-select:focus{outline:none;border-color:var(--forest)}
+.rail .pk-card{scroll-snap-align:start}
+
 /* Destination rail */
 .rail-ctl{display:flex;gap:10px}
 .rail-ctl button{width:54px;height:54px;border:1px solid var(--forest);color:var(--forest);display:grid;place-items:center;transition:background .3s,color .3s}
@@ -618,6 +639,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .ed h3{font-size:19px}
   .ed p{font-size:13.5px}
   .fleet-info h3{font-size:17px}
+  .pk-select{font-size:13px;padding:10px 12px}
 
   /* Concierge services cards: bigger card, bolder title, tiny description (requested exception) */
   .svc-card h3{font-size:26px;font-weight:700}
@@ -697,6 +719,10 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .grid.offers .ed:hover .pic{transform:none;box-shadow:none}
   .item.has-pic:hover .item-pic{transform:translateY(-6px);box-shadow:0 22px 44px -18px rgba(20,32,19,.45)}
   .item.has-pic:hover .item-pic .bg{transform:scale(1.07)}
+  .pk-card{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .pk-card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -20px rgba(20,32,19,.4)}
+  .pk-go{transition:background .25s var(--ease),color .25s var(--ease)}
+  .pk-go:hover{background:var(--forest);color:var(--ivory)}
   .crest:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 30px 60px -24px rgba(20,32,19,.55)}
   .why-grid div,.options div,.item:not(.has-pic){transition:transform .5s var(--ease)}
   .why-grid div:hover,.options div:hover,.item:not(.has-pic):hover{transform:translateY(-6px)}
