@@ -1910,4 +1910,127 @@ BOAT_DETAILS = {
                     "dive-preparation", "restaurant", "outdoor-lounge", "kayaking", "the-chefs",
                     "evening-beach"],
     },
+    "jakare": {
+        "destination": L("Komodo, Raja Ampat, Alor, Banda Sea & Halmahera", "Komodo, Raja Ampat, Alor, Laut Banda & Halmahera"),
+        "depart": L("Departs Labuan Bajo or Sorong", "Berangkat dari Labuan Bajo atau Sorong"),
+        "about": L(
+            "Built in Tanah Beru, South Sulawesi between 2015 and 2017, the two-masted schooner Jakaré carries up "
+            "to 12 guests across 5 boutique cabins, all air-conditioned with private en-suite bathrooms. Spacious "
+            "common areas — a large solarium, a dedicated diving area, a yoga deck, a dining room and a lounge with "
+            "bean bags — make her perfectly suited to small groups or families with children, while a private rear "
+            "deck allows bathing directly from the boat. Jakaré operates as a fully-fledged onboard dive center, "
+            "with a bilingual instructor leading flexible, guest-tailored dives across Indonesia's most remarkable "
+            "waters.",
+            "Dibangun di Tanah Beru, Sulawesi Selatan antara 2015 dan 2017, kapal schooner bertiang dua Jakaré "
+            "membawa hingga 12 tamu di 5 kabin butik, semuanya ber-AC dengan kamar mandi en-suite pribadi. Area "
+            "bersama yang luas — solarium besar, area diving khusus, dek yoga, ruang makan, dan lounge dengan bean "
+            "bag — membuatnya sangat cocok untuk grup kecil atau keluarga dengan anak-anak, sementara dek belakang "
+            "pribadi memungkinkan mandi langsung dari kapal. Jakaré beroperasi sebagai dive center lengkap, dengan "
+            "instruktur dwibahasa yang memandu penyelaman fleksibel sesuai keinginan tamu di perairan terbaik "
+            "Indonesia."),
+        "facilities_short": L(
+            "Onboard, guests find a large sun deck for yoga and sunrise or sunset views, a dedicated front dive "
+            "deck, a naturally ventilated dining and lounge area with 360° views, and a reading nook with bean "
+            "bags. The dive center carries two high-pressure compressors, Aqualung dive and snorkeling gear, TEK "
+            "and rental equipment, and Nitrox for certified divers, alongside 2 dinghies, 2 kayaks, a SUP and a "
+            "wakeboard, with Starlink internet onboard.",
+            "Di kapal, tamu akan menemukan sun deck luas untuk yoga dan menikmati matahari terbit atau terbenam, "
+            "dive deck khusus di depan, area makan dan lounge berventilasi alami dengan pemandangan 360°, serta "
+            "sudut membaca dengan bean bag. Dive center dilengkapi dua kompresor bertekanan tinggi, peralatan "
+            "diving dan snorkeling Aqualung, peralatan TEK dan sewa, serta Nitrox untuk penyelam bersertifikat, "
+            "bersama 2 dinghy, 2 kayak, 1 SUP dan wakeboard, dengan internet Starlink di kapal."),
+        "cabins": [
+            {"photos": ["cabin-standard-1"],
+             "name": L("Standard Cabin (Anthias & Banggai)", "Kabin Standard (Anthias & Banggai)"), "count": 2,
+             "features": [L("Single Bed 120cm + Single Bed 85cm", "Ranjang Single 120cm + Ranjang Single 85cm"),
+                          L("Air Conditioning", "AC"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Ample Storage Space", "Ruang Penyimpanan Luas")]},
+            {"photos": ["cabin-premium-1", "cabin-premium-2", "cabin-premium-3"],
+             "name": L("Premium Central Cabin (Lotus & Orchid)", "Kabin Premium Central (Lotus & Orchid)"), "count": 2,
+             "features": [L("Double Bed 140cm + Single Bed 80cm", "Ranjang Double 140cm + Ranjang Single 80cm"),
+                          L("Air Conditioning", "AC"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite"),
+                          L("Ample Storage Space", "Ruang Penyimpanan Luas")]},
+            {"photos": ["cabin-aft-1"],
+             "name": L("Premium Aft Cabin (Dewi Sri)", "Kabin Premium Aft (Dewi Sri)"), "count": 1,
+             "features": [L("Double Bed 150cm", "Ranjang Double 150cm"),
+                          L("Private Wooden Deck with Direct Water Access", "Dek Kayu Pribadi dengan Akses Langsung ke Air"),
+                          L("Air Conditioning", "AC"),
+                          L("En-Suite Bathroom", "Kamar Mandi En-Suite")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Two-Masted Schooner", "Schooner Bertiang Dua")),
+            (L("Dimension", "Dimensi"), "30 m x 7.5 m"),
+            (L("Construction", "Konstruksi"), L("Tanah Beru, South Sulawesi (2015-2017)", "Tanah Beru, Sulawesi Selatan (2015-2017)")),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("6 to 8 knots", "6 hingga 8 knot")),
+            (L("Max Sail Area", "Luas Layar Maksimum"), "500 m²"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter or Shared Voyage", "Private Charter atau Shared Voyage")),
+        ],
+        "seasons": [
+            (L("Komodo", "Komodo"), "", "USD 4,900", 0),
+            (L("Raja Ampat", "Raja Ampat"), "", "USD 5,500", 0),
+        ],
+        "charter_notes": [
+            (L("Private Charter Capacity", "Kapasitas Private Charter"), L("Up to 10 Guests (12 with Additional Passengers)", "Hingga 10 Tamu (12 dengan Tamu Tambahan)")),
+            (L("Additional Passengers (up to 2)", "Tamu Tambahan (hingga 2)"), "USD 250 / night / person"),
+        ],
+        "shared_cabins": [
+            (L("Standard Cabin (Anthias & Banggai)", "Kabin Standard (Anthias & Banggai)"), "USD 500"),
+            (L("Premium Cabin (Lotus, Orchid & Dewi Sri)", "Kabin Premium (Lotus, Orchid & Dewi Sri)"), "USD 580"),
+        ],
+        "price_note": L(
+            "Private Charter rates are per night for the whole vessel, for up to 10 guests across all 5 cabins "
+            "(up to 12 with 2 additional passengers at USD 250/night each), with a personalized itinerary. Shared "
+            "Voyage rates are published per person, per night, based on double occupancy, for guests joining a "
+            "scheduled departure.",
+            "Harga Private Charter berlaku per malam untuk seluruh kapal, hingga 10 tamu di 5 kabin (hingga 12 "
+            "dengan 2 tamu tambahan @ USD 250/malam), dengan itinerary yang dipersonalisasi. Harga Shared Voyage "
+            "dipublikasikan per orang, per malam, berdasarkan okupansi ganda, untuk tamu yang bergabung dalam "
+            "keberangkatan terjadwal."),
+        "faq": [
+            (L("What type of boat is Jakaré?", "Apa jenis kapal Jakaré?"),
+             L("Jakaré is a 30-metre two-masted wooden schooner built in Tanah Beru, South Sulawesi between 2015 "
+               "and 2017, offering high-end air-conditioned cabins and spacious common areas.",
+               "Jakaré adalah schooner kayu bertiang dua sepanjang 30 meter yang dibangun di Tanah Beru, Sulawesi "
+               "Selatan antara 2015 dan 2017, menawarkan kabin ber-AC kelas atas dan area bersama yang luas.")),
+            (L("How many guests and cabins does Jakaré have?", "Berapa jumlah tamu dan kabin di Jakaré?"),
+             L("Jakaré has 5 cabins: 2 Standard cabins (Anthias & Banggai), 2 Premium Central cabins (Lotus & "
+               "Orchid) and 1 Premium Aft cabin (Dewi Sri), accommodating up to 10-12 guests on Private Charter.",
+               "Jakaré memiliki 5 kabin: 2 kabin Standard (Anthias & Banggai), 2 kabin Premium Central (Lotus & "
+               "Orchid) dan 1 kabin Premium Aft (Dewi Sri), menampung hingga 10-12 tamu pada Private Charter.")),
+            (L("Can I book Jakaré for a private charter?", "Bisakah saya memesan Jakaré untuk private charter?"),
+             L("Yes, Jakaré is available as a Private Charter with a personalized itinerary for up to 10 guests "
+               "(12 with 2 additional passengers), or as individual cabin bookings on a Shared Voyage.",
+               "Ya, Jakaré tersedia sebagai Private Charter dengan itinerary yang dipersonalisasi untuk hingga 10 "
+               "tamu (12 dengan 2 tamu tambahan), atau sebagai pemesanan kabin individual pada Shared Voyage.")),
+            (L("What is the Dewi Sri cabin?", "Apa itu kabin Dewi Sri?"),
+             L("Dewi Sri is Jakaré's most exclusive cabin, a premium aft cabin with a 150cm double bed and a "
+               "unique wooden deck providing direct access to the turquoise waters.",
+               "Dewi Sri adalah kabin paling eksklusif di Jakaré, kabin premium aft dengan ranjang double 150cm "
+               "dan dek kayu unik yang memberikan akses langsung ke perairan toska.")),
+            (L("What destinations does Jakaré cruise?", "Destinasi apa saja yang disinggahi Jakaré?"),
+             L("Jakaré cruises across Komodo National Park, Raja Ampat, Alor, the Banda Sea and Halmahera, among "
+               "Indonesia's most celebrated diving regions.",
+               "Jakaré berlayar melintasi Taman Nasional Komodo, Raja Ampat, Alor, Laut Banda dan Halmahera, di "
+               "antara wilayah diving paling terkenal di Indonesia.")),
+            (L("What diving support is onboard?", "Dukungan diving apa yang tersedia di kapal?"),
+             L("Jakaré operates as a fully-fledged dive center with a bilingual French- and English-speaking "
+               "instructor, two high-pressure compressors, Aqualung gear, TEK and rental equipment, and Nitrox "
+               "for certified divers, typically running three flexible dives a day.",
+               "Jakaré beroperasi sebagai dive center lengkap dengan instruktur dwibahasa Prancis dan Inggris, "
+               "dua kompresor bertekanan tinggi, peralatan Aqualung, peralatan TEK dan sewa, serta Nitrox untuk "
+               "penyelam bersertifikat, umumnya menjalankan tiga dive fleksibel per hari.")),
+            (L("What other activities are available onboard?", "Aktivitas lain apa yang tersedia di kapal?"),
+             L("Beyond diving, guests can enjoy yoga on the sun deck, kayaking, paddleboarding, wakeboarding, and "
+               "bathing directly from the private rear deck.",
+               "Selain diving, tamu dapat menikmati yoga di sun deck, kayak, paddleboard, wakeboard, dan mandi "
+               "langsung dari dek belakang pribadi.")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": ["vessel-anchor-sunset", "vessel-aerial-deck", "lounge-dining", "sun-deck",
+                    "remote-island", "padar-island", "kayaking", "snorkeling", "sunset"],
+    },
 }
