@@ -2245,7 +2245,7 @@ BOAT_DETAILS = {
         ],
         "charter_notes": [
             (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 430", "Mulai USD 430")),
-            (L("Private Charter (2027)", "Charter Pribadi (2027)"), L("From USD 5,600", "Mulai USD 5,600")),
+            (L("Private Charter (2027), 2D1N", "Charter Pribadi (2027), 2D1N"), L("From USD 6,400", "Mulai USD 6,400")),
             (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 460", "Mulai USD 460")),
         ],
         "inclusions": [
