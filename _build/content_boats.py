@@ -2504,4 +2504,189 @@ BOAT_DETAILS = {
         "gallery": ["vessel-aerial-top", "vessel-islands", "bow-jacuzzi", "bow-view", "shaded-lounge",
                     "indoor-lounge"],
     },
+    "naturalia": {
+        "destination": L("Komodo National Park", "Taman Nasional Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Naturalia Cruise is a newly built (2026) 33.45-metre luxury phinisi, hand-built in Bulukumba, South "
+            "Sulawesi, and operated by Komodo Luxury, part of Juara Holding Group. She sails from Labuan Bajo "
+            "through Komodo National Park with 8 air-conditioned cabins across three decks for up to 24 guests, "
+            "and can be booked either by the cabin on a shared departure or as a private charter of the whole "
+            "boat for sightseeing, snorkelling or diving.",
+            "Naturalia Cruise adalah phinisi mewah yang baru dibangun (2026) sepanjang 33.45 meter, dibuat "
+            "dengan tangan di Bulukumba, Sulawesi Selatan, dan dioperasikan oleh Komodo Luxury, bagian dari "
+            "Juara Holding Group. Ia berlayar dari Labuan Bajo melintasi Taman Nasional Komodo dengan 8 kabin "
+            "ber-AC di tiga dek untuk hingga 24 tamu, dan dapat dipesan per kabin pada keberangkatan bersama "
+            "atau sebagai charter pribadi seluruh kapal untuk sightseeing, snorkeling, atau diving."),
+        "facilities_short": L(
+            "Guests enjoy the Serenity Deck, the Panoramic Dining Deck, and a air-conditioned Cozy Dining "
+            "Lounge, alongside cabins finished with private balconies, and in two cases a private jacuzzi or "
+            "bathtub. A speaker and karaoke set, snorkeling gear and a paddleboard are included on every trip.",
+            "Tamu menikmati Serenity Deck, Panoramic Dining Deck, dan Cozy Dining Lounge ber-AC, serta kabin "
+            "dengan balkon pribadi, dan pada dua kabin tertentu dilengkapi jacuzzi atau bathtub pribadi. Speaker "
+            "dan set karaoke, peralatan snorkeling dan paddleboard sudah termasuk dalam setiap perjalanan."),
+        "cabins": [
+            {"photos": ["cabin-azure-1", "cabin-azure-2", "cabin-azure-3"],
+             "name": L("Azure (Upper Deck)", "Azure (Upper Deck)"), "count": 1,
+             "features": [L("Queen Bed", "Kasur Queen"), L("Private Balcony & Bathtub", "Balkon & Bathtub Pribadi"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-coral-1", "cabin-coral-2"],
+             "name": L("Coral (Upper Deck)", "Coral (Upper Deck)"), "count": 1,
+             "features": [L("Queen Bed + One Single Bed", "Kasur Queen + Satu Kasur Single"),
+                          L("Shared Balcony", "Balkon Berbagi"), L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-breeze-1"],
+             "name": L("Breeze (Upper Deck)", "Breeze (Upper Deck)"), "count": 1,
+             "features": [L("Two Queen Beds", "Dua Kasur Queen"), L("Shared Balcony", "Balkon Berbagi"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-aurea-1", "cabin-aurea-2"],
+             "name": L("Aurea (Main Deck)", "Aurea (Main Deck)"), "count": 1,
+             "features": [L("Two Queen Beds", "Dua Kasur Queen"),
+                          L("Private Balcony with Jacuzzi", "Balkon Pribadi dengan Jacuzzi"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-sandal-1", "cabin-sandal-2"],
+             "name": L("Sandal (Main Deck)", "Sandal (Main Deck)"), "count": 1,
+             "features": [L("King Bed + One Single Bed", "Kasur King + Satu Kasur Single"),
+                          L("Private Balcony & Bathtub", "Balkon & Bathtub Pribadi"),
+                          L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-tide-1", "cabin-tide-2"],
+             "name": L("Tide (Lower Deck)", "Tide (Lower Deck)"), "count": 1,
+             "features": [L("Double Bed + Two Single Beds", "Kasur Double + Dua Kasur Single"),
+                          L("Two Private Bathrooms", "Dua Kamar Mandi Pribadi"),
+                          L("Porthole View", "Pemandangan Jendela Bundar"), L("Air Conditioning", "AC")]},
+            {"photos": ["cabin-lagoon-1"],
+             "name": L("Lagoon 1 & 2 (Lower Deck)", "Lagoon 1 & 2 (Lower Deck)"), "count": 2,
+             "features": [L("Double Bed", "Kasur Double"),
+                          L("Porthole View", "Pemandangan Jendela Bundar"), L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Type", "Tipe"), L("Luxury Phinisi", "Phinisi Mewah")),
+            (L("Year Built", "Tahun Dibuat"), "2026"),
+            (L("Built In", "Dibuat Di"), L("Bulukumba, South Sulawesi", "Bulukumba, Sulawesi Selatan")),
+            (L("Dimension", "Dimensi"), "33.45 m x 6 m"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 9 knots", "7 hingga 9 knot")),
+            (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D22 / 200 HP / 2200 RPM"),
+        ],
+        "seasons": [
+            (L("Private Charter, Whole Boat (Full Day), 1-8 Guests",
+               "Charter Pribadi, Seluruh Kapal (Full Day), 1-8 Tamu"), "", "USD 5,100", 0),
+        ],
+        "charter_notes": [
+            (L("Private Charter (Full Day), 9-16 Guests", "Charter Pribadi (Full Day), 9-16 Tamu"), "USD 5,500"),
+            (L("Private Charter (Full Day), 17-24 Guests", "Charter Pribadi (Full Day), 17-24 Tamu"), "USD 6,000"),
+            (L("Private Charter (2D1N), 1-8 Guests", "Charter Pribadi (2D1N), 1-8 Tamu"), "USD 7,400"),
+            (L("Private Charter (2D1N), 9-16 Guests", "Charter Pribadi (2D1N), 9-16 Tamu"), "USD 8,200"),
+            (L("Private Charter (2D1N), 17-24 Guests", "Charter Pribadi (2D1N), 17-24 Tamu"), "USD 9,200"),
+            (L("Private Charter (3D2N), 1-8 Guests", "Charter Pribadi (3D2N), 1-8 Tamu"), "USD 8,200"),
+            (L("Private Charter (3D2N), 9-16 Guests", "Charter Pribadi (3D2N), 9-16 Tamu"), "USD 9,200"),
+            (L("Private Charter (3D2N), 17-24 Guests", "Charter Pribadi (3D2N), 17-24 Tamu"), "USD 10,100"),
+            (L("Open Trip, Sandal, per Person (3D2N)", "Open Trip, Sandal, per Orang (3D2N)"), "USD 800"),
+            (L("Open Trip, Aurea, per Person (3D2N)", "Open Trip, Aurea, per Orang (3D2N)"), "USD 800"),
+            (L("Open Trip, Azure, per Person (3D2N)", "Open Trip, Azure, per Orang (3D2N)"), "USD 710"),
+            (L("Open Trip, Coral, per Person (3D2N)", "Open Trip, Coral, per Orang (3D2N)"), "USD 680"),
+            (L("Open Trip, Breeze, per Person (3D2N)", "Open Trip, Breeze, per Orang (3D2N)"), "USD 680"),
+            (L("Open Trip, Tide, per Person (3D2N)", "Open Trip, Tide, per Orang (3D2N)"), "USD 480"),
+            (L("Open Trip, Lagoon 1 & 2, per Person (3D2N)", "Open Trip, Lagoon 1 & 2, per Orang (3D2N)"),
+             "USD 400"),
+        ],
+        "price_note": L(
+            "Private Charter rates shown are the total package price for the whole boat, 2026 season, excluding "
+            "the Komodo National Park entrance fee; 4D3N through 7D6N rates and 2027 pricing are available on "
+            "request. Open Trip rates are the headline per-person fare for each cabin type on the published "
+            "3D2N shared departure; several cabins cost less per head with more guests sharing them, and the "
+            "Tide cabin can also be booked bunk-by-bunk, so confirm the exact figure with the booking desk.",
+            "Tarif Charter Pribadi yang ditampilkan adalah harga paket total untuk seluruh kapal, musim 2026, "
+            "belum termasuk biaya masuk Taman Nasional Komodo; tarif 4D3N hingga 7D6N dan harga 2027 tersedia "
+            "atas permintaan. Tarif Open Trip adalah tarif per orang utama untuk setiap tipe kabin pada "
+            "keberangkatan bersama 3D2N yang terjadwal; beberapa kabin lebih murah per orang dengan lebih banyak "
+            "tamu berbagi, dan kabin Tide juga bisa dipesan per tempat tidur, jadi konfirmasikan angka pastinya "
+            "dengan booking desk."),
+        "inclusions": [
+            L("Sail with Phinisi Boat", "Berlayar dengan Kapal Phinisi"),
+            L("Welcome Drink", "Welcome Drink"),
+            L("Three Meals a Day (Breakfast, Lunch & Dinner)", "Tiga Kali Makan Sehari (Sarapan, Makan Siang & Malam)"),
+            L("Afternoon Coffee/Tea with a Snack", "Kopi/Teh Sore dengan Camilan"),
+            L("Speaker & Karaoke Set", "Speaker & Set Karaoke"),
+            L("Transport In - Out (Hotel/Harbour)", "Transportasi Antar-Jemput (Hotel/Pelabuhan)"),
+            L("Snorkeling Gear & Paddleboard", "Peralatan Snorkeling & Paddleboard"),
+        ],
+        "exclusions": [
+            L("Tour Guide", "Pemandu Wisata"),
+            L("Documentation", "Dokumentasi"),
+            L("Komodo National Park Entrance Fee", "Biaya Masuk Taman Nasional Komodo"),
+            L("Airplane Ticket", "Tiket Pesawat"),
+            L("Personal Expenses", "Pengeluaran Pribadi"),
+            L("Alcohol Drink", "Minuman Beralkohol"),
+            L("Hotel in Labuan Bajo", "Hotel di Labuan Bajo"),
+        ],
+        "faq": [
+            (L("What is Naturalia Cruise and what makes it special?",
+               "Apa itu Naturalia Cruise dan apa keistimewaannya?"),
+             L("Naturalia Cruise is a newly built luxury phinisi (2026), hand-built in Bulukumba, South "
+               "Sulawesi. This 33-metre traditional Indonesian sailing vessel offers premium boat charter for "
+               "Komodo National Park tours, diving and island hopping, with 8 air-conditioned cabins for up to "
+               "24 guests.",
+               "Naturalia Cruise adalah phinisi mewah yang baru dibangun (2026), dibuat dengan tangan di "
+               "Bulukumba, Sulawesi Selatan. Kapal layar tradisional Indonesia sepanjang 33 meter ini "
+               "menawarkan charter kapal premium untuk tur Taman Nasional Komodo, diving, dan island hopping, "
+               "dengan 8 kabin ber-AC untuk hingga 24 tamu.")),
+            (L("Who operates Naturalia Cruise?", "Siapa operator Naturalia Cruise?"),
+             L("Naturalia Cruise is booked through Komodo Luxury, part of Juara Holding Group.",
+               "Naturalia Cruise dipesan melalui Komodo Luxury, bagian dari Juara Holding Group.")),
+            (L("How many guests and cabins does Naturalia Cruise have?",
+               "Berapa jumlah tamu dan kabin di Naturalia Cruise?"),
+             L("Naturalia Cruise has 8 air-conditioned cabins across three decks (3 on the Upper Deck, 2 on the "
+               "Main Deck, 3 on the Lower Deck) for up to 24 guests in total.",
+               "Naturalia Cruise memiliki 8 kabin ber-AC di tiga dek (3 di Upper Deck, 2 di Main Deck, 3 di "
+               "Lower Deck) untuk total hingga 24 tamu.")),
+            (L("What is the difference between Open Trip and Private Charter?",
+               "Apa perbedaan Open Trip dan Private Charter?"),
+             L("Open Trip is booked per cabin on the published 3D2N shared departure. Private Charter books the "
+               "whole boat for your own group, for Full Day trips up to 7D6N.",
+               "Open Trip dipesan per kabin pada keberangkatan bersama 3D2N yang terjadwal. Private Charter "
+               "memesan seluruh kapal untuk grup Anda sendiri, dari Full Day hingga 7D6N.")),
+            (L("What destinations does Naturalia Cruise visit in Komodo National Park?",
+               "Destinasi apa saja yang dikunjungi Naturalia Cruise di Taman Nasional Komodo?"),
+             L("Highlights include Komodo Island, Padar Island, Pink Beach, Manta Point, Kelor Island, Taka "
+               "Makassar, Kanawa Island, Batu Bolong, Siaba Island, Kalong Island, Sebayur Island and Manjarite "
+               "Island.",
+               "Destinasi unggulan meliputi Komodo Island, Padar Island, Pink Beach, Manta Point, Kelor Island, "
+               "Taka Makassar, Kanawa Island, Batu Bolong, Siaba Island, Kalong Island, Sebayur Island dan "
+               "Manjarite Island.")),
+            (L("What is included in the Naturalia Cruise boat charter package?",
+               "Apa saja yang termasuk dalam paket charter Naturalia Cruise?"),
+             L("The package includes sailing aboard the phinisi, a welcome drink, three meals a day, afternoon "
+               "coffee or tea with a snack, a speaker and karaoke set, hotel/harbour transfers, and snorkeling "
+               "gear with a paddleboard. A tour guide, documentation, the Komodo National Park entrance fee, "
+               "flights, alcohol and personal expenses are not included.",
+               "Paket mencakup berlayar di atas phinisi, welcome drink, tiga kali makan sehari, kopi atau teh "
+               "sore dengan camilan, speaker dan set karaoke, transfer hotel/pelabuhan, serta peralatan "
+               "snorkeling dan paddleboard. Pemandu wisata, dokumentasi, biaya masuk Taman Nasional Komodo, "
+               "tiket pesawat, alkohol dan pengeluaran pribadi tidak termasuk.")),
+            (L("How do I book Naturalia Cruise for a Komodo National Park tour?",
+               "Bagaimana cara memesan Naturalia Cruise untuk tur Taman Nasional Komodo?"),
+             L("Contact the booking desk via WhatsApp at +62 811-3823-875, or send your trip duration and "
+               "details through the website's inquiry form. A booking requires a 30% down payment, with the "
+               "balance due 7 days before departure.",
+               "Hubungi booking desk lewat WhatsApp di +62 811-3823-875, atau kirim durasi perjalanan dan "
+               "detail Anda lewat formulir inquiry di situs. Pemesanan memerlukan uang muka 30%, dengan "
+               "pelunasan jatuh tempo 7 hari sebelum keberangkatan.")),
+            (L("What is the best time to visit Komodo National Park with Naturalia Cruise?",
+               "Kapan waktu terbaik mengunjungi Taman Nasional Komodo dengan Naturalia Cruise?"),
+             L("The dry season from April to October offers calm seas and excellent visibility, with July and "
+               "August as peak season for manta ray sightings. Naturalia Cruise also sails year-round; the wet "
+               "season (November-March) brings fewer tourists and more competitive pricing.",
+               "Musim kemarau dari April hingga Oktober menawarkan laut yang tenang dan visibilitas sangat "
+               "baik, dengan Juli dan Agustus sebagai musim puncak untuk melihat manta ray. Naturalia Cruise "
+               "juga berlayar sepanjang tahun; musim hujan (November-Maret) membawa lebih sedikit wisatawan dan "
+               "harga yang lebih kompetitif.")),
+        ],
+        "gallery": ["vessel-sailing", "balcony-sunset", "bow-sundeck", "dining-bow", "dining-indoor",
+                    "snorkeling", "paddleboard"],
+    },
 }
