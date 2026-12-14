@@ -2181,7 +2181,6 @@ BOAT_DETAILS = {
                     "blue-lounge", "grass-deck", "corridor"],
     },
     "catnazse": {
-        "crew": "9",
         "destination": L("Komodo National Park", "Taman Nasional Komodo"),
         "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
         "about": L(
@@ -2238,33 +2237,17 @@ BOAT_DETAILS = {
             (L("Dimension", "Dimensi"), "34.4 m x 6.3 m"),
             (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 10 knots", "7 hingga 10 knot")),
             (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
-            (L("Generator", "Generator"), "Mitsubishi 4D32 33KVa"),
-            (L("Fuel & Water Capacity", "Kapasitas BBM & Air"), "8,000 L / 5,500 L"),
+            (L("Crew", "Kru"), "9"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Day Trip (1D), 1-12 Guests", "Day Trip (1D), 1-12 Tamu"), "", "USD 5,200", 0),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,200", 0),
         ],
         "charter_notes": [
-            (L("Private Charter, Whole Boat, 2026 Season (Day Trip to 12D11N)",
-               "Charter Pribadi, Seluruh Kapal, Musim 2026 (Day Trip hingga 12D11N)"), "USD 5,200 - 43,900"),
-            (L("Private Charter, Whole Boat, 2027 Season (Day Trip to 12D11N)",
-               "Charter Pribadi, Seluruh Kapal, Musim 2027 (Day Trip hingga 12D11N)"), "USD 5,600 - 48,100"),
-            (L("Open Trip, per Person per Cabin, 2026 (3D2N)",
-               "Open Trip, per Orang per Kabin, 2026 (3D2N)"), "USD 430 - 680"),
-            (L("Open Trip, per Person per Cabin, 2027 (3D2N)",
-               "Open Trip, per Orang per Kabin, 2027 (3D2N)"), "USD 460 - 770"),
+            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 430", "Mulai USD 430")),
+            (L("Private Charter (2027)", "Charter Pribadi (2027)"), L("From USD 5,600", "Mulai USD 5,600")),
+            (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 460", "Mulai USD 460")),
         ],
-        "price_note": L(
-            "Open Trip is priced per person, per cabin, on the published 3D2N shared departures: USD 430 to 680 "
-            "in 2026, USD 460 to 770 in 2027, depending which cabin you take. Private Charter is priced per boat, "
-            "whatever the group size within the band: in 2026 from USD 5,200 for a day trip up to USD 43,900 for "
-            "12D11N; in 2027 from USD 5,600 up to USD 48,100. Komodo National Park fees are billed separately at "
-            "the rate in force on your travel dates.",
-            "Open Trip dihargai per orang, per kabin, pada keberangkatan bersama 3D2N yang terjadwal: USD 430 "
-            "hingga 680 pada 2026, USD 460 hingga 770 pada 2027, tergantung kabin yang dipilih. Private Charter "
-            "dihargai per kapal, berapa pun jumlah tamu dalam band tersebut: pada 2026 mulai USD 5,200 untuk day "
-            "trip hingga USD 43,900 untuk 12D11N; pada 2027 mulai USD 5,600 hingga USD 48,100. Biaya Taman "
-            "Nasional Komodo ditagih terpisah sesuai tarif yang berlaku pada tanggal perjalanan Anda."),
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
             L("Meals During the Trip", "Hidangan Selama Perjalanan"),
@@ -2395,45 +2378,15 @@ BOAT_DETAILS = {
             (L("Cruising Speed", "Kecepatan Jelajah"), L("15 to 16 knots", "15 hingga 16 knot")),
             (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
             (L("Home Port", "Pelabuhan Asal"), L("Labuan Bajo, Flores", "Labuan Bajo, Flores")),
+            (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter, Whole Boat (2D1N), 1-12 Guests", "Charter Pribadi, Seluruh Kapal (2D1N), 1-12 Tamu"),
-             "", "USD 5,300", 1),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,300", 0),
         ],
         "charter_notes": [
-            (L("Private Charter (2D1N), 13-18 Guests", "Charter Pribadi (2D1N), 13-18 Tamu"), "USD 6,000"),
-            (L("Private Charter (3D2N), 1-12 Guests", "Charter Pribadi (3D2N), 1-12 Tamu"), "USD 6,000"),
-            (L("Private Charter (3D2N), 13-18 Guests", "Charter Pribadi (3D2N), 13-18 Tamu"), "USD 6,700"),
-            (L("Private Charter (4D3N), 1-12 Guests", "Charter Pribadi (4D3N), 1-12 Tamu"), "USD 9,000"),
-            (L("Private Charter (4D3N), 13-18 Guests", "Charter Pribadi (4D3N), 13-18 Tamu"), "USD 10,050"),
-            (L("Open Trip, Triple Room, per Person (3D2N)", "Open Trip, Triple Room, per Orang (3D2N)"),
-             "USD 300"),
-            (L("Open Trip, Quad Room Ocean View, per Person (3D2N)",
-               "Open Trip, Quad Room Ocean View, per Orang (3D2N)"), "USD 330"),
-            (L("Open Trip, Double Room, per Person (3D2N)", "Open Trip, Double Room, per Orang (3D2N)"),
-             "USD 400"),
-            (L("Open Trip, Superior Ocean View, per Person (3D2N)",
-               "Open Trip, Superior Ocean View, per Orang (3D2N)"), "USD 450"),
-            (L("Open Trip, Deluxe Ocean View, per Person (3D2N)",
-               "Open Trip, Deluxe Ocean View, per Orang (3D2N)"), "USD 500"),
-            (L("Open Trip, Master Ocean View, per Person (3D2N)",
-               "Open Trip, Master Ocean View, per Orang (3D2N)"), "USD 580"),
+            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 300", "Mulai USD 300")),
         ],
-        "price_note": L(
-            "Private Charter rates shown are the total package price for the whole boat, excluding Komodo "
-            "National Park fees; groups above 18 guests add a per-guest surcharge that varies by voyage length, "
-            "and 5D4N to 7D6N rates are available on request. Open Trip rates are the headline per-person fare "
-            "for each cabin type on the published 3D2N shared departure (Friday to Sunday, or Monday to "
-            "Wednesday); the exact per-person rate depends on how many guests share the cabin, so confirm the "
-            "final figure with the booking desk. A deposit secures every booking and the balance is due 30 days "
-            "before departure.",
-            "Tarif Charter Pribadi yang ditampilkan adalah harga paket total untuk seluruh kapal, belum termasuk "
-            "biaya Taman Nasional Komodo; grup di atas 18 tamu dikenakan biaya tambahan per tamu yang bervariasi "
-            "menurut lama perjalanan, dan tarif 5D4N hingga 7D6N tersedia atas permintaan. Tarif Open Trip adalah "
-            "tarif per orang utama untuk setiap tipe kabin pada keberangkatan bersama 3D2N yang terjadwal (Jumat "
-            "ke Minggu, atau Senin ke Rabu); tarif per orang yang pasti tergantung jumlah tamu yang berbagi "
-            "kabin, jadi konfirmasikan angka akhirnya dengan booking desk. Deposit diperlukan untuk setiap "
-            "pemesanan dan pelunasan jatuh tempo 30 hari sebelum keberangkatan."),
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
             L("Meals During the Trip", "Hidangan Selama Perjalanan"),
@@ -2567,47 +2520,21 @@ BOAT_DETAILS = {
                           L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
         "specs": [
-            (L("Type", "Tipe"), L("Luxury Phinisi", "Phinisi Mewah")),
+            (L("Model", "Model"), L("Luxury Phinisi", "Phinisi Mewah")),
+            (L("Dimension", "Dimensi"), "33.45 m x 6 m"),
             (L("Year Built", "Tahun Dibuat"), "2026"),
             (L("Built In", "Dibuat Di"), L("Bulukumba, South Sulawesi", "Bulukumba, Sulawesi Selatan")),
-            (L("Dimension", "Dimensi"), "33.45 m x 6 m"),
             (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 9 knots", "7 hingga 9 knot")),
             (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D22 / 200 HP / 2200 RPM"),
+            (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter, Whole Boat (Full Day), 1-8 Guests",
-               "Charter Pribadi, Seluruh Kapal (Full Day), 1-8 Tamu"), "", "USD 5,100", 0),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,100", 0),
         ],
         "charter_notes": [
-            (L("Private Charter (Full Day), 9-16 Guests", "Charter Pribadi (Full Day), 9-16 Tamu"), "USD 5,500"),
-            (L("Private Charter (Full Day), 17-24 Guests", "Charter Pribadi (Full Day), 17-24 Tamu"), "USD 6,000"),
-            (L("Private Charter (2D1N), 1-8 Guests", "Charter Pribadi (2D1N), 1-8 Tamu"), "USD 7,400"),
-            (L("Private Charter (2D1N), 9-16 Guests", "Charter Pribadi (2D1N), 9-16 Tamu"), "USD 8,200"),
-            (L("Private Charter (2D1N), 17-24 Guests", "Charter Pribadi (2D1N), 17-24 Tamu"), "USD 9,200"),
-            (L("Private Charter (3D2N), 1-8 Guests", "Charter Pribadi (3D2N), 1-8 Tamu"), "USD 8,200"),
-            (L("Private Charter (3D2N), 9-16 Guests", "Charter Pribadi (3D2N), 9-16 Tamu"), "USD 9,200"),
-            (L("Private Charter (3D2N), 17-24 Guests", "Charter Pribadi (3D2N), 17-24 Tamu"), "USD 10,100"),
-            (L("Open Trip, Sandal, per Person (3D2N)", "Open Trip, Sandal, per Orang (3D2N)"), "USD 800"),
-            (L("Open Trip, Aurea, per Person (3D2N)", "Open Trip, Aurea, per Orang (3D2N)"), "USD 800"),
-            (L("Open Trip, Azure, per Person (3D2N)", "Open Trip, Azure, per Orang (3D2N)"), "USD 710"),
-            (L("Open Trip, Coral, per Person (3D2N)", "Open Trip, Coral, per Orang (3D2N)"), "USD 680"),
-            (L("Open Trip, Breeze, per Person (3D2N)", "Open Trip, Breeze, per Orang (3D2N)"), "USD 680"),
-            (L("Open Trip, Tide, per Person (3D2N)", "Open Trip, Tide, per Orang (3D2N)"), "USD 480"),
-            (L("Open Trip, Lagoon 1 & 2, per Person (3D2N)", "Open Trip, Lagoon 1 & 2, per Orang (3D2N)"),
-             "USD 400"),
+            (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 400", "Mulai USD 400")),
         ],
-        "price_note": L(
-            "Private Charter rates shown are the total package price for the whole boat, 2026 season, excluding "
-            "the Komodo National Park entrance fee; 4D3N through 7D6N rates and 2027 pricing are available on "
-            "request. Open Trip rates are the headline per-person fare for each cabin type on the published "
-            "3D2N shared departure; several cabins cost less per head with more guests sharing them, and the "
-            "Tide cabin can also be booked bunk-by-bunk, so confirm the exact figure with the booking desk.",
-            "Tarif Charter Pribadi yang ditampilkan adalah harga paket total untuk seluruh kapal, musim 2026, "
-            "belum termasuk biaya masuk Taman Nasional Komodo; tarif 4D3N hingga 7D6N dan harga 2027 tersedia "
-            "atas permintaan. Tarif Open Trip adalah tarif per orang utama untuk setiap tipe kabin pada "
-            "keberangkatan bersama 3D2N yang terjadwal; beberapa kabin lebih murah per orang dengan lebih banyak "
-            "tamu berbagi, dan kabin Tide juga bisa dipesan per tempat tidur, jadi konfirmasikan angka pastinya "
-            "dengan booking desk."),
         "inclusions": [
             L("Sail with Phinisi Boat", "Berlayar dengan Kapal Phinisi"),
             L("Welcome Drink", "Welcome Drink"),
@@ -2736,50 +2663,23 @@ BOAT_DETAILS = {
         ],
         "specs": [
             (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
-            (L("In Service Since", "Beroperasi Sejak"), L("1 August 2025", "1 Agustus 2025")),
+            (L("Dimension", "Dimensi"), "25 m"),
             (L("Cruising Speed", "Kecepatan Jelajah"), L("9 to 10 knots", "9 hingga 10 knot")),
             (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D14, 160 PK"),
+            (L("In Service Since", "Beroperasi Sejak"), L("1 August 2025", "1 Agustus 2025")),
             (L("Electricity", "Listrik"), "20 KVA + 20 KVA"),
             (L("Fresh Water", "Air Tawar"), "6,000 L"),
             (L("Navigation", "Navigasi"), L("Radio, VHF, GPS", "Radio, VHF, GPS")),
             (L("Internet", "Internet"), L("Starlink High-Speed Internet", "Internet Cepat Starlink")),
+            (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter, Whole Boat (2D1N), 1-8 Guests",
-               "Charter Pribadi, Seluruh Kapal (2D1N), 1-8 Tamu"), "", "USD 5,500", 1),
+            (L("Private Charter (2027)", "Charter Pribadi (2027)"), "", "USD 5,500", 0),
         ],
         "charter_notes": [
-            (L("Private Charter (2D1N), 9-15 Guests", "Charter Pribadi (2D1N), 9-15 Tamu"), "USD 6,200"),
-            (L("Private Charter (3D2N), 1-8 Guests", "Charter Pribadi (3D2N), 1-8 Tamu"), "USD 6,200"),
-            (L("Private Charter (3D2N), 9-15 Guests", "Charter Pribadi (3D2N), 9-15 Tamu"), "USD 7,000"),
-            (L("Private Charter (4D3N), 1-8 Guests", "Charter Pribadi (4D3N), 1-8 Tamu"), "USD 9,300"),
-            (L("Private Charter (4D3N), 9-15 Guests", "Charter Pribadi (4D3N), 9-15 Tamu"), "USD 10,500"),
-            (L("Private Charter (5D4N), 1-8 Guests", "Charter Pribadi (5D4N), 1-8 Tamu"), "USD 12,400"),
-            (L("Private Charter (5D4N), 9-15 Guests", "Charter Pribadi (5D4N), 9-15 Tamu"), "USD 14,000"),
-            (L("Private Charter (6D5N), 1-8 Guests", "Charter Pribadi (6D5N), 1-8 Tamu"), "USD 15,500"),
-            (L("Private Charter (6D5N), 9-15 Guests", "Charter Pribadi (6D5N), 9-15 Tamu"), "USD 17,500"),
-            (L("Private Charter (7D6N), 1-8 Guests", "Charter Pribadi (7D6N), 1-8 Tamu"), "USD 18,600"),
-            (L("Private Charter (7D6N), 9-15 Guests", "Charter Pribadi (7D6N), 9-15 Tamu"), "USD 21,000"),
-            (L("Open Trip, Superior Cabin, per Person (3D2N)", "Open Trip, Superior Cabin, per Orang (3D2N)"),
-             "USD 450"),
-            (L("Open Trip, Deluxe Cabin, per Person (3D2N)", "Open Trip, Deluxe Cabin, per Orang (3D2N)"),
-             "USD 530"),
-            (L("Open Trip, Master Cabin, per Person (3D2N)", "Open Trip, Master Cabin, per Orang (3D2N)"),
-             "USD 570"),
-            (L("Open Trip, Additional Guest, per Person (3D2N)",
-               "Open Trip, Tamu Tambahan, per Orang (3D2N)"), "USD 330"),
+            (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 450", "Mulai USD 450")),
         ],
-        "price_note": L(
-            "Rates are 2027 publish rates, rate sheet dated 11 September 2026, shown here in US dollars (also "
-            "published in Indonesian rupiah). Private Charter rates are the total package price for the whole "
-            "boat, excluding Komodo National Park fees, crew gratuities and flights. A 50% deposit (non-"
-            "refundable) secures the booking, with the balance due 30 days before departure; children aged 3 "
-            "and above are charged the full rate.",
-            "Tarif adalah tarif publikasi 2027, rate sheet tertanggal 11 September 2026, ditampilkan di sini "
-            "dalam dolar AS (juga dipublikasikan dalam rupiah). Tarif Charter Pribadi adalah harga paket total "
-            "untuk seluruh kapal, belum termasuk biaya Taman Nasional Komodo, gratifikasi kru dan tiket "
-            "pesawat. Deposit 50% (tidak dapat dikembalikan) mengamankan pemesanan, dengan pelunasan jatuh "
-            "tempo 30 hari sebelum keberangkatan; anak usia 3 tahun ke atas dikenakan tarif penuh."),
         "inclusions": [
             L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
             L("Meals During the Trip", "Hidangan Selama Perjalanan"),
