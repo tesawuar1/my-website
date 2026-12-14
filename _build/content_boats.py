@@ -1506,10 +1506,6 @@ BOAT_DETAILS = {
             (L("Oceanview with Porthole (per person)", "Oceanview dengan Porthole (per orang)"), "USD 790"),
         ],
         "vat_percent": 11,
-        "price_note": L(
-            "Shared voyage rates are based on double occupancy; single supplement is 50% of the nightly rate.",
-            "Harga shared voyage berdasarkan okupansi ganda; tambahan untuk kamar single sebesar 50% dari harga "
-            "per malam."),
         "faq": [
             (L("What type of yacht is Aliikai?", "Apa jenis kapal Aliikai?"),
              L("Aliikai is a 40-metre phinisi, meticulously crafted and refitted in 2020 by master carpenters in "
