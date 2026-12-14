@@ -1337,7 +1337,7 @@ BOAT_DETAILS = {
              L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
                "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
         ],
-        "inclusions": [
+        "inclusions_private": [
             L("Private cabin or private boat", "Kabin pribadi atau kapal pribadi"),
             L("Local transfers to/from airport to port", "Transfer lokal dari/ke bandara menuju pelabuhan"),
             L("Full board, freshly cooked meals & snacks", "Full board, makanan segar yang dimasak langsung & snack"),
@@ -1355,7 +1355,7 @@ BOAT_DETAILS = {
             L("Dive master's and snorkeling guides", "Dive master dan pemandu snorkeling"),
             L("3 sessions of 1-hour massage therapy per day", "3 sesi terapi pijat 1 jam per hari"),
         ],
-        "exclusions": [
+        "exclusions_private": [
             L("Flight tickets", "Tiket pesawat"),
             L("Hotel & accommodations before and after the cruise",
               "Hotel & akomodasi sebelum dan sesudah pelayaran"),
@@ -1368,8 +1368,40 @@ BOAT_DETAILS = {
             L("Fuel surcharge when indicated", "Biaya tambahan bahan bakar jika ada"),
             L("Additional massage therapy", "Terapi pijat tambahan"),
         ],
+        "inclusions_sharing": [
+            L("Private cabin or private boat", "Kabin pribadi atau kapal pribadi"),
+            L("Local transfers to/from airport to port", "Transfer lokal dari/ke bandara menuju pelabuhan"),
+            L("Full board, freshly cooked meals & snacks", "Full board, makanan segar yang dimasak langsung & snack"),
+            L("Soft drinks, tea, coffee, espresso", "Minuman ringan, teh, kopi, espresso"),
+            L("Snorkeling & diving gear, 2 double kayaks, 4 double stand up paddles, volleyball beach ball, "
+              "card games, yoga mats, etc.",
+              "Peralatan snorkeling & diving, 2 kayak ganda, 4 papan stand up paddle ganda, bola voli pantai, "
+              "permainan kartu, yoga mat, dll."),
+            L("Indonesian / English speaking expedition leader",
+              "Pemandu ekspedisi berbahasa Indonesia / Inggris"),
+            L("National Park fees, all land excursions on the schedule and guide fee",
+              "Biaya Taman Nasional, semua ekskursi darat sesuai jadwal dan biaya pemandu"),
+            L("Nitrox for certified divers", "Nitrox untuk penyelam bersertifikat"),
+            L("Dive master's and snorkeling guides", "Dive master dan pemandu snorkeling"),
+        ],
+        "exclusions_sharing": [
+            L("Flight tickets", "Tiket pesawat"),
+            L("Hotel & accommodations before and after the cruise",
+              "Hotel & akomodasi sebelum dan sesudah pelayaran"),
+            L("Alcoholic beverages", "Minuman beralkohol"),
+            L("Tips for the crew (recommended 10% of the cruise price)",
+              "Tip untuk kru (disarankan 10% dari harga cruise)"),
+            L("Travel and diving insurance", "Asuransi perjalanan dan diving"),
+            L("Diving course (on demand, private charter only)",
+              "Kursus diving (atas permintaan, khusus private charter)"),
+            L("Dive computer & torch", "Dive computer & senter selam"),
+            L("Fuel surcharge when indicated", "Biaya tambahan bahan bakar jika ada"),
+        ],
         "gallery": ["vessel-hero", "aerial-vessel", "golden-hour", "anchored-komodo", "lounge-interior",
-                    "dining-lantern", "deck-sails", "activities-paddleboard", "massage-beach"],
+                    "dining-lantern", "deck-sails", "activities-paddleboard", "massage-beach",
+                    "vessel-under-sail", "champagne-service", "bowsprit-net-relax", "kayaking-aerial",
+                    "snorkeling-underwater", "kayak-lagoon", "beach-bonfire-sunset", "beach-dining-setup",
+                    "beach-cabana-aerial", "beach-umbrella-lounge"],
     },
     "aliikai-voyage": {
         "crew": "12",
