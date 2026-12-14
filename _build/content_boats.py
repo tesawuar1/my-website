@@ -2150,6 +2150,8 @@ BOAT_DETAILS = {
             (L("Maximum Speed", "Kecepatan Maksimum"), L("10 knots", "10 knot")),
             (L("Tender", "Tender"), L("5.5 m Speedboat (85 HP)", "Speedboat 5.5 m (85 HP)")),
             (L("WiFi", "WiFi"), L("Available for Free", "Tersedia Gratis")),
+            (L("Crew", "Kru"), "9"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
         ],
         "seasons": [
             (L("Komodo National Park & East Sumbawa", "Taman Nasional Komodo & Sumbawa Timur"), "", "USD 4,450", 3),
@@ -2158,16 +2160,7 @@ BOAT_DETAILS = {
             (L("Charter Capacity", "Kapasitas Charter"),
              L("Up to 12 Guests (10 Base + 2 Additional)", "Hingga 12 Tamu (10 Dasar + 2 Tambahan)")),
             (L("Additional Guests", "Tamu Tambahan"), "USD 300 / night / person"),
-            (L("Check-In", "Check-In"), L("From 10:00 AM", "Mulai 10:00")),
-            (L("Check-Out", "Check-Out"), L("Latest at 12:00 PM", "Paling Lambat 12:00")),
         ],
-        "price_note": L(
-            "Rates are per night for a Private Charter of the whole vessel, for a base capacity of 10 guests "
-            "across all cabins, with a 3-night minimum stay and a personalized itinerary. Up to 2 additional "
-            "guests may be added at USD 300 per night per person, for a maximum of 12 guests.",
-            "Harga berlaku per malam untuk Private Charter seluruh kapal, untuk kapasitas dasar 10 tamu di "
-            "seluruh kabin, dengan menginap minimum 3 malam dan itinerary yang dipersonalisasi. Hingga 2 tamu "
-            "tambahan dapat ditambahkan dengan USD 300 per malam per orang, hingga maksimum 12 tamu."),
         "inclusions": [
             L("Accommodation in Five Guest Cabins Plus One Additional Cabin for up to 12 Guests",
               "Akomodasi di Lima Kabin Tamu Ditambah Satu Kabin Tambahan untuk hingga 12 Tamu"),
