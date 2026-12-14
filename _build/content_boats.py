@@ -2180,4 +2180,161 @@ BOAT_DETAILS = {
         "gallery": ["vessel-aerial-solo", "vessel-aerial-bay", "deck-dining", "bow-lounge",
                     "blue-lounge", "grass-deck", "corridor"],
     },
+    "catnazse": {
+        "crew": "9",
+        "destination": L("Komodo National Park", "Taman Nasional Komodo"),
+        "depart": L("Departs Labuan Bajo", "Berangkat dari Labuan Bajo"),
+        "about": L(
+            "Catnazse is a 34.4-metre handcrafted wooden phinisi liveaboard sailing Komodo National Park from "
+            "Labuan Bajo, operated by Komodo Luxury (PT Komodo Bahari Nusantara), part of Juara Holding Group. "
+            "She has eight en-suite cabins across three decks for up to eighteen guests, and runs both published "
+            "3D2N open-trip departures sold by the cabin and private charters of any length, from a day trip to "
+            "12D11N, sold by the whole boat.",
+            "Catnazse adalah phinisi kayu buatan tangan sepanjang 34.4 meter yang berlayar di Taman Nasional "
+            "Komodo dari Labuan Bajo, dioperasikan oleh Komodo Luxury (PT Komodo Bahari Nusantara), bagian dari "
+            "Juara Holding Group. Kapal ini memiliki delapan kabin en-suite di tiga dek untuk hingga delapan "
+            "belas tamu, dan menjalankan baik keberangkatan open-trip 3D2N terjadwal yang dijual per kabin "
+            "maupun private charter dengan durasi berapa pun, dari day trip hingga 12D11N, dijual per kapal."),
+        "facilities_short": L(
+            "Relax in spacious cabins, dine with panoramic ocean views on the open deck or in the air-conditioned "
+            "indoor dining room, and discover hidden beaches aboard one of the finest phinisi in the region. "
+            "Every charter and open-trip booking comes with premium photo and video documentation using drone, "
+            "GoPro and mirrorless cameras (raw footage only), a guide, snorkeling gear and life vests.",
+            "Bersantai di kabin yang luas, bersantap dengan pemandangan laut panoramik di dek terbuka atau di "
+            "ruang makan indoor ber-AC, dan jelajahi pantai-pantai tersembunyi di salah satu phinisi terbaik di "
+            "kawasan ini. Setiap pemesanan charter dan open-trip sudah termasuk dokumentasi foto dan video "
+            "premium menggunakan drone, GoPro dan kamera mirrorless (raw footage saja), pemandu, peralatan "
+            "snorkeling dan life vest."),
+        "cabins": [
+            {"photos": ["cabin-santalum-1", "cabin-santalum-2", "cabin-santalum-3"],
+             "name": L("Santalum Suite (Upper Deck)", "Suite Santalum (Upper Deck)"), "count": 2,
+             "features": [L("King Size Bed", "Ranjang King"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Private Balcony & Bathtub", "Balkon Pribadi & Bathtub"),
+                          L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-grandis-1", "cabin-grandis-2"],
+             "name": L("Grandis Cabin (Main Deck)", "Kabin Grandis (Main Deck)"), "count": 2,
+             "features": [L("Queen Size Bed", "Ranjang Queen"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-cafasa-1", "cabin-cafasa-2"],
+             "name": L("Cafasa Cabin (Main Deck)", "Kabin Cafasa (Main Deck)"), "count": 2,
+             "features": [L("Queen Size Bed", "Ranjang Queen"),
+                          L("Sea View", "Pemandangan Laut"),
+                          L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+            {"photos": ["cabin-family-1", "cabin-family-2"],
+             "name": L("Grandis Family Cabin (Lower Deck)", "Kabin Keluarga Grandis (Lower Deck)"), "count": 2,
+             "features": [L("Queen Bed + Bunk Beds", "Ranjang Queen + Ranjang Bunk"),
+                          L("Up to 4 Guests", "Hingga 4 Tamu"),
+                          L("Porthole View", "Pemandangan Porthole"),
+                          L("Air Conditioning", "AC"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
+            (L("Dimension", "Dimensi"), "34.4 m x 6.3 m"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 10 knots", "7 hingga 10 knot")),
+            (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
+            (L("Generator", "Generator"), "Mitsubishi 4D32 33KVa"),
+            (L("Fuel & Water Capacity", "Kapasitas BBM & Air"), "8,000 L / 5,500 L"),
+        ],
+        "seasons": [
+            (L("Day Trip (1D), 1-12 Guests", "Day Trip (1D), 1-12 Tamu"), "", "USD 5,200", 0),
+        ],
+        "charter_notes": [
+            (L("Day Trip (1D), 13-18 Guests", "Day Trip (1D), 13-18 Tamu"), "USD 6,100"),
+            (L("2D1N Charter, 1-12 Guests", "Charter 2D1N, 1-12 Tamu"), "USD 5,900"),
+            (L("2D1N Charter, 13-18 Guests", "Charter 2D1N, 13-18 Tamu"), "USD 6,800"),
+            (L("3D2N Charter, 1-12 Guests", "Charter 3D2N, 1-12 Tamu"), "USD 7,100"),
+            (L("3D2N Charter, 13-18 Guests", "Charter 3D2N, 13-18 Tamu"), "USD 8,000"),
+            (L("4D3N Charter, 1-12 Guests", "Charter 4D3N, 1-12 Tamu"), "USD 10,600"),
+            (L("Open Trip Cabin, per Person (3D2N)", "Kabin Open Trip, per Orang (3D2N)"),
+             L("From USD 430", "Mulai USD 430")),
+        ],
+        "price_note": L(
+            "Private Charter rates shown are the total package price for the whole boat, 2026 season, excluding "
+            "Komodo National Park fees which are billed separately at the rate in force on your travel dates. "
+            "Longer durations up to 12D11N and 2027 pricing are available on request. The Open Trip rate is per "
+            "person, per cabin, for the published 3D2N shared departure.",
+            "Harga Private Charter yang ditampilkan adalah harga paket total untuk seluruh kapal, musim 2026, "
+            "belum termasuk biaya Taman Nasional Komodo yang ditagih terpisah sesuai tarif yang berlaku pada "
+            "tanggal perjalanan Anda. Durasi lebih panjang hingga 12D11N dan harga 2027 tersedia atas permintaan. "
+            "Harga Open Trip berlaku per orang, per kabin, untuk keberangkatan bersama 3D2N yang terjadwal."),
+        "inclusions": [
+            L("Stay on the Boat During the Trip", "Menginap di Kapal Selama Perjalanan"),
+            L("Meals During the Trip", "Hidangan Selama Perjalanan"),
+            L("Mineral Water, Coffee and Tea", "Air Mineral, Kopi dan Teh"),
+            L("Premium Documentation with Drone, GoPro and Mirrorless (Raw Footage Only)",
+              "Dokumentasi Premium dengan Drone, GoPro dan Mirrorless (Raw Footage Saja)"),
+            L("Guide", "Pemandu"),
+            L("Snorkeling Gear", "Peralatan Snorkeling"),
+            L("Life Vest", "Life Vest"),
+            L("Pick-Up and Drop-Off (Hotel/Airport to Meeting Point, Labuan Bajo Mainland Area)",
+              "Transfer Jemput dan Antar (Hotel/Bandara ke Titik Temu, Area Daratan Labuan Bajo)"),
+        ],
+        "exclusions": [
+            L("Flight Ticket", "Tiket Pesawat"),
+            L("Alcoholic and Non-Alcoholic Drinks", "Minuman Beralkohol dan Non-Alkohol"),
+            L("Personal Snacks", "Camilan Pribadi"),
+            L("Personal Expenses", "Pengeluaran Pribadi"),
+            L("Crew Gratuities", "Gratifikasi Kru"),
+            L("Komodo National Park Fee", "Biaya Taman Nasional Komodo"),
+            L("Park Drone Permit (Not Mandatory, Request 7 Days Before Trip; Estimated USD 135)",
+              "Izin Drone Taman Nasional (Tidak Wajib, Ajukan 7 Hari Sebelum Perjalanan; Estimasi USD 135)"),
+        ],
+        "faq": [
+            (L("What type of yacht is Catnazse?", "Apa jenis yacht Catnazse?"),
+             L("Catnazse is a 34.4-metre traditional wooden phinisi with eight cabins for up to 18 guests, owned "
+               "and operated by Komodo Luxury (PT Komodo Bahari Nusantara), part of Juara Holding Group.",
+               "Catnazse adalah phinisi kayu tradisional sepanjang 34.4 meter dengan delapan kabin untuk hingga "
+               "18 tamu, dimiliki dan dioperasikan oleh Komodo Luxury (PT Komodo Bahari Nusantara), bagian dari "
+               "Juara Holding Group.")),
+            (L("How many cabins and guests does Catnazse have?", "Berapa jumlah kabin dan tamu di Catnazse?"),
+             L("Catnazse has 8 cabins across 3 decks: 2 Santalum Suites with a private balcony and bathtub, 2 "
+               "Grandis cabins, 2 Cafasa cabins, and 2 Grandis Family cabins that sleep up to 4.",
+               "Catnazse memiliki 8 kabin di 3 dek: 2 Suite Santalum dengan balkon pribadi dan bathtub, 2 kabin "
+               "Grandis, 2 kabin Cafasa, dan 2 kabin Keluarga Grandis yang menampung hingga 4 orang.")),
+            (L("What is the difference between Open Trip and Private Charter?",
+               "Apa perbedaan Open Trip dan Private Charter?"),
+             L("Open Trip is booked per cabin on the published 3D2N shared departure, from USD 430 per person. "
+               "Private Charter is the whole boat for your own group, for any duration from a day trip to "
+               "12D11N, from USD 5,200.",
+               "Open Trip dipesan per kabin pada keberangkatan bersama 3D2N yang terjadwal, mulai USD 430 per "
+               "orang. Private Charter adalah seluruh kapal untuk grup Anda sendiri, durasi berapa pun dari day "
+               "trip hingga 12D11N, mulai USD 5,200.")),
+            (L("Where does Catnazse sail?", "Ke mana Catnazse berlayar?"),
+             L("Catnazse cruises Komodo National Park, visiting highlights such as Kelor Island, Kalong Island, "
+               "Padar Island, Pink Beach, Komodo Island, Manta Point, Taka Makassar and Sebayur Island.",
+               "Catnazse berlayar di Taman Nasional Komodo, mengunjungi destinasi unggulan seperti Kelor Island, "
+               "Kalong Island, Padar Island, Pink Beach, Komodo Island, Manta Point, Taka Makassar dan Sebayur "
+               "Island.")),
+            (L("What's included in the price?", "Apa saja yang termasuk dalam harga?"),
+             L("The price includes your stay on the boat, all meals, mineral water, coffee and tea, premium "
+               "drone/GoPro/mirrorless documentation, a guide, snorkeling gear, life vests, and transfers within "
+               "the Labuan Bajo mainland area.",
+               "Harga sudah termasuk menginap di kapal, semua hidangan, air mineral, kopi dan teh, dokumentasi "
+               "premium drone/GoPro/mirrorless, pemandu, peralatan snorkeling, life vest, dan transfer di area "
+               "daratan Labuan Bajo.")),
+            (L("Are Komodo National Park fees included?", "Apakah biaya Taman Nasional Komodo termasuk?"),
+             L("No, park entrance and activity fees are billed separately at the rate in force on your travel "
+               "dates. An optional drone permit (estimated USD 135) can also be requested at least 7 days before "
+               "the trip.",
+               "Tidak, biaya masuk dan aktivitas taman nasional ditagih terpisah sesuai tarif yang berlaku pada "
+               "tanggal perjalanan Anda. Izin drone opsional (estimasi USD 135) juga dapat diajukan minimal 7 "
+               "hari sebelum perjalanan.")),
+            (L("When is the best time to sail with Catnazse?", "Kapan waktu terbaik berlayar dengan Catnazse?"),
+             L("The operator's recommended sailing season is March to December.",
+               "Musim berlayar yang direkomendasikan operator adalah Maret hingga Desember.")),
+            (L("How do I get there and book?", "Bagaimana cara sampai ke sana dan memesan?"),
+             L("Fly into Labuan Bajo, where pick-up is arranged between 8 and 9 a.m. on day one. Book and check "
+               "availability via WhatsApp or email with the Komodo Luxury booking desk.",
+               "Terbang ke Labuan Bajo, penjemputan diatur antara pukul 8 dan 9 pagi pada hari pertama. Pesan "
+               "dan cek ketersediaan lewat WhatsApp atau email dengan booking desk Komodo Luxury.")),
+        ],
+        "gallery": ["vessel-sailing", "vessel-hull", "sun-deck", "dining-bow", "dining-indoor",
+                    "komodo-dragon", "sea-turtle", "kalong-sunset"],
+    },
 }
