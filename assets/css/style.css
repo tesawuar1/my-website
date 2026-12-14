@@ -235,6 +235,26 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .pk-select:focus{outline:none;border-color:var(--forest)}
 .rail .pk-card{scroll-snap-align:start}
 
+/* Region cards: a photo, then a panel with a large faint numeral echoing the
+   place count tucked behind the title */
+.rg-card{position:relative;background:var(--paper);border-radius:20px;overflow:hidden;
+  box-shadow:0 22px 44px -26px rgba(20,32,19,.35)}
+.rg-pic{position:relative;display:block}
+.rg-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--forest)}
+.rg-img .bg{position:absolute;inset:0;background-repeat:no-repeat;transition:transform 1.6s var(--ease)}
+.rg-card:hover .rg-img .bg{transform:scale(1.06)}
+.rg-body{position:relative;padding:28px 26px 26px}
+.rg-num{position:absolute;top:2px;right:24px;z-index:0;font-family:var(--serif);font-style:italic;
+  font-weight:600;font-size:80px;line-height:1;color:var(--brass);opacity:.18;pointer-events:none}
+.rg-meta{position:relative;z-index:1;display:block;font-size:14.5px;font-weight:500;letter-spacing:.06em;
+  color:var(--brass);margin-bottom:6px}
+.rg-body h3{position:relative;z-index:1;font-size:clamp(24px,1.9vw,30px)}
+.rg-body p{position:relative;z-index:1;margin-top:8px;color:var(--ink2);font-size:16.5px}
+.rg-link{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  color:var(--forest);font-size:15px;font-weight:600;letter-spacing:.02em}
+.rg-link svg{width:14px;height:14px}
+.rail .rg-card{scroll-snap-align:start}
+
 /* Destination rail */
 .rail-ctl{display:flex;gap:10px}
 .rail-ctl button{width:54px;height:54px;border:1px solid var(--forest);color:var(--forest);display:grid;place-items:center;transition:background .3s,color .3s}
@@ -723,6 +743,10 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .pk-card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -20px rgba(20,32,19,.4)}
   .pk-go{transition:background .25s var(--ease),color .25s var(--ease)}
   .pk-go:hover{background:var(--forest);color:var(--ivory)}
+  .rg-card{transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .rg-card:hover{transform:translateY(-6px);box-shadow:0 26px 50px -20px rgba(20,32,19,.4)}
+  .rg-link{transition:letter-spacing .35s var(--ease)}
+  .rg-card:hover .rg-link{letter-spacing:.06em}
   .crest:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 30px 60px -24px rgba(20,32,19,.55)}
   .why-grid div,.options div,.item:not(.has-pic){transition:transform .5s var(--ease)}
   .why-grid div:hover,.options div:hover,.item:not(.has-pic):hover{transform:translateY(-6px)}

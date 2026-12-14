@@ -365,11 +365,18 @@ def dest_card(pg, d, desc=True):
 
 
 def region_card(pg, r):
+    """A region card: a photo, then a panel with a large faint numeral echoing the
+    place count behind the title, for a bit of editorial flair."""
     t = pg.t
     n = len([d for d in DESTINATIONS if d["region"] == r["slug"]])
+    href = pg.link("destinations/index.html") + "#" + r["slug"]
     style = pic_style(pg, "destinations", "region-" + r["slug"], r["pic"])
-    return ed_card(pg.link("destinations/index.html") + "#" + r["slug"], t(r["name"]), style,
-                   t(r["short"]), meta=t(UI["places_count"]).format(n=n), link_label=t(UI["view_region"]))
+    return (f'<div class="rg-card"><a class="rg-pic" href="{href}">'
+            f'<div class="rg-img"><div class="bg" style="{style}"></div></div></a>'
+            f'<div class="rg-body"><span class="rg-num" aria-hidden="true">{n}</span>'
+            f'<span class="rg-meta">{esc(t(UI["places_count"]).format(n=n))}</span>'
+            f'<h3>{esc(t(r["name"]))}</h3><p>{esc(t(r["short"]))}</p>'
+            f'<a class="rg-link" href="{href}">{esc(t(UI["view_region"]))}<i>{ARROW_UR}</i></a></div></div>')
 
 
 # ---------------------------------------------------------------------------
