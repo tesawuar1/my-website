@@ -2022,6 +2022,7 @@ BOAT_DETAILS = {
             (L("Construction", "Konstruksi"), L("Tanah Beru, South Sulawesi (2015-2017)", "Tanah Beru, Sulawesi Selatan (2015-2017)")),
             (L("Cruising Speed", "Kecepatan Jelajah"), L("6 to 8 knots", "6 hingga 8 knot")),
             (L("Max Sail Area", "Luas Layar Maksimum"), "500 m²"),
+            (L("Crew", "Kru"), "13"),
             (L("Charter Type", "Tipe Charter"), L("Private Charter or Shared Voyage", "Private Charter atau Shared Voyage")),
         ],
         "seasons": [
@@ -2036,15 +2037,6 @@ BOAT_DETAILS = {
             (L("Standard Cabin (Anthias & Banggai)", "Kabin Standard (Anthias & Banggai)"), "USD 500"),
             (L("Premium Cabin (Lotus, Orchid & Dewi Sri)", "Kabin Premium (Lotus, Orchid & Dewi Sri)"), "USD 580"),
         ],
-        "price_note": L(
-            "Private Charter rates are per night for the whole vessel, for up to 10 guests across all 5 cabins "
-            "(up to 12 with 2 additional passengers at USD 250/night each), with a personalized itinerary. Shared "
-            "Voyage rates are published per person, per night, based on double occupancy, for guests joining a "
-            "scheduled departure.",
-            "Harga Private Charter berlaku per malam untuk seluruh kapal, hingga 10 tamu di 5 kabin (hingga 12 "
-            "dengan 2 tamu tambahan @ USD 250/malam), dengan itinerary yang dipersonalisasi. Harga Shared Voyage "
-            "dipublikasikan per orang, per malam, berdasarkan okupansi ganda, untuk tamu yang bergabung dalam "
-            "keberangkatan terjadwal."),
         "faq": [
             (L("What type of boat is Jakaré?", "Apa jenis kapal Jakaré?"),
              L("Jakaré is a 30-metre two-masted wooden schooner built in Tanah Beru, South Sulawesi between 2015 "
