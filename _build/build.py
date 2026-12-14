@@ -415,7 +415,7 @@ def home(pg):
 
  <section class="sec tight" id="packages">
   <div class="wrap"><div class="sec-head"><h2>{esc(t(H["packages_title"]))}</h2>
-   <div class="sec-head-actions"><a class="link" href="{pg.link("packages/index.html")}">{esc(t(UI["view_all"]))}</a>
+   <div class="sec-head-actions"><a class="link" href="{pg.link("packages/index.html")}">{esc(t(UI["view_all_packages"]))}</a>
     <div class="rail-ctl"><button type="button" data-rail="-1" aria-label="{esc(t(UI["prev"]))}">{CHEV_L}</button><button type="button" data-rail="1" aria-label="{esc(t(UI["next"]))}">{CHEV_R}</button></div></div></div></div>
   <div class="rail" tabindex="0" aria-label="{esc(t(H["packages_title"]))}">{pkg_rail}</div>
  </section>

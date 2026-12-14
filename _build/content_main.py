@@ -31,6 +31,7 @@ UI = {
     "nav_enquiry": L("Enquiry", "Hubungi Kami"),
     "all_services": L("All concierge services", "Semua layanan concierge"),
     "all_packages": L("All packages", "Semua paket"),
+    "view_all_packages": L("View all packages", "Lihat semua paket"),
     "all_destinations": L("All destinations", "Semua destinasi"),
     "plan_now": L("Plan Now", "Rencanakan Sekarang"),
     "send_enquiry": L("Send an enquiry", "Kirim permintaan"),
