@@ -2904,18 +2904,6 @@ BOAT_DETAILS = {
              L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
                "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
         ],
-        "inclusions": [
-            L("Private charter for your group", "Charter pribadi untuk rombongan Anda"),
-            L("Pilot and aircraft for your chosen route", "Pilot dan pesawat untuk rute pilihan Anda"),
-            L("Pre-flight safety briefing", "Briefing keselamatan sebelum terbang"),
-            L("Pick-up at the helipad nearest your hotel, on request", "Penjemputan di helipad terdekat dari hotel Anda, sesuai permintaan"),
-        ],
-        "exclusions": [
-            L("Hotel or villa transfers to and from the helipad", "Transfer hotel atau villa menuju dan dari helipad"),
-            L("Photography or videography service", "Layanan foto atau video"),
-            L("Travel insurance", "Asuransi perjalanan"),
-            L("Items of a personal nature", "Barang-barang bersifat pribadi"),
-        ],
         "gallery": ["exterior-front", "exterior-side", "cabin-overview", "cabin-seats", "cabin-doorway"],
     },
 }
