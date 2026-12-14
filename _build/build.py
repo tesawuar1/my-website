@@ -629,9 +629,10 @@ def boat_detail_sections(pg, slug, name, cat_name):
     lowest = min(det["seasons"], key=lambda r: r[2])
     vat_pct = det.get("vat_percent")
     vat_suffix = f' <strong class="vat-note">({esc(t(UI["plus_vat"]).format(pct=vat_pct))})</strong>' if vat_pct else ""
+    price_unit = UI["per_package"] if det.get("price_unit") == "package" else UI["per_night"]
     side_price_rows = "".join(
         f'<div><dt>{esc(t(pname))}{" · " + esc(t(when)) if when else ""}</dt>'
-        f'<dd>{esc(price)}<span>{esc(t(UI["per_night"]))}'
+        f'<dd>{esc(price)}<span>{esc(t(price_unit))}'
         f'{" · " + esc(t(UI["min_nights"]).format(n=nights)) if nights else ""}{vat_suffix}</span></dd></div>'
         for pname, when, price, nights in det["seasons"])
     side_price_rows += "".join(
@@ -648,7 +649,7 @@ def boat_detail_sections(pg, slug, name, cat_name):
     side = (
         f'<aside class="boat-side"><p class="label light">{esc(t(UI["charter_price_title"]))}</p>'
         f'<p class="boat-side-note">{esc(t(UI["start_from"]))}</p>'
-        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(UI["per_night"]))}{vat_suffix}</span></p>'
+        f'<p class="boat-price-big">{esc(lowest[2])}<span>{esc(t(price_unit))}{vat_suffix}</span></p>'
         f'<dl class="boat-side-prices">{side_price_rows}</dl>{shared_html}{price_note_html}'
         f'<a class="btn btn-ivory" href="{enquiry}">{esc(t(UI["plan_now"]))}</a>'
         f'<a class="btn btn-line light" href="{wa}" target="_blank" rel="noopener">{WA_ICON}WhatsApp</a>'

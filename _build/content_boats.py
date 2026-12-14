@@ -2232,16 +2232,16 @@ BOAT_DETAILS = {
                           L("Air Conditioning", "AC"),
                           L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
+        "price_unit": "package",
         "specs": [
             (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
             (L("Dimension", "Dimensi"), "34.4 m x 6.3 m"),
-            (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 10 knots", "7 hingga 10 knot")),
-            (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
+            (L("Engine", "Mesin"), "Mitsubishi 8DC11 340HP"),
             (L("Crew", "Kru"), "9"),
             (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,200", 0),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 5,900", 0),
         ],
         "charter_notes": [
             (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 430", "Mulai USD 430")),
@@ -2285,11 +2285,11 @@ BOAT_DETAILS = {
             (L("What is the difference between Open Trip and Private Charter?",
                "Apa perbedaan Open Trip dan Private Charter?"),
              L("Open Trip is booked per cabin on the published 3D2N shared departure, from USD 430 per person. "
-               "Private Charter is the whole boat for your own group, for any duration from a day trip to "
-               "12D11N, from USD 5,200.",
+               "Private Charter is the whole boat for your own group, priced per package from 2D1N up to "
+               "12D11N, from USD 5,900.",
                "Open Trip dipesan per kabin pada keberangkatan bersama 3D2N yang terjadwal, mulai USD 430 per "
-               "orang. Private Charter adalah seluruh kapal untuk grup Anda sendiri, durasi berapa pun dari day "
-               "trip hingga 12D11N, mulai USD 5,200.")),
+               "orang. Private Charter adalah seluruh kapal untuk grup Anda sendiri, dihargai per paket dari "
+               "2D1N hingga 12D11N, mulai USD 5,900.")),
             (L("Where does Catnazse sail?", "Ke mana Catnazse berlayar?"),
              L("Catnazse cruises Komodo National Park, visiting highlights such as Kelor Island, Kalong Island, "
                "Padar Island, Pink Beach, Komodo Island, Manta Point, Taka Makassar and Sebayur Island.",
@@ -2372,17 +2372,16 @@ BOAT_DETAILS = {
              "features": [L("Single Bunk Beds", "Kasur Susun Single"), L("Sleeps up to 3", "Hingga 3 Orang"),
                           L("Air Conditioning", "AC"), L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
+        "price_unit": "package",
         "specs": [
             (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
             (L("Dimension", "Dimensi"), "30 m x 5,1 m"),
-            (L("Cruising Speed", "Kecepatan Jelajah"), L("15 to 16 knots", "15 hingga 16 knot")),
-            (L("Main Engine", "Mesin Utama"), "Mitsubishi 8DC11 340HP"),
-            (L("Home Port", "Pelabuhan Asal"), L("Labuan Bajo, Flores", "Labuan Bajo, Flores")),
+            (L("Engine", "Mesin"), "Mitsubishi 8DC11 340HP"),
             (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
             (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,300", 0),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 5,300", 0),
         ],
         "charter_notes": [
             (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 300", "Mulai USD 300")),
@@ -2519,18 +2518,16 @@ BOAT_DETAILS = {
                           L("Porthole View", "Pemandangan Jendela Bundar"), L("Air Conditioning", "AC"),
                           L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
+        "price_unit": "package",
         "specs": [
             (L("Model", "Model"), L("Luxury Phinisi", "Phinisi Mewah")),
             (L("Dimension", "Dimensi"), "33.45 m x 6 m"),
-            (L("Year Built", "Tahun Dibuat"), "2026"),
-            (L("Built In", "Dibuat Di"), L("Bulukumba, South Sulawesi", "Bulukumba, Sulawesi Selatan")),
-            (L("Cruising Speed", "Kecepatan Jelajah"), L("7 to 9 knots", "7 hingga 9 knot")),
-            (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D22 / 200 HP / 2200 RPM"),
+            (L("Engine", "Mesin"), "Mitsubishi 6D22 / 200 HP / 2200 RPM"),
             (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
             (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "", "USD 5,100", 0),
+            (L("Private Charter (2026)", "Charter Pribadi (2026)"), "2D1N", "USD 7,400", 0),
         ],
         "charter_notes": [
             (L("Sharing Voyage (2026)", "Sharing Voyage (2026)"), L("From USD 400", "Mulai USD 400")),
@@ -2661,21 +2658,16 @@ BOAT_DETAILS = {
                           L("Sea View", "Pemandangan Laut"), L("Air Conditioning", "AC"),
                           L("Private Bathroom", "Kamar Mandi Pribadi")]},
         ],
+        "price_unit": "package",
         "specs": [
             (L("Model", "Model"), L("Traditional Wooden Phinisi", "Phinisi Kayu Tradisional")),
             (L("Dimension", "Dimensi"), "25 m"),
-            (L("Cruising Speed", "Kecepatan Jelajah"), L("9 to 10 knots", "9 hingga 10 knot")),
-            (L("Main Engine", "Mesin Utama"), "Mitsubishi 6D14, 160 PK"),
-            (L("In Service Since", "Beroperasi Sejak"), L("1 August 2025", "1 Agustus 2025")),
-            (L("Electricity", "Listrik"), "20 KVA + 20 KVA"),
-            (L("Fresh Water", "Air Tawar"), "6,000 L"),
-            (L("Navigation", "Navigasi"), L("Radio, VHF, GPS", "Radio, VHF, GPS")),
-            (L("Internet", "Internet"), L("Starlink High-Speed Internet", "Internet Cepat Starlink")),
+            (L("Engine", "Mesin"), "Mitsubishi 6D14, 160 PK"),
             (L("Crew", "Kru"), L("Professional In-House Crew", "Kru Profesional In-House")),
             (L("Charter Type", "Tipe Charter"), L("Private Charter & Sharing Voyage", "Charter Pribadi & Sharing Voyage")),
         ],
         "seasons": [
-            (L("Private Charter (2027)", "Charter Pribadi (2027)"), "", "USD 5,500", 0),
+            (L("Private Charter (2027)", "Charter Pribadi (2027)"), "2D1N", "USD 5,500", 0),
         ],
         "charter_notes": [
             (L("Sharing Voyage (2027)", "Sharing Voyage (2027)"), L("From USD 450", "Mulai USD 450")),
