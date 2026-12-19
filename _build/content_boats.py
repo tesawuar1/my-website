@@ -23,16 +23,65 @@ BOAT_DETAILS = {
             "pengalaman charter yang mulus. Interior dan eksterior yang elegan terbentang di tiga dek, dilengkapi "
             "jacuzzi dan fasilitas wellness khusus, menampung hingga 8 tamu dengan nyaman di empat kabin."),
         "facilities_short": L(
-            "A private spa room, sauna, jacuzzi and gym, a bar with indoor and outdoor dining areas, lounges and a "
-            "sun-bathing area, plus an exceptional range of water toys — paddle boards, sea kayaks, wakeboard, "
-            "waterski, seabob, eFoils and towables — alongside a floating cabana, swim platform, pool, XXL sunbed, "
-            "waterslide and climbing slide. Snorkelling equipment is provided, with Aqua Lung diving equipment for "
-            "certified divers, and every cabin has universal power sockets with USB-C and USB-A.",
-            "Ruang spa pribadi, sauna, jacuzzi, dan gym, bar dengan ruang makan indoor & outdoor, lounge dan area "
-            "berjemur, serta ragam wahana air yang lengkap — paddle board, sea kayak, wakeboard, waterski, seabob, "
-            "eFoil, dan towable — ditambah floating cabana, swim platform, kolam renang, sunbed XXL, waterslide, "
-            "dan climbing slide. Tersedia peralatan snorkeling, serta peralatan diving Aqua Lung untuk penyelam "
-            "bersertifikat, dan setiap kabin dilengkapi stop kontak universal dengan USB-C dan USB-A."),
+            "A private spa room, sauna, jacuzzi and gym, a bar with indoor and outdoor dining areas, and lounges "
+            "and a sun-bathing area, plus an extensive range of water sports equipment, wellness and entertainment "
+            "facilities, and board games — all included in your charter. Every cabin also has universal power "
+            "sockets with USB-C and USB-A.",
+            "Ruang spa pribadi, sauna, jacuzzi, dan gym, bar dengan ruang makan indoor & outdoor, serta lounge dan "
+            "area berjemur, ditambah ragam peralatan olahraga air, fasilitas wellness dan hiburan, serta board game "
+            "yang lengkap — semuanya termasuk dalam charter Anda. Setiap kabin juga dilengkapi stop kontak "
+            "universal dengan USB-C dan USB-A."),
+        "facilities_groups": [
+            (L("Water Sports Equipment", "Peralatan Olahraga Air"), [
+                L("2 × Sea Scooters / Seabobs", "2 × Sea Scooter / Seabob"),
+                L("2 × Sublue", "2 × Sublue"),
+                L("2 × eFoils", "2 × eFoil"),
+                L("2 × Stand-Up Paddle Boards", "2 × Stand-Up Paddle Board"),
+                L("2 × Kayaks", "2 × Kayak"),
+                L("1 × Towable Seat", "1 × Towable Seat"),
+                L("1 × Towable Donut", "1 × Towable Donut"),
+                L("1 × Waterski Set", "1 × Set Waterski"),
+                L("1 × Wakeboard", "1 × Wakeboard"),
+                L("Diving Equipment", "Peralatan Diving"),
+                L("Snorkelling Equipment", "Peralatan Snorkeling"),
+                L("2 × Fishing Sets", "2 × Set Memancing"),
+                L("12 × Activity Life Jackets", "12 × Jaket Pelampung"),
+                L("1 × Inflatable Pool — 500 sq ft", "1 × Kolam Tiup — 500 sq ft"),
+                L("1 × Inflatable Bridge-Deck Slide", "1 × Perosotan Tiup Bridge-Deck"),
+                L("1 × Inflatable Cabana", "1 × Cabana Tiup"),
+                L("1 × Inflatable XXL Sunbed", "1 × Sunbed Tiup XXL"),
+                L("2 × Standard Sunbeds", "2 × Sunbed Standar"),
+                L("1 × Inflatable Platform", "1 × Platform Tiup"),
+                L("1 × Inflatable Climbing Slide", "1 × Climbing Slide Tiup"),
+            ]),
+            (L("Wellness & Entertainment", "Wellness & Hiburan"), [
+                L("1 × Electric Bike", "1 × Sepeda Listrik"),
+                L("1 × Multi-Function Workout Machine", "1 × Alat Olahraga Multi-Fungsi"),
+                L("1 × Workout Bench", "1 × Bangku Olahraga"),
+                L("10 × Free Weights (2–10 kg)", "10 × Free Weight (2–10 kg)"),
+                L("8 × Yoga Mats", "8 × Matras Yoga"),
+                L("1 × Boxing Set", "1 × Set Tinju"),
+                L("1 × Massage Table", "1 × Meja Pijat"),
+                L("1 × Sauna", "1 × Sauna"),
+                L("1 × PS5", "1 × PS5"),
+                L("1 × Projector", "1 × Proyektor"),
+                L("1 × Portable Screen", "1 × Layar Portabel"),
+                L("2 × Microphones", "2 × Mikrofon"),
+                L("2 × JBL Speakers", "2 × Speaker JBL"),
+                L("2 × Binoculars", "2 × Teropong"),
+                L("1 × Mini Telescope", "1 × Teleskop Mini"),
+            ]),
+            (L("Board Games", "Board Games"), [
+                L("Glass Chess Set", "Set Catur Kaca"),
+                L("Catan", "Catan"),
+                L("Codenames", "Codenames"),
+                L("Playing Cards", "Kartu Remi"),
+                L("Werewolf", "Werewolf"),
+                L("UNO", "UNO"),
+                L("Monopoly Deal", "Monopoly Deal"),
+                L("Poker", "Poker"),
+            ]),
+        ],
         "cabins": [
             {"photos": ["cab-master-1", "cab-master-2", "cab-master-3", "cab-master-4"],
              "name": L("Master Cabin", "Kabin Master"), "count": 1,

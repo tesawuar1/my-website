@@ -637,6 +637,18 @@ def boat_detail_sections(pg, slug, name, cat_name, kind="boat"):
         f'<ul class="cabin-feat">{"".join(f"<li>{esc(t(x))}</li>" for x in c["features"])}</ul></div></div>'
         for c in det["cabins"])
 
+    FAC_PREVIEW = 6
+    fac_groups_html = "".join(
+        f'<div class="fac-group"><h3>{esc(t(cat))}</h3><ul class="fac-items">'
+        + "".join(f'<li class="fac-item{"" if i < FAC_PREVIEW else " more"}">{esc(t(item))}</li>'
+                   for i, item in enumerate(items))
+        + '</ul></div>'
+        for cat, items in det.get("facilities_groups", []))
+    fac_more_btn = (f'<button class="btn btn-line fac-more-btn" type="button">{esc(t(UI["view_more_facilities"]))}</button>'
+                    if any(len(items) > FAC_PREVIEW for _, items in det.get("facilities_groups", [])) else "")
+    fac_groups_section = (f'<div class="fac-groups">{fac_groups_html}</div>{fac_more_btn}'
+                          if det.get("facilities_groups") else "")
+
     GALLERY_PREVIEW = 8
     gallery_html = "".join(
         f'<div class="gallery-item{"" if i < GALLERY_PREVIEW else " more"}" '
@@ -681,7 +693,8 @@ def boat_detail_sections(pg, slug, name, cat_name, kind="boat"):
 
     main = (
         f'<section id="about"><h2>{esc(t(UI["about_title"]))} {esc(name)}</h2><p>{esc(t(det["about"]))}</p></section>'
-        f'<section id="facilities"><h2>{esc(t(UI["heli_facilities_title"] if is_heli else UI["facilities_title"]))}</h2><p>{esc(t(det["facilities_short"]))}</p></section>'
+        f'<section id="facilities"><h2>{esc(t(UI["heli_facilities_title"] if is_heli else UI["facilities_title"]))}</h2>'
+        f'<p>{esc(t(det["facilities_short"]))}</p>{fac_groups_section}</section>'
         f'<section id="gallery"><h2>{esc(t(UI["gallery_title"]))}</h2><div class="gallery-grid">{gallery_html}</div>{gallery_more_btn}</section>'
         f'<section id="cabin"><h2>{esc(t(cabin_label))}</h2><div class="cabin-list">{cabins_html}</div></section>')
     grid = f'<div class="wrap"><div class="boat-grid"><div class="boat-main">{main}</div>{side}</div></div>'

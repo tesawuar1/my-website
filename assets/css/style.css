@@ -355,7 +355,14 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
 .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .gallery-grid .gallery-item{aspect-ratio:4/3;border-radius:10px;background-size:cover;background-position:center}
 .gallery-grid .gallery-item.more{display:none}
-.gallery-more-btn, .faq-more-btn{margin-top:20px;width:auto;padding-left:28px;padding-right:28px}
+.gallery-more-btn, .faq-more-btn, .fac-more-btn{margin-top:20px;width:auto;padding-left:28px;padding-right:28px}
+
+.fac-groups{display:grid;gap:32px;margin-top:28px}
+.fac-group h3{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-l);margin-bottom:16px}
+.fac-items{list-style:none;columns:2;column-gap:32px}
+.fac-items li{position:relative;padding-left:18px;margin-bottom:10px;break-inside:avoid;font-size:15px;line-height:1.5;color:rgba(244,240,227,.82)}
+.fac-items li::before{content:"";position:absolute;left:0;top:.65em;width:8px;height:1px;background:rgba(244,240,227,.4)}
+.fac-item.more{display:none}
 
 /* ---------------- Boat charter page (dark, tabbed fact-sheet design) ---------------- */
 .boat-dark{background:var(--forest);color:rgba(244,240,227,.85)}
@@ -626,6 +633,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .options{grid-template-columns:1fr}
   .days li{grid-template-columns:1fr;gap:4px}
   .f-grid{grid-template-columns:1fr}
+  .fac-items{columns:1}
   .hero-copy .btns .btn{width:100%;max-width:320px}
   .page-hero{min-height:64vh}
   .enq-side{padding:34px 26px}
