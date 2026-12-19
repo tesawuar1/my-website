@@ -23,12 +23,16 @@ BOAT_DETAILS = {
             "pengalaman charter yang mulus. Interior dan eksterior yang elegan terbentang di tiga dek, dilengkapi "
             "jacuzzi dan fasilitas wellness khusus, menampung hingga 8 tamu dengan nyaman di empat kabin."),
         "facilities_short": L(
-            "A private spa, sauna, jacuzzi and gym, a bar with indoor and outdoor dining, plus an exceptional range "
-            "of water toys — paddle boards, sea kayaks, wakeboard, waterski, seabob, eFoil, snorkelling and diving "
-            "equipment.",
-            "Spa pribadi, sauna, jacuzzi, dan gym, bar dengan ruang makan indoor & outdoor, serta ragam wahana air "
-            "yang lengkap — paddle board, sea kayak, wakeboard, waterski, seabob, eFoil, hingga peralatan snorkeling "
-            "dan diving."),
+            "A private spa room, sauna, jacuzzi and gym, a bar with indoor and outdoor dining areas, lounges and a "
+            "sun-bathing area, plus an exceptional range of water toys — paddle boards, sea kayaks, wakeboard, "
+            "waterski, seabob, eFoils and towables — alongside a floating cabana, swim platform, pool, XXL sunbed, "
+            "waterslide and climbing slide. Snorkelling equipment is provided, with Aqua Lung diving equipment for "
+            "certified divers, and every cabin has universal power sockets with USB-C and USB-A.",
+            "Ruang spa pribadi, sauna, jacuzzi, dan gym, bar dengan ruang makan indoor & outdoor, lounge dan area "
+            "berjemur, serta ragam wahana air yang lengkap — paddle board, sea kayak, wakeboard, waterski, seabob, "
+            "eFoil, dan towable — ditambah floating cabana, swim platform, kolam renang, sunbed XXL, waterslide, "
+            "dan climbing slide. Tersedia peralatan snorkeling, serta peralatan diving Aqua Lung untuk penyelam "
+            "bersertifikat, dan setiap kabin dilengkapi stop kontak universal dengan USB-C dan USB-A."),
         "cabins": [
             {"photos": ["cab-master-1", "cab-master-2", "cab-master-3", "cab-master-4"],
              "name": L("Master Cabin", "Kabin Master"), "count": 1,
