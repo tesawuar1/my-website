@@ -267,6 +267,200 @@ BOAT_DETAILS = {
         },
         "gallery": [f"{i:02d}" for i in [1, 2, 3, 4, 5, 6, 12, 13, 14, 18, 19, 20]],
     },
+    "silolona": {
+        "crew": "17",
+        "destination": L("Komodo National Park, Raja Ampat & Spice Islands",
+                          "Taman Nasional Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo (May\u2013Sep) or Banda / Raja Ampat / Cenderawasih Bay (Oct\u2013Apr)",
+                     "Berangkat dari Labuan Bajo (Mei\u2013Sep) atau Banda / Raja Ampat / Teluk Cenderawasih (Okt\u2013Apr)"),
+        "about": L(
+            "Launched in July 2004 and built by master Konjo boat builders to German Lloyd specifications, "
+            "Silolona is a 50-metre traditional gaff-rig phinisi that has sailed the Indonesian archipelago for "
+            "over two decades. Fully air-conditioned throughout, she comfortably hosts up to 10 guests across 3 "
+            "king suites and 2 double suites, cared for by a crew of 17 including a dedicated trip leader. Her "
+            "cruising grounds shift with the seasons — Komodo National Park, Flores and Sumba from May to "
+            "September, then West Papua's Raja Ampat and Cenderawasih Bay from October to April.",
+            "Diluncurkan pada Juli 2004 dan dibangun oleh para Konjo boat builders ahli sesuai spesifikasi German "
+            "Lloyd, Silolona adalah phinisi gaff rig tradisional sepanjang 50 meter yang telah berlayar di "
+            "nusantara selama lebih dari dua dekade. Ber-AC penuh di seluruh kapal, Silolona menampung hingga 10 "
+            "tamu dengan nyaman di 3 king suite dan 2 double suite, dirawat oleh kru berjumlah 17 orang termasuk "
+            "trip leader khusus. Area jelajahnya berpindah mengikuti musim — Taman Nasional Komodo, Flores, dan "
+            "Sumba dari Mei hingga September, lalu Raja Ampat dan Teluk Cenderawasih di Papua Barat dari Oktober "
+            "hingga April."),
+        "facilities_short": L(
+            "Days on board are spent diving, waterskiing, wakeboarding, kayaking, sport fishing, stand-up "
+            "paddleboarding and snorkelling, with a full range of water toys and tenders on hand — two 6-metre "
+            "RIB tenders and one 5-metre RIB keep every excursion within easy reach. Evenings bring exquisite "
+            "multi-course dining inspired by local Indonesian ingredients, and an onboard spa and massage "
+            "retreat with ocean views rounds out the experience.",
+            "Hari-hari di kapal diisi dengan diving, waterskiing, wakeboarding, kayaking, memancing, stand-up "
+            "paddleboarding, dan snorkeling, dengan ragam wahana air dan tender yang lengkap — dua tender RIB 6 "
+            "meter dan satu RIB 5 meter memudahkan setiap ekskursi. Malam hari diisi dengan hidangan multi-kursus "
+            "istimewa yang terinspirasi dari bahan lokal Indonesia, serta spa dan pijat di kapal dengan "
+            "pemandangan laut yang melengkapi pengalaman berlayar."),
+        "cabins": [
+            {"photos": ["cab-asmat-1", "cab-asmat-2", "cab-asmat-3", "cab-asmat-4", "cab-asmat-5"],
+             "name": L("Asmat Cabin", "Kabin Asmat"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["cab-java-1", "cab-java-2", "cab-java-3"],
+             "name": L("Java Cabin", "Kabin Java"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["cab-bali-1", "cab-bali-2", "cab-bali-3"],
+             "name": L("Bali Cabin", "Kabin Bali"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["cab-sumba-1", "cab-sumba-2"],
+             "name": L("Sumba Cabin", "Kabin Sumba"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("Queen-Size Bed", "Ranjang Queen"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+            {"photos": ["cab-borneo-1"],
+             "name": L("Borneo Cabin", "Kabin Borneo"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("Queen-Size Bed", "Ranjang Queen"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Air-Conditioned", "Dilengkapi AC")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Traditional Gaff Rig Phinisi", "Phinisi Gaff Rig Tradisional")),
+            (L("Dimension", "Dimensi"), "50 m x 10 m"),
+            (L("Draft", "Draft"), "3.27 m"),
+            (L("Launch Year", "Tahun Peluncuran"), "2004"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), L("10\u201312 knots", "10\u201312 knot")),
+            (L("Crew", "Kru"), "17"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("Private Charter", "Private Charter"), "", "USD 18,700", None),
+        ],
+        "price_note": L(
+            "Rate shown is the starting nightly charter rate for up to 10 guests, subject to additional "
+            "government tax and service charge (++). Repositioning fee and domestic flight required when "
+            "sailing West Papua (Oct\u2013Apr).",
+            "Harga yang ditampilkan adalah tarif charter malam mulai dari untuk hingga 10 tamu, belum termasuk "
+            "pajak pemerintah dan service charge tambahan (++). Repositioning fee dan penerbangan domestik "
+            "diperlukan saat berlayar di Papua Barat (Okt\u2013Apr)."),
+        "faq": [
+            (L("What type of vessel is Silolona?", "Apa jenis kapal Silolona?"),
+             L("Silolona is a 50-metre traditional gaff-rig phinisi, launched in July 2004 and built by master "
+               "Konjo boat builders to German Lloyd specifications.",
+               "Silolona adalah phinisi gaff rig tradisional sepanjang 50 meter, diluncurkan pada Juli 2004 dan "
+               "dibangun oleh Konjo boat builders ahli sesuai spesifikasi German Lloyd.")),
+            (L("How many guests and cabins does Silolona have?", "Berapa jumlah tamu dan kabin di Silolona?"),
+             L("Silolona accommodates up to 10 guests across 5 cabins — 3 king suites (Asmat, Java, Bali) and 2 "
+               "queen suites (Sumba, Borneo) — cared for by a crew of 17.",
+               "Silolona menampung hingga 10 tamu di 5 kabin — 3 king suite (Asmat, Java, Bali) dan 2 queen suite "
+               "(Sumba, Borneo) — dirawat oleh 17 kru.")),
+            (L("What activities are available on board?", "Aktivitas apa saja yang tersedia di kapal?"),
+             L("Diving, waterskiing, wakeboarding, kayaking, sport fishing, stand-up paddleboarding and "
+               "snorkelling, plus an onboard spa and massage retreat.",
+               "Diving, waterskiing, wakeboarding, kayaking, memancing, stand-up paddleboarding, dan snorkeling, "
+               "ditambah spa dan pijat di kapal.")),
+            (L("Where does Silolona sail?", "Ke mana saja Silolona berlayar?"),
+             L("Komodo National Park, Flores and Sumba from May to September (departing Labuan Bajo), then West "
+               "Papua's Raja Ampat, Banda Sea and Cenderawasih Bay from October to April (repositioning fee and "
+               "domestic flight required).",
+               "Taman Nasional Komodo, Flores, dan Sumba dari Mei hingga September (berangkat dari Labuan Bajo), "
+               "lalu Raja Ampat, Laut Banda, dan Teluk Cenderawasih di Papua Barat dari Oktober hingga April "
+               "(repositioning fee dan penerbangan domestik diperlukan).")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": [f"{i:02d}" for i in range(1, 21)],
+    },
+    "si-datu-bua": {
+        "crew": "15",
+        "destination": L("Komodo National Park, Raja Ampat & Spice Islands",
+                          "Taman Nasional Komodo, Raja Ampat & Kepulauan Rempah"),
+        "depart": L("Departs Labuan Bajo (May\u2013Sep) or Banda / Raja Ampat / Cenderawasih Bay (Oct\u2013Apr)",
+                     "Berangkat dari Labuan Bajo (Mei\u2013Sep) atau Banda / Raja Ampat / Teluk Cenderawasih (Okt\u2013Apr)"),
+        "about": L(
+            "Built with an ironwood hull by master Konjo boat builders to German Lloyd specifications and fully "
+            "licensed as a PADI Dive Center, Si Datu Bua is a 40-metre traditional gaff-rig phinisi carrying "
+            "426 sqm of sail. Fully air-conditioned throughout, she hosts up to 6 guests across 3 king suites, "
+            "cared for by a crew of 15 including a dedicated trip leader. Like her sister ship Silolona, she "
+            "shifts her cruising grounds with the seasons — Komodo National Park, Flores and Sumba from May to "
+            "September, then West Papua's Raja Ampat and Cenderawasih Bay from October to April.",
+            "Dibangun dengan hull kayu besi (ironwood) oleh para Konjo boat builders ahli sesuai spesifikasi "
+            "German Lloyd dan berlisensi penuh sebagai PADI Dive Center, Si Datu Bua adalah phinisi gaff rig "
+            "tradisional sepanjang 40 meter dengan luas layar 426 sqm. Ber-AC penuh di seluruh kapal, Si Datu "
+            "Bua menampung hingga 6 tamu di 3 king suite, dirawat oleh kru berjumlah 15 orang termasuk trip "
+            "leader khusus. Seperti kapal saudaranya Silolona, area jelajahnya berpindah mengikuti musim — "
+            "Taman Nasional Komodo, Flores, dan Sumba dari Mei hingga September, lalu Raja Ampat dan Teluk "
+            "Cenderawasih di Papua Barat dari Oktober hingga April."),
+        "facilities_short": L(
+            "A fully licensed PADI Dive Center sits alongside a full range of water toys for waterskiing, "
+            "wakeboarding, kayaking, sport fishing, stand-up paddleboarding and snorkelling, with two 5.5-metre "
+            "RIB tenders keeping every excursion within easy reach. Evenings bring exquisite dining and an "
+            "onboard spa and massage retreat, rounding out life on board.",
+            "PADI Dive Center berlisensi penuh tersedia di kapal, dilengkapi ragam wahana air untuk waterskiing, "
+            "wakeboarding, kayaking, memancing, stand-up paddleboarding, dan snorkeling, dengan dua tender RIB "
+            "5.5 meter yang memudahkan setiap ekskursi. Malam hari diisi dengan hidangan istimewa serta spa dan "
+            "pijat di kapal yang melengkapi kehidupan di atas kapal."),
+        "cabins": [
+            {"photos": [f"cab-banda-{i}" for i in range(1, 10)],
+             "name": L("Banda Cabin", "Kabin Banda"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"), L("Master Cabin", "Kabin Master"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Child-Friendly", "Ramah Anak")]},
+            {"photos": ["cab-toradja-1", "cab-toradja-2", "cab-toradja-3", "cab-toradja-4"],
+             "name": L("Toradja Cabin", "Kabin Toradja"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Child-Friendly", "Ramah Anak")]},
+            {"photos": ["cab-celebes-1", "cab-celebes-2", "cab-celebes-3"],
+             "name": L("Celebes Cabin", "Kabin Celebes"), "count": 1,
+             "features": [L("2 Persons", "2 Tamu"), L("King-Size Bed", "Ranjang King"), L("Panoramic View", "Pemandangan Panorama"),
+                          L("Private Bathroom", "Kamar Mandi Pribadi"), L("Child-Friendly", "Ramah Anak")]},
+        ],
+        "specs": [
+            (L("Model", "Model"), L("Traditional Gaff Rig Phinisi", "Phinisi Gaff Rig Tradisional")),
+            (L("Hull", "Hull"), L("Ironwood", "Kayu Besi (Ironwood)")),
+            (L("Dimension", "Dimensi"), "40 m x 8.65 m"),
+            (L("Draft", "Draft"), "2.78 m"),
+            (L("Sail Area", "Luas Layar"), "426 sqm"),
+            (L("Cruising Speed", "Kecepatan Jelajah"), "10 knots"),
+            (L("Crew", "Kru"), "15"),
+            (L("Charter Type", "Tipe Charter"), L("Private Charter Only", "Hanya Private Charter")),
+        ],
+        "seasons": [
+            (L("Private Charter", "Private Charter"), "", "USD 12,500", None),
+        ],
+        "price_note": L(
+            "Rate shown is the starting nightly charter rate for up to 6 guests, subject to additional "
+            "government tax and service charge (++). Repositioning fee and domestic flight required when "
+            "sailing West Papua (Oct\u2013Apr).",
+            "Harga yang ditampilkan adalah tarif charter malam mulai dari untuk hingga 6 tamu, belum termasuk "
+            "pajak pemerintah dan service charge tambahan (++). Repositioning fee dan penerbangan domestik "
+            "diperlukan saat berlayar di Papua Barat (Okt\u2013Apr)."),
+        "faq": [
+            (L("What type of vessel is Si Datu Bua?", "Apa jenis kapal Si Datu Bua?"),
+             L("Si Datu Bua is a 40-metre traditional gaff-rig phinisi with an ironwood hull, built by master "
+               "Konjo boat builders to German Lloyd specifications and fully licensed as a PADI Dive Center.",
+               "Si Datu Bua adalah phinisi gaff rig tradisional sepanjang 40 meter dengan hull kayu besi "
+               "(ironwood), dibangun oleh Konjo boat builders ahli sesuai spesifikasi German Lloyd dan "
+               "berlisensi penuh sebagai PADI Dive Center.")),
+            (L("How many guests and cabins does Si Datu Bua have?", "Berapa jumlah tamu dan kabin di Si Datu Bua?"),
+             L("Si Datu Bua accommodates up to 6 guests across 3 king suites — Banda (master), Toradja and "
+               "Celebes — cared for by a crew of 15; extra beds are available in every cabin for up to 9 guests.",
+               "Si Datu Bua menampung hingga 6 tamu di 3 king suite — Banda (master), Toradja, dan Celebes — "
+               "dirawat oleh 15 kru; extra bed tersedia di setiap kabin untuk hingga 9 tamu.")),
+            (L("What activities are available on board?", "Aktivitas apa saja yang tersedia di kapal?"),
+             L("A fully licensed PADI Dive Center plus waterskiing, wakeboarding, kayaking, sport fishing, "
+               "stand-up paddleboarding and snorkelling, with an onboard spa and massage retreat.",
+               "PADI Dive Center berlisensi penuh ditambah waterskiing, wakeboarding, kayaking, memancing, "
+               "stand-up paddleboarding, dan snorkeling, serta spa dan pijat di kapal.")),
+            (L("Where does Si Datu Bua sail?", "Ke mana saja Si Datu Bua berlayar?"),
+             L("Komodo National Park, Flores and Sumba from May to September (departing Labuan Bajo), then West "
+               "Papua's Raja Ampat, Banda Sea and Cenderawasih Bay from October to April (repositioning fee and "
+               "domestic flight required).",
+               "Taman Nasional Komodo, Flores, dan Sumba dari Mei hingga September (berangkat dari Labuan Bajo), "
+               "lalu Raja Ampat, Laut Banda, dan Teluk Cenderawasih di Papua Barat dari Oktober hingga April "
+               "(repositioning fee dan penerbangan domestik diperlukan).")),
+            (L("How do I make a reservation?", "Bagaimana cara melakukan reservasi?"),
+             L("Reserve via WhatsApp or our enquiry form — our team will get back to you shortly.",
+               "Reservasi lewat WhatsApp atau formulir enquiry kami — tim kami akan segera merespons.")),
+        ],
+        "gallery": [f"{i:02d}" for i in range(1, 21)],
+    },
     "kailana-premier": {
         "crew": "22",
         "destination": L("Komodo & Raja Ampat", "Komodo & Raja Ampat"),

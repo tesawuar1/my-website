@@ -297,6 +297,8 @@ FLEET = {
         ("aliikai-voyage", "Aliikai Voyage", "40", 7, 15),
         ("samsara-samudra", "Samsara Samudra", "42", 6, 12),
         ("the-oracle", "The Oracle", "35", 3, 6),
+        ("silolona", "Silolona", "50", 5, 10),
+        ("si-datu-bua", "Si Datu Bua", "40", 3, 6),
     ],
     "yacht-boat-phinisi/vip": [
         ("catnazse", "Catnazse", "34.4", 8, 18),
