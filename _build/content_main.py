@@ -142,6 +142,13 @@ UI = {
     "contract_sharing_tab": L("Sharing Voyage", "Sharing Voyage"),
     "equipment_title": L("Onboard Equipment & Amenities", "Peralatan & Fasilitas di Kapal"),
     "cancellation_title": L("Cancellation Conditions", "Ketentuan Pembatalan"),
+    "coming_soon_title": L("Coming Soon", "Segera Hadir"),
+    "coming_soon_text": L(
+        "We are curating this new tier of phinisi yachts. Details and vessels will be announced soon — "
+        "reach out and we will let you know as soon as it opens for charter.",
+        "Kami sedang menyiapkan kelas phinisi baru ini. Detail dan kapalnya akan segera diumumkan — "
+        "hubungi kami dan kami akan mengabari begitu kelas ini sudah bisa dicharter.",
+    ),
 }
 
 # ---------------------------------------------------------------------------
@@ -163,6 +170,10 @@ SERVICES = [
             "lalu mengurus pemesanan, koordinasi dengan kru, hingga rutenya.",
         ),
         "items": [
+            ("ultra", L("Ultra", "Ultra"), L(
+                "Our new top tier of phinisi, above VVIP — coming soon.",
+                "Kelas phinisi baru kami, di atas VVIP — segera hadir.",
+            )),
             ("vvip", L("VVIP", "VVIP"), L(
                 "Our most exclusive phinisi yachts: spacious suites, a dedicated crew and chef, and a route planned entirely around you.",
                 "Phinisi paling eksklusif kami: kabin suite yang luas, kru dan chef khusus, serta rute yang sepenuhnya disesuaikan untuk Anda.",

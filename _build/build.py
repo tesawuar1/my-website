@@ -557,6 +557,12 @@ def offer_page(pg, s, item):
     hero = page_hero(pg, name, t(o["lead"]),
                      [(t(UI["nav_services"]), pg.link("services/index.html")), (sname, pg.link(service_own_page(s))), (name, None)],
                      offer_pic(pg, s, a))
+    if o.get("coming_soon"):
+        body = (hero
+                + f'<section class="sec"><div class="wrap"><div class="svc-intro">'
+                  f'<h2>{esc(t(UI["coming_soon_title"]))}</h2><p>{esc(t(UI["coming_soon_text"]))}</p></div></div></section>'
+                + cta_band(pg))
+        return layout(pg, f"{name} | {sname} | Komodo and Ko", t(o["lead"]), body)
     see = "".join(related_card(pg, p) for p in o.get("see", []))
     others = [x for x in s["items"] if x[0] != a and f"{s['slug']}/{x[0]}" in OFFERS]
     more = "".join(ed_card(sub_href(pg, s, x[0]), t(x[1]), offer_pic(pg, s, x[0])) for x in others[:4])

@@ -15,6 +15,12 @@ SEE_TITLE = L("You may also like", "Anda mungkin juga suka")
 
 OFFERS = {
     # ------------------------------------------------------------------ Yacht
+    "yacht-boat-phinisi/ultra": {
+        "img": ("services", "yacht-boat-phinisi"),
+        "lead": L("Our new top tier of phinisi, above VVIP.",
+                  "Kelas phinisi baru kami, di atas VVIP."),
+        "coming_soon": True,
+    },
     "yacht-boat-phinisi/vvip": {
         "img": ("fleet", "mutiara-laut"),
         "lead": L("Our most exclusive way to see Komodo: a flagship phinisi, entirely yours.",
