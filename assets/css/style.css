@@ -695,6 +695,7 @@ html[lang="id"] .hero-copy h1{font-size:clamp(38px,5vw,78px)}
   .drawer summary{font-size:19px}
   .table-wrap thead th{font-size:16px}
   .boat-grid h2,.boat-full h2{font-size:22px}
+  .boat-dark p{font-size:14px}
   .footer{font-size:13.5px;padding:56px 0 22px}
   .f-crest .brand-word{font-size:19px}
   .f-bottom{margin-top:32px}
